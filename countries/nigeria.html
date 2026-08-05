@@ -96,6 +96,40 @@
     </div>
     <a href="#" class="active">🇳🇬 Nigeria</a>
   </div>
+
+  <!-- Hamburger (mobile only) -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+<!-- Mobile Nav Drawer -->
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <a href="../index.html" class="mobile-nav-logo">
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="mobile-nav-links">
+    <a href="../index.html">🏠 Home</a>
+    <a href="#">🇳🇬 Nigeria</a>
+    <div class="region-label">Africa By Region</div>
+    <a href="../regions/north-africa.html">🏜️ North Africa <small style="color:#999;margin-left:4px;">7 countries</small></a>
+    <a href="../regions/west-africa.html">🌿 West Africa <small style="color:#999;margin-left:4px;">16 countries</small></a>
+    <a href="../regions/east-africa.html">🦁 East Africa <small style="color:#999;margin-left:4px;">18 countries</small></a>
+    <a href="../regions/central-africa.html">🌴 Central Africa <small style="color:#999;margin-left:4px;">9 countries</small></a>
+    <a href="../regions/southern-africa.html">🌍 Southern Africa <small style="color:#999;margin-left:4px;">5 countries</small></a>
+    <div class="region-label">Nigeria Topics</div>
+    <a href="#" onclick="closeMobileNav();return showSection('history',null);">📜 History</a>
+    <a href="#" onclick="closeMobileNav();return showSection('current',null);">📊 Current Status</a>
+    <a href="#" onclick="closeMobileNav();return showSection('economy',null);">💰 Economy</a>
+    <a href="#" onclick="closeMobileNav();return showSection('tourism',null);">🏛️ Tourism</a>
+    <a href="#" onclick="closeMobileNav();return showSection('religion',null);">🛕 Ancient Religions</a>
+    <a href="#" onclick="closeMobileNav();return showSection('tribalism',null);">🤝 Tribalism</a>
+    <a href="#" onclick="closeMobileNav();return showSection('states',null);">🗺️ States</a>
+  </div>
 </nav>
 
 <!-- COUNTRY HERO -->
@@ -353,7 +387,7 @@
       <h2>Tourism</h2>
       <p>Nigeria is a largely undiscovered tourism destination with extraordinary natural wonders, ancient historical sites, vibrant city culture, and diverse culinary traditions. The government's "Incredible Nigeria" campaign is working to position the country as a must-visit African destination.</p>
 
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1.5rem;">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1.5rem;" class="tourism-grid-2col">
 
         <div class="tourism-card">
           <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=400&q=80" alt="Zuma Rock, Abuja"/>
@@ -540,7 +574,7 @@
       </div>
 
       <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--dark);margin:1.5rem 0 0.75rem;border-left:4px solid var(--teal);padding-left:1rem;">Other Significant Groups</h3>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;" class="tribe-grid-2col">
         <div class="tribe-card" style="border-top-color:#00B4D8;">
           <h3>Ijaw (~10%)</h3>
           <p>Indigenous people of the Niger Delta, the Ijaw have been at the centre of oil-related conflict and environmental activism. The Movement for the Emancipation of the Niger Delta (MEND) fought for resource control rights.</p>

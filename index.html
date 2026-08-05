@@ -84,10 +84,50 @@
     </div>
   </a>
 
-  <!-- RIGHT: Home, About -->
+  <!-- RIGHT: Home, About + Hamburger -->
   <div class="nav-right">
     <a href="index.html" class="active">Home</a>
     <a href="#about">About</a>
+  </div>
+
+  <!-- Hamburger (mobile only) -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+<!-- Mobile Nav Drawer -->
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <a href="index.html" class="mobile-nav-logo">
+    <svg width="38" height="42" viewBox="0 0 72 80" fill="none">
+      <defs>
+        <linearGradient id="m-lg-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+        <linearGradient id="m-lg-mid" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+        <linearGradient id="m-lg-bot" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/></linearGradient>
+        <clipPath id="m-af-clip"><path d="M20 2 C24 1 32 1 38 3 C43 5 47 9 48 15 C49 19 47 23 48 26 C50 29 55 31 57 36 C59 42 57 50 55 56 C53 62 49 68 44 72 C40 76 36 78 32 76 C28 74 24 70 20 64 C16 58 13 50 12 42 C11 34 12 26 14 19 C16 12 18 5 20 2 Z"/></clipPath>
+      </defs>
+      <path d="M20 2 C24 1 32 1 38 3 C43 5 47 9 48 15 C49 19 47 23 48 26 C50 29 55 31 57 36 C59 42 57 50 55 56 C53 62 49 68 44 72 C40 76 36 78 32 76 C28 74 24 70 20 64 C16 58 13 50 12 42 C11 34 12 26 14 19 C16 12 18 5 20 2 Z" fill="#1a1a1a"/>
+      <rect x="11" y="2"  width="48" height="26" clip-path="url(#m-af-clip)" fill="url(#m-lg-top)"/>
+      <rect x="11" y="28" width="48" height="24" clip-path="url(#m-af-clip)" fill="url(#m-lg-mid)"/>
+      <rect x="11" y="52" width="48" height="28" clip-path="url(#m-af-clip)" fill="url(#m-lg-bot)"/>
+    </svg>
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="#about">ℹ️ About</a>
+    <div class="region-label">Africa By Region</div>
+    <a href="regions/north-africa.html">🏜️ North Africa <small style="color:#999;margin-left:4px;">7 countries</small></a>
+    <a href="regions/west-africa.html">🌿 West Africa <small style="color:#999;margin-left:4px;">16 countries</small></a>
+    <a href="regions/east-africa.html">🦁 East Africa <small style="color:#999;margin-left:4px;">18 countries</small></a>
+    <a href="regions/central-africa.html">🌴 Central Africa <small style="color:#999;margin-left:4px;">9 countries</small></a>
+    <a href="regions/southern-africa.html">🌍 Southern Africa <small style="color:#999;margin-left:4px;">5 countries</small></a>
+    <div class="region-label">Featured</div>
+    <a href="countries/nigeria.html">🇳🇬 Nigeria</a>
   </div>
 </nav>
 
@@ -272,7 +312,7 @@
     <h2 class="section-title">Nigeria — Africa's Giant</h2>
     <p class="section-subtitle">Africa's most populous nation, largest economy, and cultural powerhouse. Explore all 6 topic pages.</p>
   </div>
-  <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;">
+  <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;" class="featured-grid">
     <a href="countries/nigeria.html" onclick="sessionStorage.setItem('ngTab','history')"
        style="background:linear-gradient(135deg,#E8922A,#C0392B);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
       <div style="font-size:2rem;margin-bottom:0.5rem;">📜</div>

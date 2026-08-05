@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>North Africa – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo">
+    <svg class="nav-logo-img" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mapFill-NA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E63946"/><stop offset="20%" stop-color="#F4622A"/>
+      <stop offset="40%" stop-color="#F5A623"/><stop offset="60%" stop-color="#27AE60"/>
+      <stop offset="80%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/>
+    </linearGradient>
+    <linearGradient id="p1-NA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946" stop-opacity="0.85"/><stop offset="100%" stop-color="#F4622A" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="p2-NA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623" stop-opacity="0.9"/><stop offset="100%" stop-color="#FFD166" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p3-NA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60" stop-opacity="0.9"/><stop offset="100%" stop-color="#00B4D8" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p4-NA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9" stop-opacity="0.9"/><stop offset="100%" stop-color="#8E44AD" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p5-NA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD" stop-opacity="0.85"/><stop offset="100%" stop-color="#E63946" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="arr-NA" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+    <clipPath id="clip-NA">
+      <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="url(#mapFill-NA)"/>
+  <g clip-path="url(#clip-NA)">
+    <rect x="14" y="3" width="20" height="20" rx="3" fill="url(#p1-NA)" opacity="0.75"/>
+    <rect x="34" y="3" width="20" height="18" rx="3" fill="url(#p2-NA)" opacity="0.75"/>
+    <rect x="14" y="24" width="18" height="22" rx="3" fill="url(#p3-NA)" opacity="0.75"/>
+    <rect x="34" y="24" width="22" height="20" rx="3" fill="url(#p4-NA)" opacity="0.75"/>
+    <rect x="18" y="47" width="36" height="30" rx="3" fill="url(#p5-NA)" opacity="0.75"/>
+    <circle cx="23" cy="13" r="3" fill="#fff" opacity="0.35"/>
+    <circle cx="43" cy="10" r="2.5" fill="#fff" opacity="0.3"/>
+    <circle cx="35" cy="58" r="3.5" fill="#fff" opacity="0.3"/>
+    <path d="M29 18 L32 14 L35 18 L32 22 Z" fill="#fff" opacity="0.25"/>
+  </g>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <g transform="translate(56,30)"><path d="M0 8 L14 8 L14 4 L22 12 L14 20 L14 16 L0 16 Z" fill="url(#arr-NA)"/></g>
+  <circle cx="76" cy="10" r="3.5" fill="#F5A623"/>
+</svg>
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn open" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
+        <a href="east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
+        <a href="central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
+        <a href="southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="region-hero">
+  <div class="region-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1539768942893-daf53e448371?w=1600&q=80');"></div>
+  <div class="region-hero-overlay"></div>
+  <div class="region-hero-content">
+    <div class="region-breadcrumb"><a href="../index.html">Home</a> › <span>North Africa</span></div>
+    <h1>🏜️ North Africa</h1>
+    <p>Seven nations stretching from the Atlantic coast to the Red Sea — where the Sahara meets the Mediterranean and ancient civilisations left their mark on the world.</p>
+  </div>
+</section>
+
+<!-- INTRO + MAP -->
+<div class="region-intro-section" style="background:var(--light);">
+  <div class="region-intro-text">
+    <div class="section-tag" style="background:linear-gradient(135deg,#E8922A,#C0392B);">🏜️ North Africa</div>
+    <h2>Introduction to North Africa</h2>
+    <p>North Africa is a vast region covering approximately 8.5 million km², dominated by the Sahara Desert — the world's largest hot desert. The Mediterranean coastline, the Nile Valley, and the Atlas Mountains support dense populations and civilisations stretching back thousands of years.</p>
+    <p>The region is culturally Arab-Berber, with Islam as the dominant religion. It holds some of the world's most iconic landmarks: the Pyramids of Giza, Roman ruins of Carthage, the ancient city of Marrakech, and Tassili n'Ajjer's cave paintings.</p>
+    <p>Economically anchored by Egypt's diversified economy, Algeria and Libya's oil wealth, and Morocco's growing services sector, North Africa has been a crossroads of trade between sub-Saharan Africa, Europe, and the Middle East for millennia.</p>
+    <div class="region-stat-pills">
+      <div class="stat-pill"><div class="num" style="color:#E8922A;">7</div><div class="lbl">Countries</div></div>
+      <div class="stat-pill"><div class="num" style="color:#C0392B;">280M+</div><div class="lbl">Population</div></div>
+      <div class="stat-pill"><div class="num" style="color:#27AE60;">8.5M km²</div><div class="lbl">Area</div></div>
+    </div>
+  </div>
+  <div class="region-map-card">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-6,15,38,38&amp;layer=mapnik"
+      style="width:100%;height:340px;border:none;display:block;"
+      title="Map of North Africa" loading="lazy">
+    </iframe>
+    <div class="region-map-caption">📍 North Africa — Algeria · Egypt · Libya · Morocco · Sudan · Tunisia · Western Sahara</div>
+  </div>
+</div>
+
+<!-- COUNTRIES -->
+<section class="countries-section">
+  <div class="countries-section-inner">
+    <div class="section-tag" style="background:linear-gradient(135deg,#E8922A,#C0392B);">7 Countries</div>
+    <h2 class="section-title" style="color:var(--dark);">Explore North African Countries</h2>
+    <p class="section-subtitle">Click any country to explore its history, economy, culture, tourism, and traditions.</p>
+    <div class="countries-grid">
+
+      <a href="../countries/algeria.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=500&q=80" alt="Algeria – Sahara"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/dz.png" alt="Algeria"/></div>
+        </div>
+        <div class="country-card-body"><h3>Algeria</h3><p>Africa's largest country by area — vast Saharan dunes, Berber heritage, and ancient Roman ruins.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/egypt.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=500&q=80" alt="Egypt – Pyramids"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/eg.png" alt="Egypt"/></div>
+        </div>
+        <div class="country-card-body"><h3>Egypt</h3><p>One of the world's oldest civilisations — the Pyramids, the Sphinx, and the life-giving Nile.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/libya.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1598935898639-81586f7d2129?w=500&q=80" alt="Libya – Leptis Magna"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ly.png" alt="Libya"/></div>
+        </div>
+        <div class="country-card-body"><h3>Libya</h3><p>Oil wealth and spectacular Roman ruins — Leptis Magna and Sabratha are among the ancient world's finest.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/morocco.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=500&q=80" alt="Morocco – Marrakech"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ma.png" alt="Morocco"/></div>
+        </div>
+        <div class="country-card-body"><h3>Morocco</h3><p>Vibrant souks, imperial cities, the Atlas Mountains, and twin coastlines on the Atlantic and Mediterranean.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/sudan.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=500&q=80" alt="Sudan – Meroe pyramids"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/sd.png" alt="Sudan"/></div>
+        </div>
+        <div class="country-card-body"><h3>Sudan</h3><p>More pyramids than Egypt, the ancient Nubian kingdom, and the confluence of the Blue and White Nile.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/tunisia.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?w=500&q=80" alt="Tunisia – Sidi Bou Said"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/tn.png" alt="Tunisia"/></div>
+        </div>
+        <div class="country-card-body"><h3>Tunisia</h3><p>Birthplace of the Arab Spring — Mediterranean coastline, ancient Carthage ruins, and Saharan landscapes.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/western-sahara.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1474440692490-2e83ae13ba29?w=500&q=80" alt="Western Sahara"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/eh.png" alt="Western Sahara"/></div>
+        </div>
+        <div class="country-card-body"><h3>Western Sahara</h3><p>A disputed territory with a rich nomadic Sahrawi heritage and vast mineral resources.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;font-weight:900;margin-bottom:0.5rem;">
+        Forward <span style="color:#F5A623;">Africa</span>
+      </div>
+      <p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col"><h4>All Regions</h4>
+      <a href="north-africa.html">North Africa</a><a href="west-africa.html">West Africa</a>
+      <a href="east-africa.html">East Africa</a><a href="central-africa.html">Central Africa</a>
+      <a href="southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col"><h4>North Africa</h4>
+      <a href="../countries/algeria.html">Algeria</a><a href="../countries/egypt.html">Egypt</a>
+      <a href="../countries/morocco.html">Morocco</a><a href="../countries/tunisia.html">Tunisia</a>
+      <a href="../countries/sudan.html">Sudan</a>
+    </div>
+    <div class="footer-col"><h4>Topics</h4>
+      <a href="#">History</a><a href="#">Economy</a>
+      <a href="#">Tourism</a><a href="#">Ancient Religions</a><a href="#">Tribalism</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Forward Africa</span><span>Built with ❤️ for the continent</span></div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

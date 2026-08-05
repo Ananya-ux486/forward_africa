@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Forward Africa – Explore the Continent</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+
+  <!-- LEFT: Africa Country By Region dropdown -->
+  <div class="nav-left">
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="regions/north-africa.html">
+          <span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>
+          🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small>
+        </a>
+        <a href="regions/west-africa.html">
+          <span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>
+          🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small>
+        </a>
+        <a href="regions/east-africa.html">
+          <span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>
+          🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small>
+        </a>
+        <a href="regions/central-africa.html">
+          <span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>
+          🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small>
+        </a>
+        <a href="regions/southern-africa.html">
+          <span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>
+          🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CENTER: Logo -->
+  <a href="index.html" class="nav-logo nav-logo-center">
+    <svg class="nav-logo-img" viewBox="0 0 72 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="lg-top" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+        <linearGradient id="lg-mid" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+        <linearGradient id="lg-bot" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/></linearGradient>
+        <!-- Accurate Africa silhouette clip -->
+        <clipPath id="af-clip">
+          <path d="M20 2 C24 1 32 1 38 3 C43 5 47 9 48 15 C49 19 47 23 48 26 C50 29 55 31 57 36 C59 42 57 50 55 56 C53 62 49 68 44 72 C40 76 36 78 32 76 C28 74 24 70 20 64 C16 58 13 50 12 42 C11 34 12 26 14 19 C16 12 18 5 20 2 Z"/>
+        </clipPath>
+      </defs>
+      <!-- Africa base shape -->
+      <path d="M20 2 C24 1 32 1 38 3 C43 5 47 9 48 15 C49 19 47 23 48 26 C50 29 55 31 57 36 C59 42 57 50 55 56 C53 62 49 68 44 72 C40 76 36 78 32 76 C28 74 24 70 20 64 C16 58 13 50 12 42 C11 34 12 26 14 19 C16 12 18 5 20 2 Z" fill="#1a1a1a"/>
+      <!-- Three bold color bands clipped to Africa shape -->
+      <rect x="11" y="2"  width="48" height="26" clip-path="url(#af-clip)" fill="url(#lg-top)"/>
+      <rect x="11" y="28" width="48" height="24" clip-path="url(#af-clip)" fill="url(#lg-mid)"/>
+      <rect x="11" y="52" width="48" height="28" clip-path="url(#af-clip)" fill="url(#lg-bot)"/>
+      <!-- White pattern dots -->
+      <circle cx="26" cy="13" r="2.5" fill="#fff" opacity="0.55" clip-path="url(#af-clip)"/>
+      <circle cx="40" cy="10" r="2"   fill="#fff" opacity="0.45" clip-path="url(#af-clip)"/>
+      <circle cx="22" cy="38" r="2"   fill="#fff" opacity="0.45" clip-path="url(#af-clip)"/>
+      <circle cx="44" cy="35" r="2.5" fill="#fff" opacity="0.45" clip-path="url(#af-clip)"/>
+      <circle cx="33" cy="62" r="3"   fill="#fff" opacity="0.45" clip-path="url(#af-clip)"/>
+      <!-- White diamond pattern -->
+      <path d="M32 18 L36 14 L40 18 L36 22 Z" fill="#fff" opacity="0.4" clip-path="url(#af-clip)"/>
+      <path d="M26 48 L30 44 L34 48 L30 52 Z" fill="#fff" opacity="0.35" clip-path="url(#af-clip)"/>
+      <!-- Crisp outline -->
+      <path d="M20 2 C24 1 32 1 38 3 C43 5 47 9 48 15 C49 19 47 23 48 26 C50 29 55 31 57 36 C59 42 57 50 55 56 C53 62 49 68 44 72 C40 76 36 78 32 76 C28 74 24 70 20 64 C16 58 13 50 12 42 C11 34 12 26 14 19 C16 12 18 5 20 2 Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-opacity="0.6"/>
+      <!-- Gold forward arrow badge — bottom right -->
+      <circle cx="58" cy="62" r="11" fill="#F5A623"/>
+      <path d="M52 62 L58 62 M55 58 L60 62 L55 66" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="fw">FORWARD</span>
+      <span class="af">Africa</span>
+    </div>
+  </a>
+
+  <!-- RIGHT: Home, About -->
+  <div class="nav-right">
+    <a href="index.html" class="active">Home</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO – full screen background matching reference image ===================== -->
+<section class="hero">
+  <!-- Background: African savannah sunset with elephants, colorful pots and tribal textiles -->
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="section-tag">🌍 Discover All 54 Nations</div>
+    <h1>Explore the Heart of<br/><span>Africa</span></h1>
+    <p>54 nations · 5 regions · thousands of cultures · one extraordinary journey.<br/>
+    Dive deep into Africa's history, economies, ancient traditions, and vibrant present.</p>
+    <div class="hero-buttons">
+      <a href="#regions" class="btn-primary">🗺️ Explore by Region</a>
+      <a href="#about" class="btn-secondary">Learn More</a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ===================== STATS BAR ===================== -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-number">54</div><div class="stat-label">African Nations</div></div>
+  <div class="stat-item"><div class="stat-number">5</div><div class="stat-label">Regions</div></div>
+  <div class="stat-item"><div class="stat-number">1.4B+</div><div class="stat-label">Population</div></div>
+  <div class="stat-item"><div class="stat-number">2,000+</div><div class="stat-label">Languages Spoken</div></div>
+  <div class="stat-item"><div class="stat-number">30.4M</div><div class="stat-label">km² Land Area</div></div>
+</div>
+
+<!-- ===================== REGIONS SECTION ===================== -->
+<section class="section" id="regions" style="background:var(--light);">
+  <div class="section-header">
+    <div class="section-tag">🗺️ Africa Country By Region</div>
+    <h2 class="section-title">Five Regions, Infinite Stories</h2>
+    <p class="section-subtitle">Navigate Africa through its five geographic regions. Each holds a unique tapestry of people, history, and opportunity.</p>
+  </div>
+
+  <div class="regions-grid">
+
+    <!-- NORTH AFRICA -->
+    <a href="regions/north-africa.html" class="region-card north-africa">
+      <div class="region-color-bar"></div>
+      <div class="region-card-img">
+        <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=700&q=80" alt="North Africa – Pyramids and Sahara" onerror="this.src='https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=700&q=80'"/>
+        <span class="region-badge">NORTH AFRICA</span>
+      </div>
+      <div class="region-card-body">
+        <h3>North Africa</h3>
+        <p>From the Sahara's golden dunes to the Nile Valley civilisations — North Africa bridges ancient history with modern Arab culture.</p>
+      </div>
+      <div class="region-card-footer">
+        <span class="country-count"><strong>7</strong> Countries</span>
+        <span class="region-arrow">Explore →</span>
+      </div>
+    </a>
+
+    <!-- WEST AFRICA -->
+    <a href="regions/west-africa.html" class="region-card west-africa">
+      <div class="region-color-bar"></div>
+      <div class="region-card-img">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=700&q=80" alt="West Africa – vibrant market culture" onerror="this.src='https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=700&q=80'"/>
+        <span class="region-badge">WEST AFRICA</span>
+      </div>
+      <div class="region-card-body">
+        <h3>West Africa</h3>
+        <p>Home to Nigeria, Ghana, and Senegal — a powerhouse of music, trade, tech innovation, and ancient empires like Mali and Songhai.</p>
+      </div>
+      <div class="region-card-footer">
+        <span class="country-count"><strong>16</strong> Countries</span>
+        <span class="region-arrow">Explore →</span>
+      </div>
+    </a>
+
+    <!-- EAST AFRICA -->
+    <a href="regions/east-africa.html" class="region-card east-africa">
+      <div class="region-color-bar"></div>
+      <div class="region-card-img">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=700&q=80" alt="East Africa – Kilimanjaro savannah" onerror="this.src='https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=700&q=80'"/>
+        <span class="region-badge">EAST AFRICA</span>
+      </div>
+      <div class="region-card-body">
+        <h3>East Africa</h3>
+        <p>Safari heartlands, the Great Rift Valley, Indian Ocean islands, and the birthplace of humanity — East Africa stirs the soul.</p>
+      </div>
+      <div class="region-card-footer">
+        <span class="country-count"><strong>18</strong> Countries</span>
+        <span class="region-arrow">Explore →</span>
+      </div>
+    </a>
+
+    <!-- CENTRAL AFRICA -->
+    <a href="regions/central-africa.html" class="region-card central-africa">
+      <div class="region-color-bar"></div>
+      <div class="region-card-img">
+        <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=700&q=80" alt="Central Africa – Congo rainforest" onerror="this.src='https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=700&q=80'"/>
+        <span class="region-badge">CENTRAL AFRICA</span>
+      </div>
+      <div class="region-card-body">
+        <h3>Central Africa</h3>
+        <p>The Congo Basin rainforest — the world's second largest — anchors a region of extraordinary biodiversity and mineral wealth.</p>
+      </div>
+      <div class="region-card-footer">
+        <span class="country-count"><strong>9</strong> Countries</span>
+        <span class="region-arrow">Explore →</span>
+      </div>
+    </a>
+
+    <!-- SOUTHERN AFRICA -->
+    <a href="regions/southern-africa.html" class="region-card southern-africa">
+      <div class="region-color-bar"></div>
+      <div class="region-card-img">
+        <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=700&q=80" alt="Southern Africa – Cape Town" onerror="this.src='https://images.unsplash.com/photo-1534786252182-3a764ec82a4d?w=700&q=80'"/>
+        <span class="region-badge">SOUTHERN AFRICA</span>
+      </div>
+      <div class="region-card-body">
+        <h3>Southern Africa</h3>
+        <p>From Cape Town's dramatic coastlines to the vast Kalahari — Southern Africa is a land of contrasts, wildlife, and resilience.</p>
+      </div>
+      <div class="region-card-footer">
+        <span class="country-count"><strong>5</strong> Countries</span>
+        <span class="region-arrow">Explore →</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ===================== ABOUT SECTION ===================== -->
+<section class="about-section" id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-tag">About Forward Africa</div>
+      <h2 class="section-title">Africa — Told Honestly, Shared with the World</h2>
+      <p>Forward Africa is a comprehensive digital encyclopaedia of the African continent. We cover all 54 nations across 5 regions — exploring history, current affairs, economies, tourism, ancient religions, traditions, and tribalism.</p>
+      <p>Our mission is to present Africa's true depth — from pre-colonial kingdoms to modern fintech hubs — in a way that informs, inspires, and corrects the narrow narratives that too often define the continent abroad.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <span class="about-feature-icon">📜</span>
+          <div><h4>Deep History</h4><p>Pre-colonial empires, colonisation, independence movements and beyond.</p></div>
+        </div>
+        <div class="about-feature">
+          <span class="about-feature-icon">💰</span>
+          <div><h4>Economic Insight</h4><p>GDP, industries, trade partners, and emerging sectors for every nation.</p></div>
+        </div>
+        <div class="about-feature">
+          <span class="about-feature-icon">🛕</span>
+          <div><h4>Ancient Traditions</h4><p>Religions, rites, and cultural heritage spanning millennia.</p></div>
+        </div>
+        <div class="about-feature">
+          <span class="about-feature-icon">🗺️</span>
+          <div><h4>Tourism</h4><p>Landmarks, natural wonders, and hidden gems in every country.</p></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <!-- Colourful patterned Africa map – matches the aesthetic of image 1 -->
+      <div style="position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);">
+        <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=700&q=80"
+             alt="Africa landscape" style="width:100%;height:360px;object-fit:cover;"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(28,28,46,0.7) 0%,transparent 60%);"></div>
+        <div style="position:absolute;bottom:1.5rem;left:1.5rem;right:1.5rem;">
+          <p style="color:#FFD166;font-weight:700;font-size:1rem;margin-bottom:0.25rem;">30.4 million km²</p>
+          <p style="color:rgba(255,255,255,0.8);font-size:0.85rem;">The world's second-largest continent by area and population</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURED COUNTRY ===================== -->
+<section class="section" style="background:#fff;">
+  <div class="section-header">
+    <div class="section-tag">⭐ Featured Country</div>
+    <h2 class="section-title">Nigeria — Africa's Giant</h2>
+    <p class="section-subtitle">Africa's most populous nation, largest economy, and cultural powerhouse. Explore all 6 topic pages.</p>
+  </div>
+  <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;">
+    <a href="countries/nigeria.html" onclick="sessionStorage.setItem('ngTab','history')"
+       style="background:linear-gradient(135deg,#E8922A,#C0392B);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">📜</div>
+      <div style="font-weight:700;font-size:0.95rem;">History</div>
+    </a>
+    <a href="countries/nigeria.html"
+       style="background:linear-gradient(135deg,#2980B9,#16A085);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">📊</div>
+      <div style="font-weight:700;font-size:0.95rem;">Current Status</div>
+    </a>
+    <a href="countries/nigeria.html"
+       style="background:linear-gradient(135deg,#27AE60,#00B4D8);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">💰</div>
+      <div style="font-weight:700;font-size:0.95rem;">Economy</div>
+    </a>
+    <a href="countries/nigeria.html"
+       style="background:linear-gradient(135deg,#8E44AD,#2980B9);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">🏛️</div>
+      <div style="font-weight:700;font-size:0.95rem;">Tourism</div>
+    </a>
+    <a href="countries/nigeria.html"
+       style="background:linear-gradient(135deg,#F4622A,#8E44AD);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">🛕</div>
+      <div style="font-weight:700;font-size:0.95rem;">Ancient Religions</div>
+    </a>
+    <a href="countries/nigeria.html"
+       style="background:linear-gradient(135deg,#E8922A,#27AE60);border-radius:var(--radius);padding:1.8rem 1.4rem;text-decoration:none;color:#fff;text-align:center;transition:transform .3s;display:block;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">🤝</div>
+      <div style="font-weight:700;font-size:0.95rem;">Tribalism</div>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <!-- small logo repeat -->
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:0.5rem;">
+        <svg width="42" height="42" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="fmg-n" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F4622A"/></linearGradient>
+            <linearGradient id="fmg-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+            <linearGradient id="fmg-e" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/></linearGradient>
+            <linearGradient id="fmg-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD"/><stop offset="100%" stop-color="#E63946"/></linearGradient>
+            <linearGradient id="fmg-arr" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+            <clipPath id="fAfricaClip">
+              <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z"/>
+            </clipPath>
+          </defs>
+          <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="url(#fmg-n)"/>
+          <g clip-path="url(#fAfricaClip)">
+            <rect x="14" y="3" width="20" height="18" rx="2" fill="url(#fmg-n)" opacity="0.8"/>
+            <rect x="34" y="3" width="20" height="16" rx="2" fill="url(#fmg-w)" opacity="0.8"/>
+            <rect x="14" y="22" width="18" height="20" rx="2" fill="url(#fmg-w)" opacity="0.8"/>
+            <rect x="34" y="22" width="22" height="18" rx="2" fill="url(#fmg-e)" opacity="0.8"/>
+            <rect x="18" y="43" width="34" height="28" rx="2" fill="url(#fmg-s)" opacity="0.8"/>
+            <circle cx="23" cy="12" r="2.5" fill="#fff" opacity="0.35"/>
+            <circle cx="43" cy="9" r="2" fill="#fff" opacity="0.3"/>
+            <circle cx="34" cy="55" r="3" fill="#fff" opacity="0.3"/>
+          </g>
+          <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+          <g transform="translate(54,28)">
+            <path d="M0 7 L12 7 L12 4 L19 10 L12 16 L12 13 L0 13 Z" fill="url(#fmg-arr)"/>
+          </g>
+          <circle cx="74" cy="9" r="3" fill="#F5A623"/>
+        </svg>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;font-weight:900;">
+          Forward <span style="color:#F5A623;">Africa</span>
+        </div>
+      </div>
+      <p>A comprehensive digital guide to all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Regions</h4>
+      <a href="regions/north-africa.html">North Africa</a>
+      <a href="regions/west-africa.html">West Africa</a>
+      <a href="regions/east-africa.html">East Africa</a>
+      <a href="regions/central-africa.html">Central Africa</a>
+      <a href="regions/southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Featured Countries</h4>
+      <a href="countries/nigeria.html">Nigeria</a>
+      <a href="regions/west-africa.html">Ghana</a>
+      <a href="regions/east-africa.html">Kenya</a>
+      <a href="regions/north-africa.html">Egypt</a>
+      <a href="regions/southern-africa.html">South Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Topics</h4>
+      <a href="#">History</a>
+      <a href="#">Economy</a>
+      <a href="#">Tourism</a>
+      <a href="#">Ancient Religions</a>
+      <a href="#">Tribalism</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Forward Africa. All rights reserved.</span>
+    <span>Built with ❤️ for the continent</span>
+  </div>
+</footer>
+
+<!-- ===================== JS ===================== -->
+<script>
+  function toggleDropdown() {
+    const btn  = document.getElementById('regionBtn');
+    const menu = document.getElementById('regionMenu');
+    btn.classList.toggle('open');
+    menu.classList.toggle('open');
+  }
+  // Close on outside click
+  document.addEventListener('click', e => {
+    const dd = document.querySelector('.nav-dropdown');
+    if (dd && !dd.contains(e.target)) {
+      document.getElementById('regionBtn').classList.remove('open');
+      document.getElementById('regionMenu').classList.remove('open');
+    }
+  });
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+    });
+  });
+</script>
+</body>
+</html>

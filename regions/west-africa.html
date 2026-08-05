@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>West Africa – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo">
+    <svg class="nav-logo-img" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mapFill-WA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E63946"/><stop offset="20%" stop-color="#F4622A"/>
+      <stop offset="40%" stop-color="#F5A623"/><stop offset="60%" stop-color="#27AE60"/>
+      <stop offset="80%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/>
+    </linearGradient>
+    <linearGradient id="p1-WA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946" stop-opacity="0.85"/><stop offset="100%" stop-color="#F4622A" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="p2-WA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623" stop-opacity="0.9"/><stop offset="100%" stop-color="#FFD166" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p3-WA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60" stop-opacity="0.9"/><stop offset="100%" stop-color="#00B4D8" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p4-WA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9" stop-opacity="0.9"/><stop offset="100%" stop-color="#8E44AD" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p5-WA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD" stop-opacity="0.85"/><stop offset="100%" stop-color="#E63946" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="arr-WA" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+    <clipPath id="clip-WA">
+      <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="url(#mapFill-WA)"/>
+  <g clip-path="url(#clip-WA)">
+    <rect x="14" y="3" width="20" height="20" rx="3" fill="url(#p1-WA)" opacity="0.75"/>
+    <rect x="34" y="3" width="20" height="18" rx="3" fill="url(#p2-WA)" opacity="0.75"/>
+    <rect x="14" y="24" width="18" height="22" rx="3" fill="url(#p3-WA)" opacity="0.75"/>
+    <rect x="34" y="24" width="22" height="20" rx="3" fill="url(#p4-WA)" opacity="0.75"/>
+    <rect x="18" y="47" width="36" height="30" rx="3" fill="url(#p5-WA)" opacity="0.75"/>
+    <circle cx="23" cy="13" r="3" fill="#fff" opacity="0.35"/>
+    <circle cx="43" cy="10" r="2.5" fill="#fff" opacity="0.3"/>
+    <circle cx="35" cy="58" r="3.5" fill="#fff" opacity="0.3"/>
+    <path d="M29 18 L32 14 L35 18 L32 22 Z" fill="#fff" opacity="0.25"/>
+  </g>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <g transform="translate(56,30)"><path d="M0 8 L14 8 L14 4 L22 12 L14 20 L14 16 L0 16 Z" fill="url(#arr-WA)"/></g>
+  <circle cx="76" cy="10" r="3.5" fill="#F5A623"/>
+</svg>
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
+        <a href="east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
+        <a href="central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
+        <a href="southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="region-hero">
+  <div class="region-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1489493887464-892be6d1daae?w=1600&q=80');"></div>
+  <div class="region-hero-overlay"></div>
+  <div class="region-hero-content">
+    <div class="region-breadcrumb"><a href="../index.html">Home</a><span>›</span><span>West Africa</span></div>
+    <h1>West Africa</h1>
+    <p>Sixteen nations pulsing with music, trade, tech, and the legacies of mighty empires. West Africa is Africa's most populous and dynamic region.</p>
+  </div>
+</section>
+
+<div class="region-intro-section">
+  <div class="region-intro-text">
+    <div class="section-tag" style="background:linear-gradient(135deg,#2DC653,#00B4D8);">🌿 West Africa</div>
+    <h2>Introduction to West Africa</h2>
+    <p>West Africa stretches from Mauritania in the northwest to Nigeria in the east, covering a diverse landscape from the Sahel in the north to tropical rainforests and Atlantic coastlines in the south. It is home to over 400 million people — more than any other African region.</p>
+    <p>The region was the cradle of powerful pre-colonial empires: the Ghana Empire (4th–11th century), the Mali Empire (13th–16th century) which produced Mansa Musa — once the richest man in history — and the Songhai Empire. These empires controlled trans-Saharan gold and salt trade routes that shaped global commerce.</p>
+    <p>Today, West Africa is a hub of Afrobeats music, Nollywood film, fintech innovation, and rapid urbanisation. Nigeria alone is Africa's largest economy, while Ghana is one of the continent's most stable democracies.</p>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:1.5rem;">
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#2DC653;">16</div><div style="font-size:0.8rem;color:#6B6B6B;">Countries</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#F5A623;">420M+</div><div style="font-size:0.8rem;color:#6B6B6B;">Population</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#00B4D8;">6.1M</div><div style="font-size:0.8rem;color:#6B6B6B;">km² Area</div>
+      </div>
+    </div>
+  </div>
+  <div class="region-map-card">
+    <!-- Real interactive map of West Africa via OpenStreetMap -->
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-17.5,4.5,15.5,23.5&amp;layer=mapnik"
+      style="width:100%;height:340px;border:none;display:block;"
+      title="Map of West Africa"
+      loading="lazy">
+    </iframe>
+    <div class="region-map-caption">📍 West Africa — 16 Countries along the Atlantic Coast</div>
+  </div>
+</div>
+
+<section class="countries-section">
+  <div class="countries-section-inner">
+    <div class="section-tag" style="background:linear-gradient(135deg,#2DC653,#00B4D8);">16 Countries</div>
+    <h2 class="section-title" style="color:var(--dark);">Explore West African Countries</h2>
+    <p class="section-subtitle">From the Gambia River to the Lagos megacity — discover every nation in the region.</p>
+    <div class="countries-grid">
+
+      <a href="../countries/nigeria.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1604212563354-546134b8004f?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nigeria – Lagos skyline"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ng.png" alt="Nigeria flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Nigeria</h3><p>Africa's most populous nation and largest economy. Home to Nollywood, Afrobeats, and a booming fintech scene.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/ghana.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1551009175-15bdf9dcb580?w=400&q=80" alt="Ghana – Accra"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/gh.png" alt="Ghana flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Ghana</h3><p>One of Africa's most stable democracies. Home to Cape Coast Castle, kente cloth, and the Black Star of Africa.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/senegal.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1703519600066-d2f2eef57267?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Senegal – Pink Lake Retba"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/sn.png" alt="Senegal flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Senegal</h3><p>The "Gateway to West Africa" — a democratic beacon with vibrant music, the Pink Lake, and the ancient city of Saint-Louis.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/cote-divoire.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=400&q=80" alt="Côte d'Ivoire – Abidjan"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ci.png" alt="Côte d'Ivoire flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Côte d'Ivoire</h3><p>West Africa's economic powerhouse, the world's largest cocoa producer, and home to the stunning Basilica of Our Lady of Peace.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/mali.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=400&q=80" alt="Mali – Djenne mosque"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ml.png" alt="Mali flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Mali</h3><p>Heart of the ancient Mali Empire, home to Timbuktu's ancient manuscripts and the Great Mosque of Djenné.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/guinea.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=400&q=80" alt="Guinea – Fouta Djallon highlands"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/gn.png" alt="Guinea flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Guinea</h3><p>The "Water Tower of West Africa" — rich in bauxite and home to the Fouta Djallon highlands.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/burkina-faso.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?w=400&q=80" alt="Burkina Faso – Ouagadougou"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/bf.png" alt="Burkina Faso flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Burkina Faso</h3><p>"Land of Upright People" — a landlocked nation with rich Mossi culture and the FESPACO pan-African film festival.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/benin.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80" alt="Benin – Ganvie stilt village"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/bj.png" alt="Benin flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Benin</h3><p>Birthplace of Vodun religion, home to the Kingdom of Dahomey, and the "Venice of Africa" — Ganvié stilt village.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/togo.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1602788526767-f09470bb8e0b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Togo – Lomé grand marché"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/tg.png" alt="Togo flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Togo</h3><p>A narrow sliver between Ghana and Benin, known for voodoo markets, waterfalls, and the port city of Lomé.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/sierra-leone.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80" alt="Sierra Leone – Freetown beach"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/sl.png" alt="Sierra Leone flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Sierra Leone</h3><p>A nation of stunning beaches, resilient people, and the Freetown Peninsula — now emerging from decades of conflict.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/liberia.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?w=400&q=80" alt="Liberia – rainforest coast"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/lr.png" alt="Liberia flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Liberia</h3><p>Africa's oldest republic, founded by freed American slaves, with lush rainforests and a unique cultural heritage.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/niger.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=400&q=80" alt="Niger – Sahara landscape"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ne.png" alt="Niger flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Niger</h3><p>A vast landlocked nation, largely Saharan, with the ancient city of Agadez and the spectacular Aïr Mountains.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/gambia.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80" alt="Gambia – River and beaches"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/gm.png" alt="Gambia flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Gambia</h3><p>Africa's smallest mainland nation — a sliver of river valley with warm beaches and vibrant bird life.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/guinea-bissau.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80" alt="Guinea-Bissau – Bijagós Archipelago"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/gw.png" alt="Guinea-Bissau flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Guinea-Bissau</h3><p>A small nation of mangroves, the Bijagós Archipelago UNESCO Biosphere Reserve, and rich Creole culture.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/cabo-verde.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=80" alt="Cabo Verde – volcanic islands"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/cv.png" alt="Cabo Verde flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Cabo Verde</h3><p>An archipelago of volcanic islands off the West African coast, known for its music (morna), beaches, and stable democracy.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/mauritania.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&q=80" alt="Mauritania – desert landscape"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/mr.png" alt="Mauritania flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Mauritania</h3><p>A bridge between North and West Africa, with ancient desert cities, iron ore wealth, and a nomadic heritage.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo-text" style="color:white;font-family:'Playfair Display',serif;font-size:1.4rem;">Forward<span style="color:#F5A623;display:block;">Africa</span></div>
+      <p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col"><h4>Regions</h4>
+      <a href="north-africa.html">North Africa</a><a href="west-africa.html">West Africa</a>
+      <a href="east-africa.html">East Africa</a><a href="central-africa.html">Central Africa</a>
+      <a href="southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col"><h4>Featured</h4>
+      <a href="../countries/nigeria.html">Nigeria</a><a href="../countries/ghana.html">Ghana</a>
+      <a href="../countries/senegal.html">Senegal</a><a href="../countries/mali.html">Mali</a>
+    </div>
+    <div class="footer-col"><h4>Topics</h4>
+      <a href="#">History</a><a href="#">Economy</a><a href="#">Tourism</a>
+      <a href="#">Ancient Religions</a><a href="#">Tribalism</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Forward Africa</span><span>Built with ❤️ for the continent</span></div>
+</footer>
+</body>
+</html>
+<script src="../nav.js"></script>

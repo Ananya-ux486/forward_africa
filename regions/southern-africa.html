@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Southern Africa – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo">
+    <svg class="nav-logo-img" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mapFill-SA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E63946"/><stop offset="20%" stop-color="#F4622A"/>
+      <stop offset="40%" stop-color="#F5A623"/><stop offset="60%" stop-color="#27AE60"/>
+      <stop offset="80%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/>
+    </linearGradient>
+    <linearGradient id="p1-SA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946" stop-opacity="0.85"/><stop offset="100%" stop-color="#F4622A" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="p2-SA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623" stop-opacity="0.9"/><stop offset="100%" stop-color="#FFD166" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p3-SA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60" stop-opacity="0.9"/><stop offset="100%" stop-color="#00B4D8" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p4-SA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9" stop-opacity="0.9"/><stop offset="100%" stop-color="#8E44AD" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p5-SA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD" stop-opacity="0.85"/><stop offset="100%" stop-color="#E63946" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="arr-SA" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+    <clipPath id="clip-SA">
+      <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="url(#mapFill-SA)"/>
+  <g clip-path="url(#clip-SA)">
+    <rect x="14" y="3" width="20" height="20" rx="3" fill="url(#p1-SA)" opacity="0.75"/>
+    <rect x="34" y="3" width="20" height="18" rx="3" fill="url(#p2-SA)" opacity="0.75"/>
+    <rect x="14" y="24" width="18" height="22" rx="3" fill="url(#p3-SA)" opacity="0.75"/>
+    <rect x="34" y="24" width="22" height="20" rx="3" fill="url(#p4-SA)" opacity="0.75"/>
+    <rect x="18" y="47" width="36" height="30" rx="3" fill="url(#p5-SA)" opacity="0.75"/>
+    <circle cx="23" cy="13" r="3" fill="#fff" opacity="0.35"/>
+    <circle cx="43" cy="10" r="2.5" fill="#fff" opacity="0.3"/>
+    <circle cx="35" cy="58" r="3.5" fill="#fff" opacity="0.3"/>
+    <path d="M29 18 L32 14 L35 18 L32 22 Z" fill="#fff" opacity="0.25"/>
+  </g>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <g transform="translate(56,30)"><path d="M0 8 L14 8 L14 4 L22 12 L14 20 L14 16 L0 16 Z" fill="url(#arr-SA)"/></g>
+  <circle cx="76" cy="10" r="3.5" fill="#F5A623"/>
+</svg>
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa</a>
+        <a href="west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa</a>
+        <a href="east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa</a>
+        <a href="central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa</a>
+        <a href="southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="region-hero">
+  <div class="region-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=1600&q=80');"></div>
+  <div class="region-hero-overlay"></div>
+  <div class="region-hero-content">
+    <div class="region-breadcrumb"><a href="../index.html">Home</a><span>›</span><span>Southern Africa</span></div>
+    <h1>Southern Africa</h1>
+    <p>From the Cape of Good Hope to the Kalahari Desert — Southern Africa blends spectacular wildlife, dramatic coastlines, and the complex heritage of colonialism and democracy.</p>
+  </div>
+</section>
+
+<div class="region-intro-section">
+  <div class="region-intro-text">
+    <div class="section-tag" style="background:linear-gradient(135deg,#7B2D8B,#1D6FA4);">🌍 Southern Africa</div>
+    <h2>Introduction to Southern Africa</h2>
+    <p>Southern Africa is the southernmost region of the continent, encompassing five countries: South Africa, Botswana, Namibia, Lesotho, and Eswatini. The region sits at the confluence of the Atlantic and Indian Oceans and ranges from the Namib Desert — the world's oldest — to the lush Drakensberg mountains.</p>
+    <p>South Africa dominates the region economically and politically, as the continent's most industrialised economy and home to Johannesburg — Africa's financial capital. Botswana has transformed itself from one of the world's poorest nations at independence into a middle-income country through responsible diamond revenue management.</p>
+    <p>The region's history is defined by the struggle against apartheid, the legacies of British and Boer colonialism, and the San (Bushmen) people — whose rock art in Namibia and South Africa dates back 27,000 years, making it among the oldest art traditions on Earth.</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem;">
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#7B2D8B;">5</div><div style="font-size:0.8rem;color:#6B6B6B;">Countries</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#F5A623;">75M+</div><div style="font-size:0.8rem;color:#6B6B6B;">Population</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#1D6FA4;">2.7M</div><div style="font-size:0.8rem;color:#6B6B6B;">km² Area</div>
+      </div>
+    </div>
+  </div>
+  <div class="region-map-card">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=11,-36,40,-16&amp;layer=mapnik"
+      style="width:100%;height:340px;border:none;display:block;"
+      title="Map of Southern Africa" loading="lazy">
+    </iframe>
+    <div class="region-map-caption">📍 Southern Africa — The Tip of the Continent</div>
+  </div>
+</div>
+
+<section class="countries-section">
+  <div class="countries-section-inner">
+    <div class="section-tag" style="background:linear-gradient(135deg,#7B2D8B,#1D6FA4);">5 Countries</div>
+    <h2 class="section-title" style="color:var(--dark);">Explore Southern African Countries</h2>
+    <p class="section-subtitle">Wildlife, diamonds, democracy, and dramatic landscapes at the tip of Africa.</p>
+    <div class="countries-grid">
+
+      <a href="../countries/south-africa.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=400&q=80" alt="South Africa – Cape Town Table Mountain"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/za.png" alt="South Africa flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>South Africa</h3><p>The "Rainbow Nation" — Table Mountain, Kruger National Park, Johannesburg, and the extraordinary journey from apartheid to democracy.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/botswana.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80" alt="Botswana – Okavango Delta"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/bw.png" alt="Botswana flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Botswana</h3><p>The Okavango Delta — UNESCO World Heritage Site — and the Chobe National Park, home to Africa's largest elephant population.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/namibia.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=400&q=80" alt="Namibia – Sossusvlei dunes"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/na.png" alt="Namibia flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Namibia</h3><p>Sossusvlei's towering red dunes, the Skeleton Coast, and the oldest desert on Earth — Namibia is a photographer's paradise.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/lesotho.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=400&q=80" alt="Lesotho – Drakensberg mountains"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ls.png" alt="Lesotho flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Lesotho</h3><p>A mountainous kingdom entirely surrounded by South Africa — the "Kingdom in the Sky" — with ancient San rock art and pony trekking routes.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/eswatini.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=400&q=80" alt="Eswatini – Hlane Royal National Park"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/sz.png" alt="Eswatini flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Eswatini</h3><p>Formerly Swaziland — one of Africa's last absolute monarchies, known for the vibrant Umhlanga reed dance and Hlane Royal National Park.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo-text" style="color:white;font-family:'Playfair Display',serif;font-size:1.4rem;">Forward<span style="color:#F5A623;display:block;">Africa</span></div>
+      <p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col"><h4>Regions</h4>
+      <a href="north-africa.html">North Africa</a><a href="west-africa.html">West Africa</a>
+      <a href="east-africa.html">East Africa</a><a href="central-africa.html">Central Africa</a>
+      <a href="southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col"><h4>Featured</h4>
+      <a href="../countries/south-africa.html">South Africa</a><a href="../countries/botswana.html">Botswana</a>
+      <a href="../countries/namibia.html">Namibia</a><a href="../countries/lesotho.html">Lesotho</a>
+    </div>
+    <div class="footer-col"><h4>Topics</h4>
+      <a href="#">History</a><a href="#">Economy</a><a href="#">Tourism</a>
+      <a href="#">Ancient Religions</a><a href="#">Tribalism</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Forward Africa</span><span>Built with ❤️ for the continent</span></div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

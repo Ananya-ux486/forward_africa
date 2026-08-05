@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Central Africa – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo">
+    <svg class="nav-logo-img" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mapFill-CA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E63946"/><stop offset="20%" stop-color="#F4622A"/>
+      <stop offset="40%" stop-color="#F5A623"/><stop offset="60%" stop-color="#27AE60"/>
+      <stop offset="80%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/>
+    </linearGradient>
+    <linearGradient id="p1-CA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946" stop-opacity="0.85"/><stop offset="100%" stop-color="#F4622A" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="p2-CA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623" stop-opacity="0.9"/><stop offset="100%" stop-color="#FFD166" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p3-CA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60" stop-opacity="0.9"/><stop offset="100%" stop-color="#00B4D8" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p4-CA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9" stop-opacity="0.9"/><stop offset="100%" stop-color="#8E44AD" stop-opacity="0.9"/></linearGradient>
+    <linearGradient id="p5-CA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD" stop-opacity="0.85"/><stop offset="100%" stop-color="#E63946" stop-opacity="0.85"/></linearGradient>
+    <linearGradient id="arr-CA" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+    <clipPath id="clip-CA">
+      <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="url(#mapFill-CA)"/>
+  <g clip-path="url(#clip-CA)">
+    <rect x="14" y="3" width="20" height="20" rx="3" fill="url(#p1-CA)" opacity="0.75"/>
+    <rect x="34" y="3" width="20" height="18" rx="3" fill="url(#p2-CA)" opacity="0.75"/>
+    <rect x="14" y="24" width="18" height="22" rx="3" fill="url(#p3-CA)" opacity="0.75"/>
+    <rect x="34" y="24" width="22" height="20" rx="3" fill="url(#p4-CA)" opacity="0.75"/>
+    <rect x="18" y="47" width="36" height="30" rx="3" fill="url(#p5-CA)" opacity="0.75"/>
+    <circle cx="23" cy="13" r="3" fill="#fff" opacity="0.35"/>
+    <circle cx="43" cy="10" r="2.5" fill="#fff" opacity="0.3"/>
+    <circle cx="35" cy="58" r="3.5" fill="#fff" opacity="0.3"/>
+    <path d="M29 18 L32 14 L35 18 L32 22 Z" fill="#fff" opacity="0.25"/>
+  </g>
+  <path d="M28 4 L38 3 L48 8 L52 16 L50 24 L55 30 L58 42 L56 52 L51 62 L45 72 L38 78 L31 74 L24 64 L18 52 L14 38 L15 24 L18 14 L23 8 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <g transform="translate(56,30)"><path d="M0 8 L14 8 L14 4 L22 12 L14 20 L14 16 L0 16 Z" fill="url(#arr-CA)"/></g>
+  <circle cx="76" cy="10" r="3.5" fill="#F5A623"/>
+</svg>
+    <div class="nav-logo-text"><span class="fw">FORWARD</span><span class="af">Africa</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa</a>
+        <a href="west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa</a>
+        <a href="east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa</a>
+        <a href="central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa</a>
+        <a href="southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="region-hero">
+  <div class="region-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1600&q=80');"></div>
+  <div class="region-hero-overlay"></div>
+  <div class="region-hero-content">
+    <div class="region-breadcrumb"><a href="../index.html">Home</a><span>›</span><span>Central Africa</span></div>
+    <h1>Central Africa</h1>
+    <p>The Congo Basin rainforest — the world's second lung — anchors a region of extraordinary natural wealth, diverse cultures, and immense untapped potential.</p>
+  </div>
+</section>
+
+<div class="region-intro-section">
+  <div class="region-intro-text">
+    <div class="section-tag" style="background:linear-gradient(135deg,#FF6B35,#E63946);">🌴 Central Africa</div>
+    <h2>Introduction to Central Africa</h2>
+    <p>Central Africa sits at the geographic heart of the continent, dominated by the vast Congo Basin — a rainforest second only to the Amazon in size and biodiversity. The region contains nine countries and is home to some of Africa's most remarkable wildlife, including forest elephants, western lowland gorillas, bonobos, and okapis.</p>
+    <p>The Democratic Republic of the Congo (DRC) alone holds an estimated $24 trillion in untapped mineral wealth — cobalt, coltan, gold, diamonds — making it potentially one of the world's richest nations. Yet decades of conflict have made it one of the most challenging environments for development.</p>
+    <p>Cameroon, dubbed "Africa in miniature," encompasses virtually every landscape found across the continent. Gabon and Equatorial Guinea, with their oil revenues and small populations, have among Africa's highest per capita incomes.</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem;">
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#FF6B35;">9</div><div style="font-size:0.8rem;color:#6B6B6B;">Countries</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#F5A623;">190M+</div><div style="font-size:0.8rem;color:#6B6B6B;">Population</div>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1rem 1.5rem;box-shadow:0 4px 16px rgba(0,0,0,0.08);text-align:center;">
+        <div style="font-size:1.8rem;font-weight:900;color:#E63946;">6.6M</div><div style="font-size:0.8rem;color:#6B6B6B;">km² Area</div>
+      </div>
+    </div>
+  </div>
+  <div class="region-map-card">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=8,-7,32,12&amp;layer=mapnik"
+      style="width:100%;height:340px;border:none;display:block;"
+      title="Map of Central Africa" loading="lazy">
+    </iframe>
+    <div class="region-map-caption">📍 Central Africa — Heart of the Continent</div>
+  </div>
+</div>
+
+<section class="countries-section">
+  <div class="countries-section-inner">
+    <div class="section-tag" style="background:linear-gradient(135deg,#FF6B35,#E63946);">9 Countries</div>
+    <h2 class="section-title" style="color:var(--dark);">Explore Central African Countries</h2>
+    <p class="section-subtitle">Rainforests, rivers, and remarkable cultures at Africa's core.</p>
+    <div class="countries-grid">
+
+      <a href="../countries/drc.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80" alt="DRC – Congo River"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/cd.png" alt="DRC flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>DR Congo</h3><p>Africa's second-largest country by area, with unimaginable natural wealth and the mighty Congo River.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/cameroon.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?w=400&q=80" alt="Cameroon – Mount Cameroon"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/cm.png" alt="Cameroon flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Cameroon</h3><p>"Africa in miniature" — rainforests, savannahs, mountains, beaches, and the active Mount Cameroon volcano.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/angola.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=400&q=80" alt="Angola – Luanda"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ao.png" alt="Angola flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Angola</h3><p>A major oil producer with stunning Atlantic coastlines, recovering from decades of civil war to become one of Africa's fastest-growing economies.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/chad.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=400&q=80" alt="Chad – Lake Chad"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/td.png" alt="Chad flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Chad</h3><p>A landlocked country bridging North and Central Africa, home to Lake Chad — a shrinking lifeline for millions — and the Tibesti Mountains.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/republic-of-congo.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=400&q=80" alt="Republic of Congo – Brazzaville"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/cg.png" alt="Republic of Congo flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Republic of Congo</h3><p>Brazzaville — one of Africa's twin capitals across a river — and vast Congo Basin forests rich in wildlife.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/car.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=400&q=80" alt="CAR – Dzanga-Sangha"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/cf.png" alt="CAR flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Central African Republic</h3><p>Home to Dzanga-Sangha Special Reserve — one of Africa's last great wilderness areas — with forest elephants and western lowland gorillas.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/gabon.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=400&q=80" alt="Gabon – Lopé National Park"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/ga.png" alt="Gabon flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Gabon</h3><p>80% forest-covered oil-rich nation with 13 national parks protecting outstanding biodiversity on the Atlantic coast.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/equatorial-guinea.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Equatorial Guinea – Malabo"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/gq.png" alt="Equatorial Guinea flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>Equatorial Guinea</h3><p>Africa's only Spanish-speaking country and one of the continent's highest per capita income nations thanks to offshore oil.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+      <a href="../countries/sao-tome.html" class="country-card">
+        <div class="country-card-img">
+          <img src="https://plus.unsplash.com/premium_photo-1670552850889-bb17cdebd2c3?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+          <div class="country-flag"><img src="https://flagcdn.com/w80/st.png" alt="São Tomé flag"/></div>
+        </div>
+        <div class="country-card-body"><h3>São Tomé &amp; Príncipe</h3><p>Two volcanic islands in the Gulf of Guinea straddling the Equator, known for fine cacao, biodiversity, and lush landscapes.</p></div>
+        <div class="country-card-arrow">Explore →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo-text" style="color:white;font-family:'Playfair Display',serif;font-size:1.4rem;">Forward<span style="color:#F5A623;display:block;">Africa</span></div>
+      <p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col"><h4>Regions</h4>
+      <a href="north-africa.html">North Africa</a><a href="west-africa.html">West Africa</a>
+      <a href="east-africa.html">East Africa</a><a href="central-africa.html">Central Africa</a>
+      <a href="southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col"><h4>Featured</h4>
+      <a href="../countries/drc.html">DR Congo</a><a href="../countries/cameroon.html">Cameroon</a>
+      <a href="../countries/angola.html">Angola</a><a href="../countries/gabon.html">Gabon</a>
+    </div>
+    <div class="footer-col"><h4>Topics</h4>
+      <a href="#">History</a><a href="#">Economy</a><a href="#">Tourism</a>
+      <a href="#">Ancient Religions</a><a href="#">Tribalism</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Forward Africa</span><span>Built with ❤️ for the continent</span></div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

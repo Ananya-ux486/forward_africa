@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Let's Go Shopping – Forward Africa | Africa's Marketplace</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="shopping-page.css"/>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+  <div class="nav-left">
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="regions/north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="regions/west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
+        <a href="regions/east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
+        <a href="regions/central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
+        <a href="regions/southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small></a>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="nav-logo nav-logo-center">
+    <svg class="nav-logo-img" viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="af-clip-s"><path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z"/></clipPath>
+        <linearGradient id="sms1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F4622A"/></linearGradient>
+        <linearGradient id="sms2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623"/><stop offset="100%" stop-color="#FFD166"/></linearGradient>
+        <linearGradient id="sms3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+        <linearGradient id="sms4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/></linearGradient>
+        <linearGradient id="sms5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#16A085"/><stop offset="100%" stop-color="#27AE60"/></linearGradient>
+        <linearGradient id="sms6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD"/><stop offset="100%" stop-color="#E63946"/></linearGradient>
+        <linearGradient id="sms7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4622A"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+        <linearGradient id="sms8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00B4D8"/><stop offset="100%" stop-color="#2980B9"/></linearGradient>
+      </defs>
+      <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="#111"/>
+      <rect x="18" y="2"  width="13" height="11" fill="url(#sms1)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="2"  width="13" height="11" fill="url(#sms3)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="2"  width="13" height="11" fill="url(#sms2)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="2"  width="14" height="11" fill="url(#sms6)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="13" width="13" height="11" fill="url(#sms5)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="13" width="13" height="11" fill="url(#sms7)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="13" width="13" height="11" fill="url(#sms4)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="13" width="14" height="11" fill="url(#sms1)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="24" width="13" height="11" fill="url(#sms2)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="24" width="13" height="11" fill="url(#sms8)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="24" width="13" height="11" fill="url(#sms5)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="24" width="14" height="11" fill="url(#sms3)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="35" width="13" height="11" fill="url(#sms6)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="35" width="13" height="11" fill="url(#sms1)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="35" width="13" height="11" fill="url(#sms7)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="35" width="14" height="11" fill="url(#sms4)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="46" width="13" height="11" fill="url(#sms3)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="46" width="13" height="11" fill="url(#sms5)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="46" width="13" height="11" fill="url(#sms2)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="46" width="14" height="11" fill="url(#sms8)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="57" width="13" height="11" fill="url(#sms4)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="57" width="13" height="11" fill="url(#sms2)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="57" width="13" height="11" fill="url(#sms6)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="57" width="14" height="11" fill="url(#sms1)" clip-path="url(#af-clip-s)"/>
+      <rect x="18" y="68" width="13" height="12" fill="url(#sms7)" clip-path="url(#af-clip-s)"/>
+      <rect x="31" y="68" width="13" height="12" fill="url(#sms3)" clip-path="url(#af-clip-s)"/>
+      <rect x="44" y="68" width="13" height="12" fill="url(#sms1)" clip-path="url(#af-clip-s)"/>
+      <rect x="57" y="68" width="14" height="12" fill="url(#sms5)" clip-path="url(#af-clip-s)"/>
+      <g clip-path="url(#af-clip-s)" stroke="#fff" stroke-width="0.5" opacity="0.3">
+        <line x1="31" y1="2" x2="31" y2="90"/><line x1="44" y1="2" x2="44" y2="90"/><line x1="57" y1="2" x2="57" y2="90"/>
+        <line x1="18" y1="13" x2="75" y2="13"/><line x1="18" y1="24" x2="75" y2="24"/><line x1="18" y1="35" x2="75" y2="35"/>
+        <line x1="18" y1="46" x2="75" y2="46"/><line x1="18" y1="57" x2="75" y2="57"/><line x1="18" y1="68" x2="75" y2="68"/>
+      </g>
+      <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+      <path d="M63 14 C72 6, 85 4, 95 10"  fill="none" stroke="#E63946" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M64 20 C76 10, 91 8, 103 16" fill="none" stroke="#2980B9" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M65 27 C79 14, 97 13, 110 22" fill="none" stroke="#27AE60" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="fw">Forward</span>
+      <span class="af">Africa</span>
+    </div>
+  </a>
+
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="b2b.html">B2B</a>
+    <a href="shopping.html" class="nav-btn-shop active">🛒 Let's Go Shopping</a>
+  </div>
+
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="b2b.html">💼 B2B Marketplace</a>
+    <a href="shopping.html" style="color:#E8922A;font-weight:700;">🛒 Let's Go Shopping</a>
+    <div class="region-label">Africa By Region</div>
+    <a href="regions/north-africa.html">🏜️ North Africa</a>
+    <a href="regions/west-africa.html">🌿 West Africa</a>
+    <a href="regions/east-africa.html">🦁 East Africa</a>
+    <a href="regions/central-africa.html">🌴 Central Africa</a>
+    <a href="regions/southern-africa.html">🌍 Southern Africa</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="shop-page-hero">
+  <!-- Kente stripe top -->
+  <div class="shop-kente-top"></div>
+  <div class="shop-hero-bg"></div>
+  <div class="shop-hero-overlay"></div>
+  <div class="shop-hero-content">
+    <div class="shop-hero-eyebrow">🛒 B2C Marketplace</div>
+    <h1>Let's Start Shopping<br/><span>In Africa</span></h1>
+    <p>Browse companies and products from across all 54 African nations — select a region, pick a country, and discover what Africa has to offer.</p>
+    <div class="shop-hero-btns">
+      <a href="#shop-main" class="btn-primary">🌍 Start Exploring</a>
+      <a href="b2b.html" class="btn-secondary">💼 List Your Business</a>
+    </div>
+    <div class="shop-hero-flags">
+      <span title="Nigeria">🇳🇬</span><span title="Ghana">🇬🇭</span><span title="Kenya">🇰🇪</span>
+      <span title="South Africa">🇿🇦</span><span title="Egypt">🇪🇬</span><span title="Morocco">🇲🇦</span>
+      <span title="Ethiopia">🇪🇹</span><span title="Tanzania">🇹🇿</span><span title="Senegal">🇸🇳</span>
+      <span title="Côte d'Ivoire">🇨🇮</span><span title="Rwanda">🇷🇼</span><span title="Cameroon">🇨🇲</span>
+      <span title="Zimbabwe">🇿🇼</span><span title="Botswana">🇧🇼</span><span title="Tunisia">🇹🇳</span>
+      <span>+39 more</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MAIN SHOPPING AREA ===================== -->
+<section class="shop-main-section" id="shop-main">
+
+  <!-- Kente stripe -->
+  <div class="shop-kente-stripe"></div>
+
+  <div class="shop-main-body">
+
+    <div class="shop-main-header">
+      <div class="section-tag">Browse by Region &amp; Country</div>
+      <h2 class="section-title">Let's Start Shopping In Africa</h2>
+      <p class="section-subtitle">Select a region below to explore companies from each country — grouped by product and sector.</p>
+    </div>
+
+    <!-- Region Tabs -->
+    <div class="shopping-tabs">
+      <button class="shop-tab active" onclick="showShopRegion('west', this)">🌿 West Africa</button>
+      <button class="shop-tab" onclick="showShopRegion('east', this)">🦁 East Africa</button>
+      <button class="shop-tab" onclick="showShopRegion('north', this)">🏜️ North Africa</button>
+      <button class="shop-tab" onclick="showShopRegion('central', this)">🌴 Central Africa</button>
+      <button class="shop-tab" onclick="showShopRegion('south', this)">🌍 Southern Africa</button>
+    </div>
+
+    <!-- WEST AFRICA -->
+    <div class="shop-region active" id="shop-west">
+      <div class="shop-countries-grid">
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#27AE60,#00B4D8);">
+            <span class="shop-flag">🇳🇬</span><h3>Nigeria</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Dangote Industries</li><li>Flutterwave</li><li>Paystack</li>
+            <li>Innoson Vehicle Manufacturing</li><li>Zenith Bank</li><li>MTN Nigeria</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F5A623,#C0392B);">
+            <span class="shop-flag">🇬🇭</span><h3>Ghana</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Tullow Oil Ghana</li><li>Vodafone Ghana</li><li>AngloGold Ashanti</li>
+            <li>Ghana Commercial Bank</li><li>Accra Brewery</li><li>Melcom Group</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#8E44AD);">
+            <span class="shop-flag">🇸🇳</span><h3>Senegal</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Sonatel (Orange)</li><li>CBAO Groupe Attijariwafa</li><li>Tigo Senegal</li>
+            <li>Groupe Mimran</li><li>InTouch SA</li><li>Transair Senegal</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E63946,#F4622A);">
+            <span class="shop-flag">🇨🇮</span><h3>Côte d'Ivoire</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>SIFCA Group</li><li>MTN Côte d'Ivoire</li><li>SGBCI Bank</li>
+            <li>Olam Ivoire</li><li>Air Côte d'Ivoire</li><li>CIE Energie</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#16A085,#27AE60);">
+            <span class="shop-flag">🇲🇱</span><h3>Mali</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Société Générale Mali</li><li>Orange Mali</li><li>SOTELMA</li>
+            <li>HUICOMA Oils</li><li>Malitel Telecom</li><li>BDM-SA Bank</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#8E44AD,#2980B9);">
+            <span class="shop-flag">🇧🇫</span><h3>Burkina Faso</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>SOFITEX Cotton</li><li>Airtel Burkina Faso</li><li>ONATEL</li>
+            <li>Ecobank Burkina</li><li>Coris Bank</li><li>Groupe Yam Pukri</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F4622A,#E8922A);">
+            <span class="shop-flag">🇬🇳</span><h3>Guinea</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>CBG Bauxite</li><li>Orange Guinea</li><li>MTN Guinea</li>
+            <li>Ecobank Guinea</li><li>BGEEE Energy</li><li>Soguitex Textiles</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#00B4D8,#2980B9);">
+            <span class="shop-flag">🇹🇬</span><h3>Togo</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Togocel Telecom</li><li>Moov Togo</li><li>UTB Bank</li>
+            <li>SNPT Phosphates</li><li>Ecobank Togo</li><li>OTP Lomé</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EAST AFRICA -->
+    <div class="shop-region" id="shop-east">
+      <div class="shop-countries-grid">
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#16A085);">
+            <span class="shop-flag">🇰🇪</span><h3>Kenya</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Safaricom (M-Pesa)</li><li>Equity Bank</li><li>East African Breweries</li>
+            <li>Twiga Foods</li><li>KCB Group</li><li>Bamburi Cement</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E8922A,#C0392B);">
+            <span class="shop-flag">🇪🇹</span><h3>Ethiopia</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Ethiopian Airlines</li><li>Commercial Bank of Ethiopia</li><li>Ethiotelecom</li>
+            <li>META Abo Brewery</li><li>Addis Ababa Textile</li><li>MIDROC Ethiopia</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#27AE60,#F5A623);">
+            <span class="shop-flag">🇹🇿</span><h3>Tanzania</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Vodacom Tanzania</li><li>CRDB Bank</li><li>Tanzania Breweries</li>
+            <li>Twiga Cement</li><li>Air Tanzania</li><li>NMB Bank</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#8E44AD,#E63946);">
+            <span class="shop-flag">🇺🇬</span><h3>Uganda</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Stanbic Bank Uganda</li><li>MTN Uganda</li><li>Uganda Breweries</li>
+            <li>Hima Cement</li><li>Nile Breweries</li><li>Roofings Group</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#00B4D8,#8E44AD);">
+            <span class="shop-flag">🇷🇼</span><h3>Rwanda</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Bank of Kigali</li><li>MTN Rwanda</li><li>RwandAir</li>
+            <li>Inyange Industries</li><li>Crystal Telecom</li><li>Bralirwa Breweries</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F4622A,#27AE60);">
+            <span class="shop-flag">🇲🇿</span><h3>Mozambique</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Vodacom Mozambique</li><li>Banco Comercial</li><li>Mozal Aluminium</li>
+            <li>Cervejas de Moçambique</li><li>LAM Airlines</li><li>Petromoc</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#F5A623);">
+            <span class="shop-flag">🇲🇬</span><h3>Madagascar</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Air Madagascar</li><li>Orange Madagascar</li><li>BNI Madagascar</li>
+            <li>QMM Mining</li><li>STAR Breweries</li><li>THB Group</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#16A085,#2980B9);">
+            <span class="shop-flag">🇸🇴</span><h3>Somalia</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Hormuud Telecom</li><li>Premier Bank Somalia</li><li>Dahabshiil Group</li>
+            <li>Amal Bank</li><li>Somtel Telecom</li><li>Al-Baraka Somalia</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- NORTH AFRICA -->
+    <div class="shop-region" id="shop-north">
+      <div class="shop-countries-grid">
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E8922A,#C0392B);">
+            <span class="shop-flag">🇪🇬</span><h3>Egypt</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Orascom Group</li><li>Vodafone Egypt</li><li>EFG Hermes</li>
+            <li>Commercial International Bank</li><li>Egyptian Steel</li><li>EgyptAir</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#00B4D8);">
+            <span class="shop-flag">🇲🇦</span><h3>Morocco</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>OCP Group (Phosphates)</li><li>Maroc Telecom</li><li>Attijariwafa Bank</li>
+            <li>Royal Air Maroc</li><li>Banque Populaire</li><li>Lydec Utilities</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#27AE60,#2980B9);">
+            <span class="shop-flag">🇩🇿</span><h3>Algeria</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Sonatrach (Oil &amp; Gas)</li><li>Djezzy Telecom</li><li>Mobilis Algeria</li>
+            <li>Ooredoo Algeria</li><li>Air Algérie</li><li>BNA Bank</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F5A623,#E63946);">
+            <span class="shop-flag">🇹🇳</span><h3>Tunisia</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Ooredoo Tunisia</li><li>Tunisie Telecom</li><li>Banque de Tunisie</li>
+            <li>Poulina Group</li><li>Tunisair</li><li>SFBT Beverages</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#8E44AD,#2980B9);">
+            <span class="shop-flag">🇱🇾</span><h3>Libya</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>National Oil Corporation</li><li>Libyana Telecom</li><li>Al-Madar Telecom</li>
+            <li>Libyan Iron &amp; Steel</li><li>Sahara Bank</li><li>Wahaa Bank</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#16A085,#F5A623);">
+            <span class="shop-flag">🇸🇩</span><h3>Sudan</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Zain Sudan</li><li>MTN Sudan</li><li>Bank of Khartoum</li>
+            <li>Sudan Airways</li><li>Kenana Sugar</li><li>DAL Group</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E63946,#8E44AD);">
+            <span class="shop-flag">🇲🇷</span><h3>Mauritania</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Mauritel Telecom</li><li>Mattel Telecom</li><li>SNIM Iron Ore</li>
+            <li>Banque Mauritanienne</li><li>Mauripost</li><li>GBM Mauritania</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CENTRAL AFRICA -->
+    <div class="shop-region" id="shop-central">
+      <div class="shop-countries-grid">
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F4622A,#C0392B);">
+            <span class="shop-flag">🇨🇩</span><h3>DR Congo</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Gécamines Mining</li><li>Vodacom DRC</li><li>Airtel DRC</li>
+            <li>Rawbank</li><li>Congo Airways</li><li>BRALIMA Breweries</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#27AE60,#16A085);">
+            <span class="shop-flag">🇨🇲</span><h3>Cameroon</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>MTN Cameroon</li><li>Orange Cameroon</li><li>SONARA Refinery</li>
+            <li>Brasseries du Cameroun</li><li>SCB Cameroun Bank</li><li>Chanas Assurances</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#8E44AD);">
+            <span class="shop-flag">🇬🇦</span><h3>Gabon</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>COMILOG Manganese</li><li>Airtel Gabon</li><li>Gabon Telecom</li>
+            <li>BGFI Bank</li><li>Air Gabon</li><li>SEEG Utilities</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E8922A,#27AE60);">
+            <span class="shop-flag">🇨🇬</span><h3>Congo (Brazzaville)</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>SNPC Oil</li><li>Airtel Congo</li><li>MTN Congo</li>
+            <li>BGFI Bank Congo</li><li>LCDE Breweries</li><li>ONPT Telecom</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#8E44AD,#F4622A);">
+            <span class="shop-flag">🇹🇩</span><h3>Chad</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>SHT Telecom</li><li>Airtel Chad</li><li>Ecobank Chad</li>
+            <li>ESSO Chad</li><li>CBT Bank</li><li>COTONTCHAD Cotton</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#00B4D8,#27AE60);">
+            <span class="shop-flag">🇨🇫</span><h3>Central African Rep.</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Orange CAR</li><li>Telecel CAR</li><li>BDEAC Bank</li>
+            <li>SOCACIG Beverages</li><li>ENERCA Energy</li><li>SOGACA Agriculture</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SOUTHERN AFRICA -->
+    <div class="shop-region" id="shop-south">
+      <div class="shop-countries-grid">
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#2980B9,#27AE60);">
+            <span class="shop-flag">🇿🇦</span><h3>South Africa</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Naspers / Prosus</li><li>MTN Group</li><li>Standard Bank</li>
+            <li>Anglo American</li><li>Sasol Energy</li><li>Woolworths SA</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#E8922A,#8E44AD);">
+            <span class="shop-flag">🇿🇼</span><h3>Zimbabwe</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Econet Wireless</li><li>Zimbabwe Platinum Mines</li><li>Delta Beverages</li>
+            <li>Innscor Africa</li><li>FBC Bank</li><li>Zimbabwe Stock Exchange</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#16A085,#2980B9);">
+            <span class="shop-flag">🇧🇼</span><h3>Botswana</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Debswana Diamonds</li><li>Mascom Wireless</li><li>Orange Botswana</li>
+            <li>First National Bank BW</li><li>Botswana Meat Commission</li><li>Air Botswana</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#F4622A,#E8922A);">
+            <span class="shop-flag">🇳🇦</span><h3>Namibia</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>MTC Namibia</li><li>Telecom Namibia</li><li>Bank Windhoek</li>
+            <li>Namibia Breweries</li><li>NamPower</li><li>Air Namibia</li>
+          </ul>
+        </div>
+
+        <div class="shop-country-card">
+          <div class="shop-country-header" style="background:linear-gradient(135deg,#8E44AD,#00B4D8);">
+            <span class="shop-flag">🇿🇲</span><h3>Zambia</h3>
+          </div>
+          <ul class="shop-companies">
+            <li>Airtel Zambia</li><li>MTN Zambia</li><li>Zambia National Commercial Bank</li>
+            <li>Zambia Sugar</li><li>Zambia Breweries</li><li>ZCCM Investments</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /.shop-main-body -->
+</section>
+
+<!-- ===================== B2B CALLOUT ===================== -->
+<section class="shop-b2b-callout">
+  <div class="shop-b2b-callout-inner">
+    <div class="shop-callout-text">
+      <span class="shop-callout-badge">💼 For Businesses</span>
+      <h2>Want to Be Listed Here?</h2>
+      <p>Get your business in front of consumers and partners across all 54 African nations. Dedicated landing page, website design included — just <strong>£200 per year</strong>.</p>
+    </div>
+    <a href="b2b.html" class="btn-primary">Explore B2B Plans →</a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem;">
+        <svg width="52" height="46" viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="sfooter-clip"><path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z"/></clipPath>
+            <linearGradient id="sfooter1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E8922A"/><stop offset="100%" stop-color="#C0392B"/></linearGradient>
+          </defs>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="#111"/>
+          <rect x="18" y="2" width="57" height="86" fill="url(#sfooter1)" clip-path="url(#sfooter-clip)" opacity="0.8"/>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+          <path d="M63 14 C72 6, 85 4, 95 10" fill="none" stroke="#E63946" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M64 20 C76 10, 91 8, 103 16" fill="none" stroke="#2980B9" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M65 27 C79 14, 97 13, 110 22" fill="none" stroke="#27AE60" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;font-weight:900;">
+          Forward <span style="background:linear-gradient(90deg,#E63946,#F5A623,#27AE60,#2980B9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Africa</span>
+        </div>
+      </div>
+      <p>Africa's consumer marketplace — browse companies across all 54 nations.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Regions</h4>
+      <a href="regions/north-africa.html">North Africa</a>
+      <a href="regions/west-africa.html">West Africa</a>
+      <a href="regions/east-africa.html">East Africa</a>
+      <a href="regions/central-africa.html">Central Africa</a>
+      <a href="regions/southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <a href="index.html">Home</a>
+      <a href="b2b.html">B2B Marketplace</a>
+      <a href="shopping.html">Let's Go Shopping</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Involved</h4>
+      <a href="mailto:hello@forwardafrica.com">Contact Us</a>
+      <a href="b2b.html">List Your Business</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Forward Africa. All rights reserved.</span>
+    <span>Built with ❤️ for the continent</span>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+  function showShopRegion(region, btn) {
+    document.querySelectorAll('.shop-region').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.shop-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('shop-' + region).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>

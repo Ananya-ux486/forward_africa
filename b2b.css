@@ -1,0 +1,561 @@
+/* ===================================================
+   B2B PAGE — Dedicated styles
+   =================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ── Nav button for shopping ── */
+.nav-btn-shop {
+  background: linear-gradient(135deg, #E8922A, #C0392B) !important;
+  color: #fff !important;
+  border-radius: 50px !important;
+  padding: 0.45rem 1.1rem !important;
+  font-weight: 700 !important;
+  transition: all .25s ease !important;
+  box-shadow: 0 3px 14px rgba(232,146,42,0.35);
+}
+.nav-btn-shop:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232,146,42,0.5) !important;
+  background: linear-gradient(135deg, #F4622A, #E8922A) !important;
+}
+.nav-btn-shop.active {
+  background: linear-gradient(135deg, #F4622A, #E8922A) !important;
+}
+
+/* ── HERO ── */
+.b2b-page-hero {
+  min-height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-top: 72px;
+  overflow: hidden;
+}
+.b2b-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1600&q=80') center/cover no-repeat;
+}
+.b2b-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(10, 8, 30, 0.92) 0%,
+    rgba(10, 8, 30, 0.80) 30%,
+    rgba(10, 8, 30, 0.45) 55%,
+    rgba(10, 8, 30, 0.10) 75%
+  );
+}
+.b2b-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+  padding: 3rem 2rem 3rem 5%;
+}
+.b2b-hero-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #27AE60, #00B4D8);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 0.45rem 1.4rem;
+  border-radius: 50px;
+  margin-bottom: 1.3rem;
+  box-shadow: 0 4px 20px rgba(39,174,96,0.45);
+}
+.b2b-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  color: #fff;
+  line-height: 1.08;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 3px 20px rgba(0,0,0,0.5);
+}
+.b2b-hero-content h1 span {
+  background: linear-gradient(135deg, #FFD166, #27AE60, #00B4D8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.b2b-hero-content p {
+  color: rgba(255,255,255,0.82);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+.b2b-hero-content p strong { color: #FFD166; }
+.b2b-hero-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+.b2b-hero-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.b2b-hstat strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: #FFD166;
+  line-height: 1;
+}
+.b2b-hstat span {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 3px;
+  display: block;
+}
+
+/* ── OFFER STRIP ── */
+.b2b-offer-strip {
+  background: linear-gradient(135deg, #1C1C2E, #2D1B4E);
+  padding: 4rem 2rem;
+  border-top: 4px solid #27AE60;
+}
+.b2b-offer-strip-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+.b2b-offer-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 18px;
+  padding: 2rem 1.6rem;
+  text-align: center;
+  transition: all .3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.b2b-offer-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #27AE60, #00B4D8);
+}
+.b2b-offer-card:hover {
+  background: rgba(255,255,255,0.09);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+.b2b-oc-icon {
+  font-size: 2.6rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.b2b-offer-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 0.6rem;
+}
+.b2b-offer-card p {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+/* ── PLANS SECTION ── */
+.b2b-plans-section {
+  background: #fff;
+  padding: 5rem 2rem;
+}
+.b2b-plans-inner { max-width: 1200px; margin: 0 auto; }
+.b2b-plans-header { text-align: center; margin-bottom: 3.5rem; }
+.b2b-plans-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.b2b-plan-card {
+  background: #fff;
+  border: 2px solid rgba(0,0,0,0.06);
+  border-radius: 24px;
+  padding: 2.5rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  transition: all .35s ease;
+  position: relative;
+  overflow: hidden;
+}
+.b2b-plan-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.13);
+}
+.b2b-plan-top-bar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #27AE60, #00B4D8);
+}
+.b2b-bar-tourism {
+  background: linear-gradient(90deg, #E8922A, #C0392B) !important;
+}
+.b2b-plan-badge {
+  display: inline-block;
+  background: rgba(39,174,96,0.12);
+  color: #27AE60;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  border: 1px solid rgba(39,174,96,0.3);
+  width: fit-content;
+}
+.b2b-badge-tourism {
+  background: rgba(232,146,42,0.12) !important;
+  color: #E8922A !important;
+  border-color: rgba(232,146,42,0.3) !important;
+}
+.b2b-plan-icon { font-size: 3rem; line-height: 1; }
+.b2b-plan-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  color: #1C1C2E;
+  margin: 0;
+}
+.b2b-plan-price {
+  font-size: 2.6rem;
+  font-weight: 900;
+  font-family: 'Playfair Display', serif;
+  color: #27AE60;
+  line-height: 1;
+}
+.b2b-price-tourism { color: #E8922A !important; }
+.b2b-plan-price span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6B6B6B;
+  font-family: 'Poppins', sans-serif;
+}
+.b2b-plan-desc {
+  color: #6B6B6B;
+  font-size: 0.9rem;
+  line-height: 1.75;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+  margin: 0;
+}
+.b2b-who-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #999;
+}
+.b2b-who-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.b2b-who-chips span {
+  background: rgba(232,146,42,0.1);
+  color: #E8922A;
+  border: 1px solid rgba(232,146,42,0.25);
+  border-radius: 50px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.b2b-plan-features {
+  list-style: none;
+  padding: 0; margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.b2b-plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.86rem;
+  color: #2C2C2C;
+  line-height: 1.5;
+}
+.b2b-plan-features li strong { font-weight: 700; }
+.feat-dot {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.65rem; font-weight: 900;
+  flex-shrink: 0; margin-top: 1px;
+}
+.feat-green  { background: rgba(39,174,96,0.15);  color: #27AE60; }
+.feat-blue   { background: rgba(41,128,185,0.15); color: #2980B9; }
+.feat-gold   { background: rgba(255,209,102,0.2); color: #D4A017; }
+.feat-orange { background: rgba(232,146,42,0.15); color: #E8922A; }
+.b2b-plan-cta {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #27AE60, #00B4D8);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  font-size: 0.92rem;
+  font-family: 'Poppins', sans-serif;
+  margin-top: auto;
+  transition: transform .3s ease, box-shadow .3s ease;
+  box-shadow: 0 6px 24px rgba(39,174,96,0.3);
+}
+.b2b-plan-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(39,174,96,0.45);
+}
+.b2b-cta-tourism {
+  background: linear-gradient(135deg, #E8922A, #C0392B) !important;
+  box-shadow: 0 6px 24px rgba(232,146,42,0.3) !important;
+}
+.b2b-cta-tourism:hover {
+  box-shadow: 0 14px 40px rgba(232,146,42,0.45) !important;
+}
+
+/* ── COUNTRIES SECTION ── */
+.b2b-countries-section {
+  background: linear-gradient(135deg, #0D0D1A, #1a1200, #0A0D18);
+  padding: 5rem 2rem 6rem;
+  position: relative;
+  overflow: hidden;
+}
+.b2b-countries-section::before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #E8922A 0px, #E8922A 24px,
+    #C0392B 24px, #C0392B 48px,
+    #FFD166 48px, #FFD166 72px,
+    #27AE60 72px, #27AE60 96px,
+    #2980B9 96px, #2980B9 120px,
+    #8E44AD 120px, #8E44AD 144px
+  );
+}
+.b2b-countries-inner { max-width: 1400px; margin: 0 auto; }
+.b2b-countries-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.b2b-countries-header .section-title { color: #fff; }
+.b2b-countries-header .section-subtitle { color: rgba(255,255,255,0.55); }
+.b2b-countries-header .section-subtitle strong { color: #FFD166; }
+
+/* Region tabs */
+.b2b-region-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+.b2b-rtab {
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.6);
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 50px;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: all .3s ease;
+  white-space: nowrap;
+}
+.b2b-rtab:hover {
+  color: #fff;
+  border-color: rgba(39,174,96,0.5);
+  transform: translateY(-2px);
+}
+.b2b-rtab.active {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, #27AE60, #00B4D8);
+  box-shadow: 0 6px 28px rgba(39,174,96,0.45);
+  transform: translateY(-2px);
+}
+
+/* Region panels */
+.b2b-region { display: none; animation: fadeInUp .35s ease forwards; }
+.b2b-region.active { display: block; }
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Country grid */
+.b2b-country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.75rem;
+}
+.b2b-country-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  transition: all .35s ease;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+.b2b-country-card:hover {
+  transform: translateY(-10px) scale(1.015);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+  border-color: #FFD166;
+}
+.b2b-cc-header {
+  padding: 1.3rem 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.b2b-flag { font-size: 2.2rem; flex-shrink: 0; }
+.b2b-cc-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: #fff;
+  margin: 0;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.3);
+  font-weight: 900;
+}
+.b2b-cc-header small {
+  display: block;
+  color: rgba(255,255,255,0.65);
+  font-size: 0.73rem;
+  margin-top: 2px;
+}
+
+/* Sector list */
+.b2b-sector-list {
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+.b2b-sector-item {}
+.b2b-sector-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #E8922A;
+  margin-bottom: 0.35rem;
+}
+.b2b-sector-item ul {
+  list-style: none;
+  padding: 0; margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.b2b-sector-item ul li {
+  font-size: 0.82rem;
+  color: #2C2C2C;
+  padding: 0.35rem 0.8rem;
+  background: #FFF8F4;
+  border-radius: 7px;
+  border-left: 3px solid #E8922A;
+  font-weight: 500;
+  font-style: italic;
+  opacity: 0.75;
+}
+.b2b-list-btn {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #27AE60, #00B4D8);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  transition: all .3s ease;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+.b2b-list-btn:hover {
+  background: linear-gradient(135deg, #E8922A, #C0392B);
+}
+
+/* ── CTA BANNER ── */
+.b2b-cta-banner {
+  background: linear-gradient(135deg, #27AE60, #00B4D8, #2980B9);
+  padding: 4rem 2rem;
+}
+.b2b-cta-banner-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.b2b-cta-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.b2b-cta-text p {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.97rem;
+  line-height: 1.7;
+}
+.b2b-cta-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+.b2b-cta-note {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1100px) {
+  .b2b-offer-strip-inner { grid-template-columns: repeat(2, 1fr); }
+  .b2b-plans-grid { grid-template-columns: 1fr; max-width: 600px; margin: 0 auto; }
+}
+@media (max-width: 960px) {
+  .b2b-page-hero { min-height: 80vh; }
+  .b2b-hero-content { padding: 2rem 1.5rem 2rem 4%; }
+  .b2b-country-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
+  .b2b-cta-banner-inner { flex-direction: column; text-align: center; }
+  .b2b-cta-actions { align-items: center; }
+}
+@media (max-width: 600px) {
+  .b2b-page-hero { min-height: 100svh; }
+  .b2b-hero-content { padding: 1.5rem 1.2rem; max-width: 100%; }
+  .b2b-offer-strip { padding: 2.5rem 1.2rem; }
+  .b2b-offer-strip-inner { grid-template-columns: 1fr; gap: 1rem; }
+  .b2b-plans-section { padding: 3rem 1.2rem; }
+  .b2b-countries-section { padding: 3rem 1.2rem 4rem; }
+  .b2b-country-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .b2b-region-tabs { gap: 0.4rem; }
+  .b2b-rtab { font-size: 0.78rem; padding: 0.55rem 1rem; }
+  .b2b-hero-stats { gap: 1.2rem; }
+}

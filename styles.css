@@ -1,4 +1,4 @@
-﻿/* ===== FORWARD AFRICA â€“ LIGHT COLOURFUL THEME ===== */
+/* ===== FORWARD AFRICA – LIGHT COLOURFUL THEME ===== */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
 
 :root {
@@ -11,7 +11,7 @@
   --purple:    #8E44AD;
   --sky:       #00B4D8;
   --dark:      #1C1C2E;
-  --nav-bg:    #FDE8DC;          /* warm peachy pink â€“ matches image 3 navbar */
+  --nav-bg:    #FDE8DC;          /* warm peachy pink – matches image 3 navbar */
   --nav-border:#C0614A;
   --light:     #FFF8F4;
   --white:     #FFFFFF;
@@ -32,7 +32,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 
 /* ============================================================
-   NAVBAR  â€“ logo CENTER, region dropdown LEFT, links RIGHT
+   NAVBAR  – logo CENTER, region dropdown LEFT, links RIGHT
    ============================================================ */
 .navbar{
   position:fixed;top:0;left:0;right:0;z-index:1000;
@@ -45,32 +45,33 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   box-shadow:0 2px 16px rgba(0,0,0,0.10);
 }
 
-/* LEFT side â€“ region dropdown */
+/* LEFT side – region dropdown */
 .nav-left{
   display:flex;align-items:center;justify-content:flex-start;
 }
 
-/* CENTER â€“ logo */
+/* CENTER – logo */
 .nav-logo-center{
   display:flex;align-items:center;gap:10px;text-decoration:none;
   justify-self:center;
 }
 
-/* RIGHT side â€“ Home, About, Nigeria links */
+/* RIGHT side – Home, About, Nigeria links */
 .nav-right{
-  display:flex;align-items:center;gap:0.25rem;justify-content:flex-end;
+  display:flex;align-items:center;gap:0.6rem;justify-content:flex-end;
 }
 .nav-right a{
   color:#3D2B1F;text-decoration:none;
-  padding:0.45rem 1rem;border-radius:50px;
+  padding:0.45rem 1.1rem;border-radius:50px;
   font-size:0.88rem;font-weight:600;
   transition:all .25s ease;
+  white-space:nowrap;
 }
 .nav-right a:hover,.nav-right a.active{
   background:var(--nav-border);color:#fff;
 }
 
-/* ---- Logo (new colorful patterned design) ---- */
+/* ---- Logo (actual image logo) ---- */
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
 .nav-logo-img{width:72px;height:64px;filter:drop-shadow(0 2px 12px rgba(0,0,0,0.22));}
 .nav-logo-text{line-height:1.1;}
@@ -83,6 +84,24 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   background:linear-gradient(90deg,#E63946 0%,#F5A623 25%,#27AE60 55%,#2980B9 80%,#8E44AD 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
   display:block;line-height:1;
+}
+
+/* ---- Real image logo in navbar ---- */
+.nav-logo-real{
+  display:flex;align-items:center;text-decoration:none;
+  justify-self:center;
+}
+.nav-logo-real img{
+  height:58px;
+  width:auto;
+  object-fit:contain;
+  display:block;
+}
+@media(max-width:960px){
+  .nav-logo-real img{ height:46px; }
+}
+@media(max-width:600px){
+  .nav-logo-real img{ height:40px; }
 }
 
 /* ---- Nav links (kept for backward compat on other pages) ---- */
@@ -133,7 +152,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 
 /* ============================================================
-   HERO â€“ full-screen background matching reference image
+   HERO – full-screen background matching reference image
    (African savannah sunset, elephants, colorful pots, tribal textiles)
    ============================================================ */
 .hero{
@@ -161,25 +180,30 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   position:relative;z-index:2;
   text-align:left;
   padding:0 2rem 0 5%;
-  max-width:480px;
-  width:44%;
+  max-width:520px;
+  width:46%;
 }
 .hero-content h1{
   font-family:'Playfair Display',serif;
-  font-size:clamp(2.4rem,4vw,4rem);
-  color:#fff;line-height:1.1;
+  font-size:clamp(2.6rem,4.8vw,4.6rem);
+  color:#fff;line-height:1.12;
   text-shadow:0 3px 20px rgba(0,0,0,0.65);
-  margin-bottom:1rem;
+  margin-bottom:1.2rem;
 }
 .hero-content h1 span{
-  background:linear-gradient(135deg,#FFD166,#F4622A,#27AE60,#00B4D8);
+  /* "Africa" � big, vivid rainbow gradient */
+  font-size:1.25em;
+  display:block;
+  line-height:1;
+  background:linear-gradient(120deg,#FFD166 0%,#F4622A 22%,#E63946 38%,#8E44AD 55%,#2980B9 72%,#27AE60 88%,#00B4D8 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  filter:drop-shadow(0 2px 12px rgba(255,150,0,0.35));
 }
 .hero-content p{
-  color:rgba(255,255,255,0.92);
-  font-size:0.98rem;line-height:1.75;
-  max-width:420px;
-  margin:0 0 2rem;
+  color:rgba(255,255,255,0.88);
+  font-size:0.9rem;line-height:1.75;
+  max-width:400px;
+  margin:0;
   text-shadow:0 1px 8px rgba(0,0,0,0.5);
 }
 .hero-buttons{
@@ -210,7 +234,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 .btn-secondary:hover{background:rgba(255,255,255,0.3);border-color:#fff;}
 
-/* section-tag inside hero â€” left aligned */
+/* section-tag inside hero — left aligned */
 .hero-content .section-tag{display:inline-block;}
 .scroll-cue{
   position:absolute;bottom:2rem;left:4%;
@@ -391,7 +415,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .stat-pill .num{font-size:1.7rem;font-weight:900;font-family:'Playfair Display',serif;}
 .stat-pill .lbl{font-size:0.75rem;color:var(--text-light);margin-top:2px;}
 
-/* â”€â”€ Map card â€” wraps the Leaflet div â”€â”€ */
+/* ── Map card — wraps the Leaflet div ── */
 .region-map-card{
   background:#fff;
   border-radius:var(--radius);
@@ -430,7 +454,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 .leaflet-popup-tip-container{ display:block; }
 
-/* â”€â”€ Responsive â”€â”€ */
+/* ── Responsive ── */
 @media(max-width:900px){
   .region-intro-section{
     grid-template-columns:1fr;
@@ -675,7 +699,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .mobile-nav-overlay.open{display:block;}
 
 /* ============================================================
-   RESPONSIVE  â€”  TABLET  (â‰¤ 960px)
+   RESPONSIVE  —  TABLET  (≤ 960px)
    ============================================================ */
 @media(max-width:960px){
 
@@ -720,7 +744,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 
 /* ============================================================
-   RESPONSIVE  â€”  MOBILE  (â‰¤ 600px)
+   RESPONSIVE  —  MOBILE  (≤ 600px)
    ============================================================ */
 @media(max-width:600px){
 
@@ -834,18 +858,33 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   .region-hero-content p{ font-size:0.88rem; }
 }
 
-/* Region pages & country pages â€” logo left, links right layout */
+/* Region pages & country pages � 3-col layout matching homepage */
 .navbar:has(.nav-links){
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto 1fr;
 }
 .navbar .nav-logo{
   display:flex;align-items:center;gap:10px;text-decoration:none;
+  justify-self:center;
+}
+/* nav-links is the RIGHT side on region/country pages */
+.navbar .nav-links{
+  display:flex;align-items:center;gap:0.6rem;justify-content:flex-end;
+}
+.navbar .nav-links a{
+  color:#3D2B1F;text-decoration:none;
+  padding:0.45rem 1.1rem;border-radius:50px;
+  font-size:0.88rem;font-weight:600;
+  transition:all .25s ease;white-space:nowrap;
+}
+.navbar .nav-links a:hover,.navbar .nav-links a.active{
+  background:var(--nav-border);color:#fff;
 }
 
 @media(max-width:960px){
   .navbar:has(.nav-links){
     grid-template-columns: auto 1fr auto;
   }
+  .navbar .nav-logo{ justify-self:auto; }
 }
 .zone-header{
   background:var(--dark);color:var(--gold);padding:0.55rem 1.2rem;
@@ -867,11 +906,11 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 
 
 /* ============================================================
-   LET'S GO SHOPPING IN AFRICA  â€”  REDESIGNED
+   LET'S GO SHOPPING IN AFRICA  —  REDESIGNED
    Warm African sunset palette: terracotta, gold, amber, kente
    ============================================================ */
 
-/* â”€â”€ Section wrapper â”€â”€ */
+/* ── Section wrapper ── */
 .shopping-section {
   position: relative;
   padding: 0;
@@ -905,7 +944,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   padding: 5rem 2rem 6rem;
 }
 
-/* â”€â”€ Header â”€â”€ */
+/* ── Header ── */
 .shopping-header {
   text-align: center;
   margin-bottom: 3.5rem;
@@ -945,7 +984,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   line-height: 1.75;
 }
 
-/* â”€â”€ Region Tabs â”€â”€ */
+/* ── Region Tabs ── */
 .shopping-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -991,7 +1030,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   transform: translateY(-2px);
 }
 
-/* â”€â”€ Region panels â”€â”€ */
+/* ── Region panels ── */
 .shop-region {
   display: none;
   max-width: 1400px;
@@ -1005,14 +1044,14 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* â”€â”€ Country cards grid â”€â”€ */
+/* ── Country cards grid ── */
 .shop-countries-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
   gap: 1.75rem;
 }
 
-/* â”€â”€ Individual country card â”€â”€ */
+/* ── Individual country card ── */
 .shop-country-card {
   background: #fff;
   border-radius: 18px;
@@ -1039,7 +1078,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 /* Subtle tribal-dot pattern overlay */
 .shop-country-header::after {
-  content: 'â—† â—† â—† â—† â—† â—† â—† â—†';
+  content: '◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆';
   position: absolute;
   bottom: -6px;
   right: -4px;
@@ -1088,7 +1127,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   gap: 0.5rem;
 }
 .shop-companies li::before {
-  content: 'â–¸';
+  content: '▸';
   font-size: 0.65rem;
   color: #E8922A;
   flex-shrink: 0;
@@ -1100,14 +1139,14 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   transform: translateX(4px);
 }
 
-/* â”€â”€ Per-region colour accent on hover border â”€â”€ */
+/* ── Per-region colour accent on hover border ── */
 #shop-west   .shop-country-card:hover { border-color: #27AE60; }
 #shop-east   .shop-country-card:hover { border-color: #2980B9; }
 #shop-north  .shop-country-card:hover { border-color: #E8922A; }
 #shop-central .shop-country-card:hover { border-color: #F4622A; }
 #shop-south  .shop-country-card:hover { border-color: #8E44AD; }
 
-/* â”€â”€ Bottom kente stripe â”€â”€ */
+/* ── Bottom kente stripe ── */
 .shopping-section::after {
   content: '';
   display: block;
@@ -1123,7 +1162,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   );
 }
 
-/* â”€â”€ Responsive â”€â”€ */
+/* ── Responsive ── */
 @media (max-width: 960px) {
   .shop-countries-grid {
     grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
@@ -1356,7 +1395,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 
 /* ============================================================
-   B2B SECTION — FINAL CLEAN VERSION
+   B2B SECTION � FINAL CLEAN VERSION
    ============================================================ */
 .b2b-section {
   background: linear-gradient(135deg, #1C1C2E 0%, #2D1B4E 55%, #1a2a1a 100%);
@@ -1375,7 +1414,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 .b2b-inner { max-width: 1400px; margin: 0 auto; }
 
-/* ── TOP HEADER ── */
+/* -- TOP HEADER -- */
 .b2b-top-header {
   text-align: center;
   margin-bottom: 3.5rem;
@@ -1408,7 +1447,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   line-height: 1.8;
 }
 
-/* ── TWO OFFER PANELS ── */
+/* -- TWO OFFER PANELS -- */
 .b2b-offers-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1583,7 +1622,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 .b2b-cta-tourism:hover { box-shadow: 0 14px 40px rgba(232,146,42,0.5); }
 
-/* ── REASSURANCE BAR ── */
+/* -- REASSURANCE BAR -- */
 .b2b-reassure-bar {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1608,7 +1647,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   font-size: 0.74rem; line-height: 1.4;
 }
 
-/* ── RESPONSIVE ── */
+/* -- RESPONSIVE -- */
 @media (max-width: 960px) {
   .b2b-offers-grid { grid-template-columns: 1fr; gap: 1.5rem; }
   .b2b-reassure-bar { grid-template-columns: repeat(2, 1fr); }
@@ -1620,4 +1659,214 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   .b2b-offer-title { font-size: 1.35rem; }
   .b2b-offer-price { font-size: 1.9rem; }
   .b2b-reassure-bar { grid-template-columns: 1fr; gap: 0.9rem; padding: 1.2rem; }
+}
+
+/* ============================================================
+   NAV BUTTONS � B2B & Let's Go Shopping
+   ============================================================ */
+.nav-btn-b2b {
+  background: linear-gradient(135deg, #27AE60, #00B4D8) !important;
+  color: #fff !important;
+  border-radius: 50px !important;
+  padding: 0.45rem 1.1rem !important;
+  font-weight: 700 !important;
+  transition: all .25s ease !important;
+  box-shadow: 0 3px 14px rgba(39,174,96,0.35);
+}
+.nav-btn-b2b:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(39,174,96,0.5) !important;
+  background: linear-gradient(135deg, #16A085, #27AE60) !important;
+}
+.nav-btn-shop {
+  background: linear-gradient(135deg, #E8922A, #C0392B) !important;
+  color: #fff !important;
+  border-radius: 50px !important;
+  padding: 0.45rem 1.1rem !important;
+  font-weight: 700 !important;
+  transition: all .25s ease !important;
+  box-shadow: 0 3px 14px rgba(232,146,42,0.35);
+}
+.nav-btn-shop:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232,146,42,0.5) !important;
+  background: linear-gradient(135deg, #F4622A, #E8922A) !important;
+}
+
+/* ============================================================
+   MARKETPLACE TEASER � Homepage B2B & Shopping cards
+   ============================================================ */
+.marketplace-teaser {
+  background: linear-gradient(135deg, #0D0D1A 0%, #1a0d00 50%, #0D0D1A 100%);
+  padding: 5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.marketplace-teaser::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    #27AE60 0px, #27AE60 24px,
+    #00B4D8 24px, #00B4D8 48px,
+    #E8922A 48px, #E8922A 72px,
+    #C0392B 72px, #C0392B 96px,
+    #FFD166 96px, #FFD166 120px,
+    #8E44AD 120px, #8E44AD 144px
+  );
+}
+.marketplace-teaser-inner { max-width: 1200px; margin: 0 auto; }
+
+.mkt-teaser-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+.mkt-teaser-header .section-title { color: #fff; }
+.mkt-teaser-header .section-subtitle { color: rgba(255,255,255,0.55); }
+
+.mkt-teaser-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.mkt-teaser-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform .35s ease, box-shadow .35s ease;
+  border: 2px solid transparent;
+  min-height: 420px;
+}
+.mkt-teaser-card:hover {
+  transform: translateY(-10px) scale(1.015);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.6);
+}
+.mkt-card-b2b { border-color: rgba(39,174,96,0.3); }
+.mkt-card-b2b:hover { border-color: #27AE60; }
+.mkt-card-shop { border-color: rgba(232,146,42,0.3); }
+.mkt-card-shop:hover { border-color: #E8922A; }
+
+/* Background layer */
+.mkt-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.mkt-card-b2b .mkt-card-bg {
+  background:
+    radial-gradient(ellipse 70% 60% at 20% 30%, rgba(39,174,96,0.25) 0%, transparent 60%),
+    linear-gradient(160deg, #0d1f15 0%, #051a0d 40%, #0a1525 100%);
+}
+.mkt-card-shop .mkt-card-bg {
+  background:
+    radial-gradient(ellipse 70% 60% at 80% 30%, rgba(232,146,42,0.25) 0%, transparent 60%),
+    linear-gradient(160deg, #1f0d00 0%, #2b1000 40%, #0a0f1a 100%);
+}
+
+/* Content */
+.mkt-card-content {
+  position: relative;
+  z-index: 1;
+  padding: 2.5rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+}
+
+.mkt-card-badge {
+  display: inline-block;
+  background: rgba(39,174,96,0.18);
+  color: #27AE60;
+  border: 1px solid rgba(39,174,96,0.4);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 0.4rem 1.2rem;
+  border-radius: 50px;
+  width: fit-content;
+}
+.mkt-badge-shop {
+  background: rgba(232,146,42,0.15) !important;
+  color: #E8922A !important;
+  border-color: rgba(232,146,42,0.4) !important;
+}
+
+.mkt-card-icon { font-size: 3.2rem; line-height: 1; }
+
+.mkt-card-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  color: #fff;
+  line-height: 1.2;
+  margin: 0;
+}
+.mkt-card-content p {
+  color: rgba(255,255,255,0.62);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  margin: 0;
+}
+.mkt-card-content p strong { color: #FFD166; }
+
+.mkt-card-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+.mkt-card-chips span {
+  background: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.65);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 50px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.mkt-card-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #27AE60, #00B4D8);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  font-family: 'Poppins', sans-serif;
+  padding: 0.9rem 1.8rem;
+  border-radius: 12px;
+  transition: all .3s ease;
+  box-shadow: 0 6px 24px rgba(39,174,96,0.35);
+  width: fit-content;
+}
+.mkt-card-cta:hover,
+.mkt-teaser-card:hover .mkt-card-cta {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 36px rgba(39,174,96,0.5);
+}
+.mkt-cta-shop {
+  background: linear-gradient(135deg, #E8922A, #C0392B) !important;
+  box-shadow: 0 6px 24px rgba(232,146,42,0.35) !important;
+}
+.mkt-teaser-card:hover .mkt-cta-shop {
+  box-shadow: 0 12px 36px rgba(232,146,42,0.5) !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .mkt-teaser-cards { grid-template-columns: 1fr; gap: 1.5rem; }
+  .mkt-teaser-card { min-height: 360px; }
+}
+@media (max-width: 600px) {
+  .marketplace-teaser { padding: 3rem 1.2rem; }
+  .mkt-card-content { padding: 1.8rem 1.5rem; }
+  .mkt-teaser-card { min-height: auto; }
 }

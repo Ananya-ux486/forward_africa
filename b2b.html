@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>B2B – Forward Africa | Business Marketplace</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="b2b.css"/>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+  <div class="nav-left">
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="regions/north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="regions/west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
+        <a href="regions/east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
+        <a href="regions/central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
+        <a href="regions/southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small></a>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="nav-logo nav-logo-center">
+    <svg class="nav-logo-img" viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <clipPath id="af-clip"><path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z"/></clipPath>
+        <linearGradient id="ms1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F4622A"/></linearGradient>
+        <linearGradient id="ms2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5A623"/><stop offset="100%" stop-color="#FFD166"/></linearGradient>
+        <linearGradient id="ms3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+        <linearGradient id="ms4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2980B9"/><stop offset="100%" stop-color="#8E44AD"/></linearGradient>
+        <linearGradient id="ms5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#16A085"/><stop offset="100%" stop-color="#27AE60"/></linearGradient>
+        <linearGradient id="ms6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8E44AD"/><stop offset="100%" stop-color="#E63946"/></linearGradient>
+        <linearGradient id="ms7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F4622A"/><stop offset="100%" stop-color="#F5A623"/></linearGradient>
+        <linearGradient id="ms8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00B4D8"/><stop offset="100%" stop-color="#2980B9"/></linearGradient>
+      </defs>
+      <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="#111"/>
+      <rect x="18" y="2"  width="13" height="11" fill="url(#ms1)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="2"  width="13" height="11" fill="url(#ms3)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="2"  width="13" height="11" fill="url(#ms2)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="2"  width="14" height="11" fill="url(#ms6)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="13" width="13" height="11" fill="url(#ms5)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="13" width="13" height="11" fill="url(#ms7)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="13" width="13" height="11" fill="url(#ms4)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="13" width="14" height="11" fill="url(#ms1)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="24" width="13" height="11" fill="url(#ms2)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="24" width="13" height="11" fill="url(#ms8)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="24" width="13" height="11" fill="url(#ms5)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="24" width="14" height="11" fill="url(#ms3)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="35" width="13" height="11" fill="url(#ms6)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="35" width="13" height="11" fill="url(#ms1)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="35" width="13" height="11" fill="url(#ms7)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="35" width="14" height="11" fill="url(#ms4)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="46" width="13" height="11" fill="url(#ms3)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="46" width="13" height="11" fill="url(#ms5)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="46" width="13" height="11" fill="url(#ms2)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="46" width="14" height="11" fill="url(#ms8)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="57" width="13" height="11" fill="url(#ms4)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="57" width="13" height="11" fill="url(#ms2)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="57" width="13" height="11" fill="url(#ms6)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="57" width="14" height="11" fill="url(#ms1)" clip-path="url(#af-clip)"/>
+      <rect x="18" y="68" width="13" height="12" fill="url(#ms7)" clip-path="url(#af-clip)"/>
+      <rect x="31" y="68" width="13" height="12" fill="url(#ms3)" clip-path="url(#af-clip)"/>
+      <rect x="44" y="68" width="13" height="12" fill="url(#ms1)" clip-path="url(#af-clip)"/>
+      <rect x="57" y="68" width="14" height="12" fill="url(#ms5)" clip-path="url(#af-clip)"/>
+      <g clip-path="url(#af-clip)" stroke="#fff" stroke-width="0.5" opacity="0.3">
+        <line x1="31" y1="2" x2="31" y2="90"/><line x1="44" y1="2" x2="44" y2="90"/><line x1="57" y1="2" x2="57" y2="90"/>
+        <line x1="18" y1="13" x2="75" y2="13"/><line x1="18" y1="24" x2="75" y2="24"/><line x1="18" y1="35" x2="75" y2="35"/>
+        <line x1="18" y1="46" x2="75" y2="46"/><line x1="18" y1="57" x2="75" y2="57"/><line x1="18" y1="68" x2="75" y2="68"/>
+      </g>
+      <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+      <path d="M63 14 C72 6, 85 4, 95 10"  fill="none" stroke="#E63946" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M64 20 C76 10, 91 8, 103 16" fill="none" stroke="#2980B9" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M65 27 C79 14, 97 13, 110 22" fill="none" stroke="#27AE60" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+    <div class="nav-logo-text">
+      <span class="fw">Forward</span>
+      <span class="af">Africa</span>
+    </div>
+  </a>
+
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="b2b.html" class="active">B2B</a>
+    <a href="shopping.html" class="nav-btn-shop">🛒 Let's Go Shopping</a>
+  </div>
+
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="b2b.html" style="color:#27AE60;font-weight:700;">💼 B2B Marketplace</a>
+    <a href="shopping.html">🛒 Let's Go Shopping</a>
+    <div class="region-label">Africa By Region</div>
+    <a href="regions/north-africa.html">🏜️ North Africa</a>
+    <a href="regions/west-africa.html">🌿 West Africa</a>
+    <a href="regions/east-africa.html">🦁 East Africa</a>
+    <a href="regions/central-africa.html">🌴 Central Africa</a>
+    <a href="regions/southern-africa.html">🌍 Southern Africa</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="b2b-page-hero">
+  <div class="b2b-hero-bg"></div>
+  <div class="b2b-hero-overlay"></div>
+  <div class="b2b-hero-content">
+    <div class="b2b-hero-badge">B2B Marketplace</div>
+    <h1>Grow Your Business<br/><span>Across Africa</span></h1>
+    <p>Connect with businesses, governments, and customers across all 54 African nations. A dedicated landing page and full online presence — for just <strong>£200 per year</strong>.</p>
+    <div class="b2b-hero-btns">
+      <a href="mailto:hello@forwardafrica.com?subject=B2B Subscription Enquiry" class="btn-primary">💼 Get Listed — £200/year</a>
+      <a href="#b2b-countries" class="btn-secondary">Explore Countries ↓</a>
+    </div>
+    <div class="b2b-hero-stats">
+      <div class="b2b-hstat"><strong>54</strong><span>Nations</span></div>
+      <div class="b2b-hstat"><strong>5</strong><span>Regions</span></div>
+      <div class="b2b-hstat"><strong>£200</strong><span>Per Year</span></div>
+      <div class="b2b-hstat"><strong>∞</strong><span>Reach</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHAT YOU GET ===================== -->
+<section class="b2b-offer-strip">
+  <div class="b2b-offer-strip-inner">
+    <div class="b2b-offer-card">
+      <span class="b2b-oc-icon">🏢</span>
+      <h3>Dedicated Landing Page</h3>
+      <p>We build you a professional showcase page on Forward Africa — products, services, and contact details visible to the entire continent.</p>
+    </div>
+    <div class="b2b-offer-card">
+      <span class="b2b-oc-icon">🌐</span>
+      <h3>Website Design Included</h3>
+      <p>No website? We design one for you as part of your subscription — full online presence without the extra cost.</p>
+    </div>
+    <div class="b2b-offer-card">
+      <span class="b2b-oc-icon">🔗</span>
+      <h3>Already Have a Website?</h3>
+      <p>We link directly to your existing site — your landing page becomes a gateway driving Africa-wide traffic straight to you.</p>
+    </div>
+    <div class="b2b-offer-card">
+      <span class="b2b-oc-icon">✈️</span>
+      <h3>Tourism Sector Welcome</h3>
+      <p>Hotels, tour operators, travel agencies, and government tourist boards — the same package puts you in front of global travellers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUBSCRIPTION PANELS ===================== -->
+<section class="b2b-plans-section">
+  <div class="b2b-plans-inner">
+    <div class="b2b-plans-header">
+      <div class="section-tag">Choose Your Plan</div>
+      <h2 class="section-title">Two Subscription Packages</h2>
+      <p class="section-subtitle">Both plans include everything you need at a flat annual rate — no hidden fees.</p>
+    </div>
+    <div class="b2b-plans-grid">
+
+      <!-- Business Plan -->
+      <div class="b2b-plan-card b2b-plan-business">
+        <div class="b2b-plan-top-bar"></div>
+        <div class="b2b-plan-badge">For Businesses</div>
+        <div class="b2b-plan-icon">🏢</div>
+        <h3>Business Subscription</h3>
+        <div class="b2b-plan-price">£200 <span>/ year</span></div>
+        <p class="b2b-plan-desc">Showcase your products and services to businesses and customers across Africa. Your subscription includes everything — no hidden costs.</p>
+        <ul class="b2b-plan-features">
+          <li><span class="feat-dot feat-green">✓</span><div><strong>Dedicated Landing Page</strong> — professionally built on Forward Africa</div></li>
+          <li><span class="feat-dot feat-blue">✓</span><div><strong>Website Design</strong> — we build one if you don't have it</div></li>
+          <li><span class="feat-dot feat-gold">✓</span><div><strong>Existing Website?</strong> — we drive traffic directly to yours</div></li>
+          <li><span class="feat-dot feat-green">✓</span><div><strong>Pan-Africa Visibility</strong> — reach all 54 nations</div></li>
+          <li><span class="feat-dot feat-blue">✓</span><div><strong>Social Media Promotion</strong> — platform-wide coverage</div></li>
+        </ul>
+        <a href="mailto:hello@forwardafrica.com?subject=Business Subscription - £200/year" class="b2b-plan-cta b2b-cta-business">
+          Get Started — £200/year
+        </a>
+      </div>
+
+      <!-- Tourism Plan -->
+      <div class="b2b-plan-card b2b-plan-tourism">
+        <div class="b2b-plan-top-bar b2b-bar-tourism"></div>
+        <div class="b2b-plan-badge b2b-badge-tourism">For Tourism</div>
+        <div class="b2b-plan-icon">✈️</div>
+        <h3>Tourism Subscription</h3>
+        <div class="b2b-plan-price b2b-price-tourism">£200 <span>/ year</span></div>
+        <p class="b2b-plan-desc">Hotels, tour operators, government tourist boards, safari operators — put your business in front of global travellers exploring Africa.</p>
+        <div class="b2b-who-label">Perfect for:</div>
+        <div class="b2b-who-chips">
+          <span>🏨 Hotels</span><span>🧭 Tour Guides</span><span>🏛️ Tourist Boards</span>
+          <span>🚗 Safari Operators</span><span>🛳️ Travel Agencies</span><span>🍽️ Restaurants</span>
+        </div>
+        <ul class="b2b-plan-features">
+          <li><span class="feat-dot feat-orange">✓</span><div><strong>Dedicated Landing Page</strong> — reaching travellers worldwide</div></li>
+          <li><span class="feat-dot feat-blue">✓</span><div><strong>Website Design</strong> — photos, booking info &amp; destination content</div></li>
+          <li><span class="feat-dot feat-gold">✓</span><div><strong>Existing Website?</strong> — maximise bookings &amp; visibility</div></li>
+          <li><span class="feat-dot feat-orange">✓</span><div><strong>Government Partnerships</strong> — tourism authority listings welcome</div></li>
+        </ul>
+        <a href="mailto:hello@forwardafrica.com?subject=Tourism Subscription - £200/year" class="b2b-plan-cta b2b-cta-tourism">
+          List Your Tourism Business — £200/year
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COUNTRIES / FLAGS GRID ===================== -->
+<section class="b2b-countries-section" id="b2b-countries">
+  <div class="b2b-countries-inner">
+
+    <div class="b2b-countries-header">
+      <div class="section-tag">Browse by Country</div>
+      <h2 class="section-title">Business Listings Across Africa</h2>
+      <p class="section-subtitle">Select a region to explore businesses grouped by country. All listings are placeholder — <strong>your business could be here</strong>.</p>
+    </div>
+
+    <!-- Region filter tabs -->
+    <div class="b2b-region-tabs">
+      <button class="b2b-rtab active" onclick="showB2BRegion('west', this)">🌿 West Africa</button>
+      <button class="b2b-rtab" onclick="showB2BRegion('east', this)">🦁 East Africa</button>
+      <button class="b2b-rtab" onclick="showB2BRegion('north', this)">🏜️ North Africa</button>
+      <button class="b2b-rtab" onclick="showB2BRegion('central', this)">🌴 Central Africa</button>
+      <button class="b2b-rtab" onclick="showB2BRegion('south', this)">🌍 Southern Africa</button>
+    </div>
+
+    <!-- WEST AFRICA -->
+    <div class="b2b-region active" id="b2b-west">
+      <div class="b2b-country-grid">
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#27AE60,#00B4D8);">
+            <span class="b2b-flag">🇳🇬</span>
+            <div><h3>Nigeria</h3><small>16 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Technology</span>
+              <ul><li>Placeholder — Tech Co. Nigeria</li><li>Placeholder — Fintech Ltd</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Manufacturing</span>
+              <ul><li>Placeholder — Manufacturing Co.</li><li>Placeholder — Industrial Ltd</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism &amp; Hospitality</span>
+              <ul><li>Placeholder — Hotel Nigeria</li><li>Placeholder — Tour Operator</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Nigeria" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#F5A623,#C0392B);">
+            <span class="b2b-flag">🇬🇭</span>
+            <div><h3>Ghana</h3><small>12 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining &amp; Resources</span>
+              <ul><li>Placeholder — Mining Co. Ghana</li><li>Placeholder — Gold Exports Ltd</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Cocoa Exports</li><li>Placeholder — Agri-Business</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Accra Tours</li><li>Placeholder — Cape Coast Hotel</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Ghana" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#2980B9,#8E44AD);">
+            <span class="b2b-flag">🇸🇳</span>
+            <div><h3>Senegal</h3><small>10 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Telecoms</span>
+              <ul><li>Placeholder — Telecom Co.</li><li>Placeholder — Mobile Services</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Trade &amp; Commerce</span>
+              <ul><li>Placeholder — Trading House</li><li>Placeholder — Export Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Dakar Hotels</li><li>Placeholder — Safari Tours</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Senegal" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#E63946,#F4622A);">
+            <span class="b2b-flag">🇨🇮</span>
+            <div><h3>Côte d'Ivoire</h3><small>9 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Cocoa Trading</li><li>Placeholder — Cashew Exports</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Energy</span>
+              <ul><li>Placeholder — Energy Co.</li><li>Placeholder — Utilities Ltd</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Finance</span>
+              <ul><li>Placeholder — Banking Group</li><li>Placeholder — Insurance Co.</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Côte d'Ivoire" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#16A085,#27AE60);">
+            <span class="b2b-flag">🇲🇱</span>
+            <div><h3>Mali</h3><small>7 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Gold Mining Co.</li><li>Placeholder — Mineral Exports</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Cotton Trading</li><li>Placeholder — Farming Co.</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Mali" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#8E44AD,#2980B9);">
+            <span class="b2b-flag">🇧🇫</span>
+            <div><h3>Burkina Faso</h3><small>6 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Cotton Exports</li><li>Placeholder — Agri Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Finance</span>
+              <ul><li>Placeholder — Microfinance Ltd</li><li>Placeholder — Bank Group</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Burkina Faso" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EAST AFRICA -->
+    <div class="b2b-region" id="b2b-east">
+      <div class="b2b-country-grid">
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#2980B9,#16A085);">
+            <span class="b2b-flag">🇰🇪</span>
+            <div><h3>Kenya</h3><small>18 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Fintech &amp; Banking</span>
+              <ul><li>Placeholder — Mobile Money Co.</li><li>Placeholder — Digital Bank</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Tea Exports</li><li>Placeholder — Coffee Trading</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Safari Co. Kenya</li><li>Placeholder — Nairobi Hotels</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Kenya" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#E8922A,#C0392B);">
+            <span class="b2b-flag">🇪🇹</span>
+            <div><h3>Ethiopia</h3><small>14 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Aviation</span>
+              <ul><li>Placeholder — Aviation Services</li><li>Placeholder — Cargo Logistics</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Coffee Exports</li><li>Placeholder — Grain Trading</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Addis Hotels</li><li>Placeholder — Heritage Tours</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Ethiopia" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#27AE60,#F5A623);">
+            <span class="b2b-flag">🇹🇿</span>
+            <div><h3>Tanzania</h3><small>12 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism &amp; Safari</span>
+              <ul><li>Placeholder — Serengeti Tours</li><li>Placeholder — Zanzibar Resorts</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Gold Mining</li><li>Placeholder — Gemstone Exports</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Tanzania" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#8E44AD,#E63946);">
+            <span class="b2b-flag">🇺🇬</span>
+            <div><h3>Uganda</h3><small>10 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Coffee Exports</li><li>Placeholder — Tea Trading</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Gorilla Trekking</li><li>Placeholder — Kampala Hotels</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Uganda" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#00B4D8,#8E44AD);">
+            <span class="b2b-flag">🇷🇼</span>
+            <div><h3>Rwanda</h3><small>9 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Technology</span>
+              <ul><li>Placeholder — Tech Hub Rwanda</li><li>Placeholder — Digital Services</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Kigali Hotels</li><li>Placeholder — Eco-Tourism Co.</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Rwanda" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- NORTH AFRICA -->
+    <div class="b2b-region" id="b2b-north">
+      <div class="b2b-country-grid">
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#E8922A,#C0392B);">
+            <span class="b2b-flag">🇪🇬</span>
+            <div><h3>Egypt</h3><small>20 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism &amp; Heritage</span>
+              <ul><li>Placeholder — Cairo Tours</li><li>Placeholder — Luxor Resorts</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Finance</span>
+              <ul><li>Placeholder — Banking Group</li><li>Placeholder — Investment Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Manufacturing</span>
+              <ul><li>Placeholder — Steel Co.</li><li>Placeholder — Textiles Ltd</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Egypt" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#2980B9,#00B4D8);">
+            <span class="b2b-flag">🇲🇦</span>
+            <div><h3>Morocco</h3><small>17 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Phosphates &amp; Mining</span>
+              <ul><li>Placeholder — Mining Co.</li><li>Placeholder — Minerals Export</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Marrakech Riad</li><li>Placeholder — Fes Heritage Tours</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Finance</span>
+              <ul><li>Placeholder — Pan-Africa Bank</li><li>Placeholder — Insurance Group</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Morocco" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#27AE60,#2980B9);">
+            <span class="b2b-flag">🇩🇿</span>
+            <div><h3>Algeria</h3><small>14 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Oil &amp; Gas</span>
+              <ul><li>Placeholder — Energy Co.</li><li>Placeholder — Petrochemicals</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Construction</span>
+              <ul><li>Placeholder — Building Co.</li><li>Placeholder — Infrastructure</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Algeria" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#F5A623,#E63946);">
+            <span class="b2b-flag">🇹🇳</span>
+            <div><h3>Tunisia</h3><small>11 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Tunis Hotels</li><li>Placeholder — Coastal Resorts</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Manufacturing</span>
+              <ul><li>Placeholder — Textiles Co.</li><li>Placeholder — Food Processing</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Tunisia" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CENTRAL AFRICA -->
+    <div class="b2b-region" id="b2b-central">
+      <div class="b2b-country-grid">
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#F4622A,#C0392B);">
+            <span class="b2b-flag">🇨🇩</span>
+            <div><h3>DR Congo</h3><small>13 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining &amp; Resources</span>
+              <ul><li>Placeholder — Cobalt Mining</li><li>Placeholder — Copper Exports</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Telecoms</span>
+              <ul><li>Placeholder — Mobile Co.</li><li>Placeholder — Internet Services</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - DR Congo" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#27AE60,#16A085);">
+            <span class="b2b-flag">🇨🇲</span>
+            <div><h3>Cameroon</h3><small>11 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Agriculture</span>
+              <ul><li>Placeholder — Cocoa Exports</li><li>Placeholder — Timber Trading</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Energy</span>
+              <ul><li>Placeholder — Oil Refinery</li><li>Placeholder — Gas Services</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Cameroon" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#2980B9,#8E44AD);">
+            <span class="b2b-flag">🇬🇦</span>
+            <div><h3>Gabon</h3><small>8 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Manganese Mining</li><li>Placeholder — Oil Services</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Eco-Tourism Co.</li><li>Placeholder — Libreville Hotels</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Gabon" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SOUTHERN AFRICA -->
+    <div class="b2b-region" id="b2b-south">
+      <div class="b2b-country-grid">
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#2980B9,#27AE60);">
+            <span class="b2b-flag">🇿🇦</span>
+            <div><h3>South Africa</h3><small>22 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Technology &amp; Media</span>
+              <ul><li>Placeholder — Tech Group</li><li>Placeholder — Digital Media Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Mining Corp.</li><li>Placeholder — Precious Metals</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Cape Town Hotels</li><li>Placeholder — Kruger Safaris</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - South Africa" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#E8922A,#8E44AD);">
+            <span class="b2b-flag">🇿🇼</span>
+            <div><h3>Zimbabwe</h3><small>10 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Telecoms</span>
+              <ul><li>Placeholder — Mobile Services</li><li>Placeholder — Internet Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Victoria Falls Tours</li><li>Placeholder — Harare Hotels</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Zimbabwe" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#16A085,#2980B9);">
+            <span class="b2b-flag">🇧🇼</span>
+            <div><h3>Botswana</h3><small>9 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Diamond Mining</li><li>Placeholder — Mineral Exports</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Okavango Safaris</li><li>Placeholder — Gaborone Hotels</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Botswana" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+        <div class="b2b-country-card">
+          <div class="b2b-cc-header" style="background:linear-gradient(135deg,#F4622A,#E8922A);">
+            <span class="b2b-flag">🇳🇦</span>
+            <div><h3>Namibia</h3><small>8 sector listings</small></div>
+          </div>
+          <div class="b2b-sector-list">
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Mining</span>
+              <ul><li>Placeholder — Uranium Mining</li><li>Placeholder — Diamond Co.</li></ul>
+            </div>
+            <div class="b2b-sector-item">
+              <span class="b2b-sector-label">Tourism</span>
+              <ul><li>Placeholder — Sossusvlei Tours</li><li>Placeholder — Windhoek Lodges</li></ul>
+            </div>
+          </div>
+          <a href="mailto:hello@forwardafrica.com?subject=List My Business - Namibia" class="b2b-list-btn">+ List Your Business</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="b2b-cta-banner">
+  <div class="b2b-cta-banner-inner">
+    <div class="b2b-cta-text">
+      <h2>Ready to List Your Business?</h2>
+      <p>Get your business in front of customers and partners across all 54 African nations — for just £200 per year.</p>
+    </div>
+    <div class="b2b-cta-actions">
+      <a href="mailto:hello@forwardafrica.com?subject=B2B Subscription - £200/year" class="btn-primary">💼 Get Started — £200/year</a>
+      <div class="b2b-cta-note">✓ No hidden fees &nbsp;·&nbsp; ✓ Website design included &nbsp;·&nbsp; ✓ Pan-Africa visibility</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem;">
+        <svg width="52" height="46" viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="ft-af-clip2"><path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z"/></clipPath>
+            <linearGradient id="ft1b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F4622A"/></linearGradient>
+            <linearGradient id="ft3b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#27AE60"/><stop offset="100%" stop-color="#00B4D8"/></linearGradient>
+          </defs>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="#111"/>
+          <rect x="18" y="2" width="57" height="86" fill="url(#ft1b)" clip-path="url(#ft-af-clip2)" opacity="0.7"/>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+          <path d="M63 14 C72 6, 85 4, 95 10" fill="none" stroke="#E63946" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M64 20 C76 10, 91 8, 103 16" fill="none" stroke="#2980B9" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M65 27 C79 14, 97 13, 110 22" fill="none" stroke="#27AE60" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;font-weight:900;">
+          Forward <span style="background:linear-gradient(90deg,#E63946,#F5A623,#27AE60,#2980B9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Africa</span>
+        </div>
+      </div>
+      <p>A comprehensive digital marketplace connecting businesses across all 54 African nations.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Regions</h4>
+      <a href="regions/north-africa.html">North Africa</a>
+      <a href="regions/west-africa.html">West Africa</a>
+      <a href="regions/east-africa.html">East Africa</a>
+      <a href="regions/central-africa.html">Central Africa</a>
+      <a href="regions/southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <a href="index.html">Home</a>
+      <a href="b2b.html">B2B Marketplace</a>
+      <a href="shopping.html">Let's Go Shopping</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Listed</h4>
+      <a href="mailto:hello@forwardafrica.com?subject=Business Subscription">Business Plan — £200/yr</a>
+      <a href="mailto:hello@forwardafrica.com?subject=Tourism Subscription">Tourism Plan — £200/yr</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Forward Africa. All rights reserved.</span>
+    <span>Built with ❤️ for the continent</span>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+  function showB2BRegion(region, btn) {
+    document.querySelectorAll('.b2b-region').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.b2b-rtab').forEach(t => t.classList.remove('active'));
+    document.getElementById('b2b-' + region).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – Forward Africa | Get Listed</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    /* ── Contact page specific styles ── */
+
+    /* Hero */
+    .contact-page-hero {
+      min-height: 52vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding-top: 72px;
+      overflow: hidden;
+    }
+    .contact-hero-bg {
+      position: absolute; inset: 0;
+      background: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1600&q=80') center/cover no-repeat;
+    }
+    .contact-hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to right,
+        rgba(10,8,30,0.96) 0%,
+        rgba(10,8,30,0.82) 36%,
+        rgba(10,8,30,0.48) 60%,
+        rgba(10,8,30,0.12) 80%
+      );
+    }
+    .contact-hero-content {
+      position: relative; z-index: 2;
+      max-width: 640px;
+      padding: 3rem 2rem 3rem 5%;
+    }
+    .contact-hero-eyebrow {
+      display: inline-block;
+      background: linear-gradient(135deg,#E8922A,#C0392B);
+      color: #fff;
+      font-size: 0.72rem; font-weight: 800;
+      letter-spacing: 3px; text-transform: uppercase;
+      padding: 0.45rem 1.4rem; border-radius: 50px;
+      margin-bottom: 1.4rem;
+      box-shadow: 0 4px 20px rgba(232,146,42,0.45);
+    }
+    .contact-hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      color: #fff; line-height: 1.1;
+      margin-bottom: 1rem;
+      text-shadow: 0 3px 20px rgba(0,0,0,0.5);
+    }
+    .contact-hero-content h1 span {
+      background: linear-gradient(135deg,#FFD166,#F4622A,#27AE60,#00B4D8);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .contact-hero-content p {
+      color: rgba(255,255,255,0.78);
+      font-size: 1.05rem; line-height: 1.85;
+    }
+
+    /* ── Main contact section ── */
+    .contact-main {
+      background: var(--light);
+      padding: 5rem 2rem;
+    }
+    .contact-main-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    /* ── Info column ── */
+    .contact-info .section-tag { margin-bottom: 1rem; }
+    .contact-info h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      color: var(--dark); line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .contact-info > p {
+      color: var(--text-light);
+      font-size: 0.96rem; line-height: 1.9;
+      margin-bottom: 2rem;
+    }
+
+    .contact-detail-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1rem;
+      border: 2px solid rgba(0,0,0,0.05);
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: box-shadow .25s;
+    }
+    .contact-detail-card:hover {
+      box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+    }
+    .contact-detail-icon {
+      width: 42px; height: 42px; flex-shrink: 0;
+      background: linear-gradient(135deg,#E8922A,#C0392B);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+    }
+    .contact-detail-icon.blue {
+      background: linear-gradient(135deg,#2980B9,#8E44AD);
+    }
+    .contact-detail-body h4 {
+      font-size: 0.82rem; font-weight: 700;
+      color: var(--text-light); text-transform: uppercase;
+      letter-spacing: 0.5px; margin-bottom: 0.2rem;
+    }
+    .contact-detail-body a,
+    .contact-detail-body span {
+      font-size: 0.93rem; font-weight: 600;
+      color: var(--dark); text-decoration: none;
+      display: block; line-height: 1.5;
+    }
+    .contact-detail-body a:hover { color: var(--gold); }
+
+    .contact-note {
+      background: linear-gradient(135deg, rgba(39,174,96,0.08), rgba(0,180,216,0.08));
+      border: 1.5px solid rgba(39,174,96,0.2);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.4rem;
+      margin-top: 1.5rem;
+    }
+    .contact-note p {
+      font-size: 0.86rem; color: var(--text-light);
+      line-height: 1.7; margin: 0;
+    }
+    .contact-note strong { color: var(--green); }
+
+    /* ── Form column ── */
+    .contact-form-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 2.8rem;
+      box-shadow: 0 16px 56px rgba(0,0,0,0.09);
+      border: 2px solid rgba(0,0,0,0.04);
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-form-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg,#E8922A,#C0392B,#8E44AD,#2980B9,#27AE60);
+    }
+    .contact-form-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem; color: var(--dark);
+      margin-bottom: 0.4rem;
+    }
+    .contact-form-card .form-subtitle {
+      font-size: 0.87rem; color: var(--text-light);
+      margin-bottom: 2rem; line-height: 1.6;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 1rem;
+    }
+    .form-group label {
+      font-size: 0.8rem; font-weight: 700;
+      color: var(--text); text-transform: uppercase;
+      letter-spacing: 0.4px; margin-bottom: 0.4rem;
+    }
+    .form-group label .required { color: var(--red); margin-left: 2px; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      border: 2px solid #e8e0dc;
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--light);
+      transition: border-color .2s, box-shadow .2s;
+      outline: none;
+      width: 100%;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(232,146,42,0.15);
+      background: #fff;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #bbb;
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+    .form-group select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.5rem;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      padding: 1rem 1.5rem;
+      background: linear-gradient(135deg,#E8922A,#C0392B);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem; font-weight: 700;
+      cursor: pointer;
+      transition: all .3s ease;
+      box-shadow: 0 6px 24px rgba(232,146,42,0.35);
+      margin-top: 0.5rem;
+      letter-spacing: 0.3px;
+    }
+    .form-submit-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(232,146,42,0.5);
+    }
+    .form-submit-btn:active { transform: translateY(0); }
+
+    .form-privacy {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-light);
+      margin-top: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* ── Success message ── */
+    .contact-success {
+      display: none;
+      background: linear-gradient(135deg,rgba(39,174,96,0.08),rgba(0,180,216,0.08));
+      border: 2px solid rgba(39,174,96,0.3);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      margin-top: 1rem;
+    }
+    .contact-success.visible { display: block; }
+    .contact-success-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .contact-success h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem; color: var(--dark);
+      margin-bottom: 0.6rem;
+    }
+    .contact-success p {
+      color: var(--text-light);
+      font-size: 0.93rem; line-height: 1.8;
+      max-width: 420px; margin: 0 auto;
+    }
+    .contact-success strong { color: var(--green); }
+
+    /* ── Why list section ── */
+    .contact-why {
+      background: linear-gradient(135deg,#1C1C2E,#2D1B4E);
+      padding: 4.5rem 2rem;
+    }
+    .contact-why-inner { max-width: 1100px; margin: 0 auto; }
+    .contact-why .section-tag { margin-bottom: 1rem; }
+    .contact-why h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem,3vw,2.5rem);
+      color: #fff; line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+    .contact-why > .contact-why-inner > p {
+      color: rgba(255,255,255,0.6);
+      font-size: 0.95rem; margin-bottom: 3rem; line-height: 1.8;
+    }
+    .contact-why-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 1.4rem;
+      margin-top: 2.5rem;
+    }
+    .contact-why-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px;
+      padding: 1.8rem 1.4rem;
+      transition: background .25s;
+    }
+    .contact-why-card:hover { background: rgba(255,255,255,0.1); }
+    .contact-why-card-icon { font-size: 2.2rem; margin-bottom: 0.8rem; display: block; }
+    .contact-why-card h4 { color: #FFD166; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .contact-why-card p { color: rgba(255,255,255,0.52); font-size: 0.83rem; line-height: 1.7; }
+
+    /* ── Responsive ── */
+    @media (max-width: 960px) {
+      .contact-main-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-why-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 620px) {
+      .contact-page-hero { min-height: 60vh; }
+      .contact-hero-content { padding: 2rem 1.2rem; max-width: 100%; }
+      .contact-main { padding: 3rem 1.2rem; }
+      .contact-form-card { padding: 1.8rem 1.2rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .contact-why { padding: 3rem 1.2rem; }
+      .contact-why-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+  <div class="nav-left">
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">
+        Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="regions/north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="regions/west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
+        <a href="regions/east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
+        <a href="regions/central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
+        <a href="regions/southern-africa.html"><span class="dot" style="background:linear-gradient(135deg,#8E44AD,#2980B9);"></span>🌍 Southern Africa <small style="color:#999;margin-left:auto;">5 countries</small></a>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="nav-logo-real">
+    <img src="images/logo.png" alt="Forward Africa"/>
+  </a>
+
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="b2b.html" class="nav-btn-b2b">💼 B2B</a>
+    <a href="contact.html" class="active">Contact Us</a>
+  </div>
+
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">ℹ️ About</a>
+    <a href="b2b.html" style="color:#27AE60;font-weight:700;">💼 B2B Marketplace</a>
+    <a href="shopping.html" style="color:#E8922A;font-weight:700;">🛒 Let's Go Shopping</a>
+    <a href="contact.html" style="color:#E8922A;font-weight:700;">📩 Contact Us</a>
+    <div class="region-label">Africa By Region</div>
+    <a href="regions/north-africa.html">🏜️ North Africa <small style="color:#999;margin-left:4px;">7 countries</small></a>
+    <a href="regions/west-africa.html">🌿 West Africa <small style="color:#999;margin-left:4px;">16 countries</small></a>
+    <a href="regions/east-africa.html">🦁 East Africa <small style="color:#999;margin-left:4px;">18 countries</small></a>
+    <a href="regions/central-africa.html">🌴 Central Africa <small style="color:#999;margin-left:4px;">9 countries</small></a>
+    <a href="regions/southern-africa.html">🌍 Southern Africa <small style="color:#999;margin-left:4px;">5 countries</small></a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="contact-page-hero">
+  <div class="contact-hero-bg"></div>
+  <div class="contact-hero-overlay"></div>
+  <div class="contact-hero-content">
+    <div class="contact-hero-eyebrow">💼 Get Listed on Forward Africa</div>
+    <h1>Let's Grow Your<br/>Business <span>Across Africa</span></h1>
+    <p>Thank you for your interest in getting your business listed with Forward Africa. Submit your details below and a member of our sales team will get in touch with you to discuss the next steps.</p>
+  </div>
+</section>
+
+<!-- ===================== MAIN CONTACT SECTION ===================== -->
+<section class="contact-main">
+  <div class="contact-main-inner">
+
+    <!-- LEFT: Info -->
+    <div class="contact-info">
+      <div class="section-tag">Get In Touch</div>
+      <h2>Interested in Getting Listed? Let's Talk.</h2>
+      <p>Thank you for your interest in getting your business listed with Forward Africa. Submit your details below and a member of our sales team will get in touch with you to walk you through the process and answer any questions you may have.</p>
+
+      <div class="contact-detail-card">
+        <div class="contact-detail-icon">📧</div>
+        <div class="contact-detail-body">
+          <h4>Email — General</h4>
+          <a href="mailto:info@ftsservices.com">info@ftsservices.com</a>
+        </div>
+      </div>
+
+      <div class="contact-detail-card">
+        <div class="contact-detail-icon blue">📧</div>
+        <div class="contact-detail-body">
+          <h4>Email — Sales Enquiries</h4>
+          <a href="mailto:Trevor.Stewart@ftsservices.co">Trevor.Stewart@ftsservices.co</a>
+        </div>
+      </div>
+
+      <div class="contact-note">
+        <p><strong>What happens next?</strong> Once you submit this form, a member of our sales team will review your details and reach out within 1–2 business days. They will discuss your listing, confirm your business details, and guide you through every step of getting set up on Forward Africa. No payment is required at this stage.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="contact-form-card" id="contactFormCard">
+      <h3>Business Enquiry Form</h3>
+      <p class="form-subtitle">Thank you for your interest in getting your business listed with Forward Africa. Submit your details below and a member of our sales team will get in touch with you shortly. All fields marked <span style="color:var(--red);">*</span> are required.</p>
+
+      <form id="contactForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name <span class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Amara Osei" required autocomplete="name"/>
+          </div>
+          <div class="form-group">
+            <label for="businessName">Business / Company Name <span class="required">*</span></label>
+            <input type="text" id="businessName" name="businessName" placeholder="e.g. Osei Exports Ltd" required autocomplete="organization"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +234 800 000 0000" required autocomplete="tel"/>
+          </div>
+          <div class="form-group">
+            <label for="emailAddress">Email Address <span class="required">*</span></label>
+            <input type="email" id="emailAddress" name="emailAddress" placeholder="e.g. amara@company.com" required autocomplete="email"/>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country <span class="required">*</span></label>
+          <select id="country" name="country" required>
+            <option value="" disabled selected>— Select your country —</option>
+            <optgroup label="North Africa">
+              <option>Algeria</option><option>Egypt</option><option>Libya</option>
+              <option>Mauritania</option><option>Morocco</option><option>Sudan</option><option>Tunisia</option>
+            </optgroup>
+            <optgroup label="West Africa">
+              <option>Benin</option><option>Burkina Faso</option><option>Cape Verde</option>
+              <option>Côte d'Ivoire</option><option>Gambia</option><option>Ghana</option>
+              <option>Guinea</option><option>Guinea-Bissau</option><option>Liberia</option>
+              <option>Mali</option><option>Mauritania</option><option>Niger</option>
+              <option>Nigeria</option><option>Senegal</option><option>Sierra Leone</option><option>Togo</option>
+            </optgroup>
+            <optgroup label="East Africa">
+              <option>Burundi</option><option>Comoros</option><option>Djibouti</option>
+              <option>Eritrea</option><option>Ethiopia</option><option>Kenya</option>
+              <option>Madagascar</option><option>Malawi</option><option>Mauritius</option>
+              <option>Mozambique</option><option>Rwanda</option><option>Seychelles</option>
+              <option>Somalia</option><option>South Sudan</option><option>Tanzania</option>
+              <option>Uganda</option><option>Zambia</option><option>Zimbabwe</option>
+            </optgroup>
+            <optgroup label="Central Africa">
+              <option>Angola</option><option>Cameroon</option><option>Central African Republic</option>
+              <option>Chad</option><option>DR Congo</option><option>Equatorial Guinea</option>
+              <option>Gabon</option><option>Republic of Congo</option><option>São Tomé and Príncipe</option>
+            </optgroup>
+            <optgroup label="Southern Africa">
+              <option>Botswana</option><option>Eswatini</option><option>Lesotho</option>
+              <option>Namibia</option><option>South Africa</option>
+            </optgroup>
+            <optgroup label="Other">
+              <option>United Kingdom</option><option>United States</option>
+              <option>Canada</option><option>Europe</option><option>Other</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message / Business Requirements <span class="required">*</span></label>
+          <textarea id="message" name="message" placeholder="Tell us about your business, the sector you operate in, what you'd like to achieve on Forward Africa, and any other relevant details..." required></textarea>
+        </div>
+
+        <button type="submit" class="form-submit-btn">
+          📩 Submit Enquiry
+        </button>
+
+        <p class="form-privacy">By submitting this form you agree to be contacted by a Forward Africa sales team member regarding your business listing enquiry. No payment is required at this stage — this is an initial enquiry only.</p>
+
+      </form>
+
+      <!-- Success message (hidden until form is submitted) -->
+      <div class="contact-success" id="contactSuccess" role="alert" aria-live="polite">
+        <span class="contact-success-icon">✅</span>
+        <h4>Enquiry Received — Thank You!</h4>
+        <p>A member of our sales team will review your details and be in touch within <strong>1–2 business days</strong> to discuss your listing and guide you through the next steps. We look forward to helping your business grow across Africa.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== WHY GET LISTED ===================== -->
+<section class="contact-why">
+  <div class="contact-why-inner">
+    <div class="section-tag">Why Forward Africa</div>
+    <h2>Everything Your Business Needs to Reach Africa</h2>
+    <p style="color:rgba(255,255,255,0.6);font-size:0.95rem;margin-top:0.5rem;margin-bottom:0;line-height:1.8;">For just $200 per year, your business gets full pan-Africa exposure with zero hidden fees.</p>
+    <div class="contact-why-grid">
+      <div class="contact-why-card">
+        <span class="contact-why-card-icon">🏢</span>
+        <h4>Dedicated Landing Page</h4>
+        <p>Professionally built on Forward Africa — products, services, and contact details visible to businesses and customers across all 54 nations.</p>
+      </div>
+      <div class="contact-why-card">
+        <span class="contact-why-card-icon">🌐</span>
+        <h4>Website Design Included</h4>
+        <p>No website? We build one as part of your subscription — full online presence at no extra cost.</p>
+      </div>
+      <div class="contact-why-card">
+        <span class="contact-why-card-icon">✈️</span>
+        <h4>Tourism Sector Welcome</h4>
+        <p>Hotels, safari operators, travel agencies, and government tourist boards — the same package puts you in front of global travellers.</p>
+      </div>
+      <div class="contact-why-card">
+        <span class="contact-why-card-icon">📈</span>
+        <h4>Pan-Africa Visibility</h4>
+        <p>Reach customers, partners, and decision-makers across all five African regions — one subscription, continent-wide exposure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem;">
+        <svg width="52" height="46" viewBox="0 0 110 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <clipPath id="ft-ct-clip"><path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z"/></clipPath>
+            <linearGradient id="fct1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E63946"/><stop offset="100%" stop-color="#F4622A"/></linearGradient>
+          </defs>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="#111"/>
+          <rect x="18" y="2" width="57" height="86" fill="url(#fct1)" clip-path="url(#ft-ct-clip)" opacity="0.75"/>
+          <path d="M34 2 C38 1 46 1 52 4 C57 7 60 12 61 18 C62 22 60 27 62 31 C64 35 69 37 71 43 C73 50 71 59 68 66 C65 73 60 79 54 83 C49 87 44 88 40 86 C36 84 31 79 27 72 C22 65 19 56 18 47 C17 38 18 29 21 21 C24 13 28 5 34 2 Z" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+          <path d="M63 14 C72 6, 85 4, 95 10" fill="none" stroke="#E63946" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M64 20 C76 10, 91 8, 103 16" fill="none" stroke="#2980B9" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M65 27 C79 14, 97 13, 110 22" fill="none" stroke="#27AE60" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;font-weight:900;">
+          Forward <span style="background:linear-gradient(90deg,#E63946,#F5A623,#27AE60,#2980B9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Africa</span>
+        </div>
+      </div>
+      <p>A comprehensive digital guide to all 54 African nations — history, economy, culture, tourism, and traditions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Regions</h4>
+      <a href="regions/north-africa.html">North Africa</a>
+      <a href="regions/west-africa.html">West Africa</a>
+      <a href="regions/east-africa.html">East Africa</a>
+      <a href="regions/central-africa.html">Central Africa</a>
+      <a href="regions/southern-africa.html">Southern Africa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="b2b.html">B2B Marketplace</a>
+      <a href="shopping.html">Let's Go Shopping</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Listed</h4>
+      <a href="contact.html">Contact Us</a>
+      <a href="contact.html">Business Enquiry</a>
+      <a href="contact.html">Tourism Enquiry</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Forward Africa. All rights reserved.</span>
+    <span>Built with ❤️ for the continent</span>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+  // ── Form submission handler ──
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const form = this;
+    const required = form.querySelectorAll('[required]');
+    let valid = true;
+
+    required.forEach(function(field) {
+      field.style.borderColor = '';
+      if (!field.value.trim()) {
+        field.style.borderColor = '#C0392B';
+        valid = false;
+      }
+    });
+
+    if (!valid) {
+      // Scroll to first invalid field
+      const first = form.querySelector('[required][style*="C0392B"]');
+      if (first) first.focus();
+      return;
+    }
+
+    // Collect form data and build mailto link
+    const name         = document.getElementById('fullName').value.trim();
+    const business     = document.getElementById('businessName').value.trim();
+    const phone        = document.getElementById('phoneNumber').value.trim();
+    const email        = document.getElementById('emailAddress').value.trim();
+    const country      = document.getElementById('country').value;
+    const msg          = document.getElementById('message').value.trim();
+
+    const subject = encodeURIComponent('B2B Listing Enquiry – ' + business);
+    const body = encodeURIComponent(
+      'Full Name: ' + name + '\n' +
+      'Business / Company: ' + business + '\n' +
+      'Phone: ' + phone + '\n' +
+      'Email: ' + email + '\n' +
+      'Country: ' + country + '\n\n' +
+      'Message / Business Requirements:\n' + msg
+    );
+
+    // Open mailto to both addresses
+    window.location.href = 'mailto:Trevor.Stewart@ftsservices.co,info@ftsservices.com?subject=' + subject + '&body=' + body;
+
+    // Hide form, show success message
+    form.style.display = 'none';
+    const successBox = document.getElementById('contactSuccess');
+    successBox.classList.add('visible');
+    successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  // Clear error highlight on input
+  document.querySelectorAll('#contactForm [required]').forEach(function(field) {
+    field.addEventListener('input', function() {
+      this.style.borderColor = '';
+    });
+  });
+</script>
+</body>
+</html>

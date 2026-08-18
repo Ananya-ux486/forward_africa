@@ -559,3 +559,64 @@
   .b2b-rtab { font-size: 0.78rem; padding: 0.55rem 1rem; }
   .b2b-hero-stats { gap: 1.2rem; }
 }
+
+/* ── Visitor notice banner (browse-only mode) ── */
+.b2b-visitor-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: linear-gradient(135deg, rgba(41,128,185,0.08), rgba(142,68,173,0.08));
+  border: 1.5px solid rgba(41,128,185,0.25);
+  border-radius: 14px;
+  padding: 1.1rem 1.4rem;
+  margin: 0 0 2rem 0;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.b2b-vn-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.b2b-vn-text {
+  font-size: 0.88rem;
+  color: #3D3D5C;
+  line-height: 1.7;
+}
+.b2b-vn-text strong {
+  color: #1C1C2E;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+.b2b-vn-text a {
+  color: #2980B9;
+  font-weight: 700;
+  text-decoration: none;
+}
+.b2b-vn-text a:hover {
+  text-decoration: underline;
+}
+
+/* ── Browse-only badge on country cards ── */
+.b2b-browse-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: #6B6B6B;
+  background: rgba(0,0,0,0.04);
+  border: 1px dashed rgba(0,0,0,0.12);
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  margin-top: 0.5rem;
+}
+.b2b-browse-badge a {
+  color: #E8922A;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 2px;
+}
+.b2b-browse-badge a:hover {
+  text-decoration: underline;
+}

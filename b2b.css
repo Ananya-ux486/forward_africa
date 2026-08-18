@@ -620,3 +620,7 @@
 .b2b-browse-badge a:hover {
   text-decoration: underline;
 }
+.logo {
+    width: 180px;
+    height: auto;
+}

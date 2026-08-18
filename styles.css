@@ -1870,3 +1870,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   .mkt-card-content { padding: 1.8rem 1.5rem; }
   .mkt-teaser-card { min-height: auto; }
 }
+.logo {
+    width: 180px;
+    height: auto;
+}

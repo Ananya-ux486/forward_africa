@@ -75,4 +75,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (window.innerWidth > 960) closeMobileNav();
   });
 
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (!id || id === '#') return;
+      const target = document.querySelector(id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
 });

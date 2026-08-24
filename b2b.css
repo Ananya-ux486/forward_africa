@@ -244,6 +244,32 @@
   color: #6B6B6B;
   font-family: 'Poppins', sans-serif;
 }
+.b2b-price-was {
+  display: block;
+  font-size: 1rem;
+  color: #999;
+  text-decoration: line-through;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 0.25rem;
+}
+.b2b-first-year {
+  display: inline-block;
+  background: linear-gradient(135deg, #E8922A, #C0392B);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  width: fit-content;
+}
+.b2b-locked-name {
+  filter: blur(4px);
+  user-select: none;
+  pointer-events: none;
+}
 .b2b-plan-desc {
   color: #6B6B6B;
   font-size: 0.9rem;
@@ -623,4 +649,130 @@
 .logo {
     width: 180px;
     height: auto;
+}
+
+/* ============================================================
+   TOURISM SECTION — B2B page
+   ============================================================ */
+.b2b-tourism-section {
+  background: linear-gradient(160deg, #1C1C2E 0%, #2D1B4E 45%, #1a2210 100%);
+  padding: 5rem 2rem 5.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.b2b-tourism-section::before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    #E8922A 0px, #E8922A 24px,
+    #C0392B 24px, #C0392B 48px,
+    #2980B9 48px, #2980B9 72px,
+    #27AE60 72px, #27AE60 96px,
+    #8E44AD 96px, #8E44AD 120px,
+    #FFD166 120px, #FFD166 144px
+  );
+}
+.b2b-tourism-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.b2b-tourism-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+.b2b-tourism-header .b2b-sub {
+  max-width: 720px;
+  margin: 0.75rem auto 0;
+}
+
+/* Who it's for — 3 cards */
+.b2b-tourism-who-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+.b2b-tw-card {
+  background: rgba(255,255,255,0.06);
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 2rem 1.8rem;
+  text-align: center;
+  transition: all .3s ease;
+}
+.b2b-tw-card:hover {
+  background: rgba(255,255,255,0.10);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+  border-color: rgba(232,146,42,0.45);
+}
+.b2b-tw-icon {
+  font-size: 2.8rem;
+  margin-bottom: 0.9rem;
+  display: block;
+}
+.b2b-tw-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: #fff;
+  margin-bottom: 0.55rem;
+}
+.b2b-tw-card p {
+  color: rgba(255,255,255,0.58);
+  font-size: 0.86rem;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Features grid — 2 columns, 3 rows */
+.b2b-tourism-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+.b2b-tf-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  transition: background .25s;
+}
+.b2b-tf-item:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(232,146,42,0.3);
+}
+.b2b-tf-icon {
+  font-size: 1.9rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.b2b-tf-item strong {
+  display: block;
+  color: #FFD166;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+.b2b-tf-item p {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.82rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .b2b-tourism-who-row { grid-template-columns: 1fr; gap: 1rem; }
+  .b2b-tourism-features-grid { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 600px) {
+  .b2b-tourism-section { padding: 3rem 1.2rem 3.5rem; }
+  .b2b-tourism-header { margin-bottom: 2.5rem; }
 }

@@ -90,12 +90,20 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .nav-logo-real{
   display:flex;align-items:center;text-decoration:none;
   justify-self:center;
+  background:transparent !important;
+  box-shadow:none;
+  border:none;
+  padding:0;
 }
 .nav-logo-real img{
   height:58px;
   width:auto;
   object-fit:contain;
   display:block;
+  background:transparent !important;
+  box-shadow:none;
+  border:none;
+  mix-blend-mode:multiply;
 }
 @media(max-width:960px){
   .nav-logo-real img{ height:46px; }
@@ -618,23 +626,58 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .about-feature p{color:rgba(255,255,255,0.55);font-size:0.82rem;margin:0;}
 
 /* ============================================================
-   FOOTER
+   FOOTER  — light warm-ivory professional theme
    ============================================================ */
-.footer{background:#0D0D1A;color:#fff;padding:4rem 2rem 2rem;}
+.footer{
+  background: linear-gradient(160deg, #FDF6EE 0%, #FFF8F2 50%, #F9F3EC 100%);
+  color: var(--text);
+  padding: 4rem 2rem 2rem;
+  border-top: 5px solid transparent;
+  border-image: linear-gradient(90deg,#E8922A,#C0392B,#27AE60,#2980B9,#8E44AD) 1;
+}
 .footer-grid{
   max-width:1400px;margin:0 auto;
   display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;
-  padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,0.08);
+  padding-bottom:2.5rem;
+  border-bottom:1.5px solid rgba(0,0,0,0.08);
 }
-.footer-brand p{color:rgba(255,255,255,0.5);line-height:1.75;margin-top:1rem;font-size:0.88rem;max-width:280px;}
-.footer-col h4{color:var(--gold);font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.1rem;}
-.footer-col a{display:block;color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.88rem;margin-bottom:0.55rem;transition:color .3s;}
-.footer-col a:hover{color:var(--gold);}
+.footer-brand p{
+  color:#6B6B6B;line-height:1.75;margin-top:1rem;font-size:0.88rem;max-width:280px;
+}
+.footer-logo{
+  display:inline-flex;align-items:center;
+  background:#fff;border-radius:12px;padding:8px 12px;
+  text-decoration:none;
+  box-shadow:0 2px 12px rgba(0,0,0,0.07);
+  border:1.5px solid rgba(232,146,42,0.18);
+}
+.footer-logo img{
+  height:52px;width:auto;display:block;
+  mix-blend-mode:multiply;
+}
+.footer-col h4{
+  color:#C0392B;font-size:0.75rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:1.1rem;font-weight:800;
+}
+.footer-col a{
+  display:block;color:#555;text-decoration:none;
+  font-size:0.88rem;margin-bottom:0.55rem;
+  transition:color .25s, padding-left .25s;
+  padding-left:0;
+}
+.footer-col a:hover{color:var(--orange);padding-left:4px;}
 .footer-bottom{
   max-width:1400px;margin:1.8rem auto 0;
-  display:flex;justify-content:space-between;align-items:center;
-  color:rgba(255,255,255,0.35);font-size:0.82rem;
+  display:flex;justify-content:space-between;align-items:flex-start;
+  gap:1rem;flex-wrap:wrap;
+  color:#888;font-size:0.82rem;
+  line-height:1.65;
 }
+.footer-credit-link{
+  color:var(--orange);font-weight:700;
+  text-decoration:underline;text-underline-offset:3px;
+}
+.footer-credit-link:hover{color:#C0392B;}
 
 /* ============================================================
    HAMBURGER MENU BUTTON  (hidden on desktop)
@@ -679,6 +722,10 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .mobile-nav-logo{
   display:flex;align-items:center;gap:10px;text-decoration:none;
   margin-bottom:2rem;
+}
+.mobile-nav-logo img{
+  height:48px;width:auto;display:block;
+  mix-blend-mode:multiply;
 }
 .mobile-nav-links{display:flex;flex-direction:column;gap:0.3rem;}
 .mobile-nav-links a{
@@ -741,6 +788,7 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 
   /* --- Footer --- */
   .footer-grid{ grid-template-columns:1fr 1fr; gap:2rem; }
+  .footer{ border-image: none; border-top: 5px solid var(--orange); }
 }
 
 /* ============================================================
@@ -1728,8 +1776,8 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 
 .mkt-teaser-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
 }
 
 .mkt-teaser-card {
@@ -1861,6 +1909,26 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 }
 
 /* Responsive */
+.mkt-card-tourism { border-color: rgba(41,128,185,0.3); }
+.mkt-card-tourism:hover { border-color: #2980B9; }
+.mkt-card-tourism .mkt-card-bg {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 20%, rgba(41,128,185,0.28) 0%, transparent 60%),
+    linear-gradient(160deg, #0a1225 0%, #0d1a2b 40%, #1a0d18 100%);
+}
+.mkt-badge-tourism {
+  background: rgba(41,128,185,0.18) !important;
+  color: #5dade2 !important;
+  border-color: rgba(41,128,185,0.4) !important;
+}
+.mkt-cta-tourism {
+  background: linear-gradient(135deg, #2980B9, #8E44AD) !important;
+  box-shadow: 0 6px 24px rgba(41,128,185,0.35) !important;
+}
+.mkt-teaser-card:hover .mkt-cta-tourism {
+  box-shadow: 0 12px 36px rgba(41,128,185,0.5) !important;
+}
+
 @media (max-width: 900px) {
   .mkt-teaser-cards { grid-template-columns: 1fr; gap: 1.5rem; }
   .mkt-teaser-card { min-height: 360px; }

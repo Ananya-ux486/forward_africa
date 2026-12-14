@@ -68,9 +68,9 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  max-width: 600px;
-  padding: 4rem 2rem 3rem 5%;
+  justify-content: flex-start;
+  max-width: 760px;
+  padding: 7rem 2rem 3rem 5%;
 }
 .shop-hero-eyebrow {
   display: inline-block;
@@ -219,7 +219,7 @@
 }
 @media (max-width: 600px) {
   .shop-page-hero { min-height: 100svh; }
-  .shop-hero-content { padding: 2rem 1.2rem; max-width: 100%; }
+  .shop-hero-content { padding: 6rem 1.2rem 2rem; max-width: 100%; }
   .shop-hero-flags span { font-size: 1.4rem; }
   .shop-main-body { padding: 2.5rem 1.2rem 3rem; }
   .shop-b2b-callout { padding: 2.5rem 1.2rem; }

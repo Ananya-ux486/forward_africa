@@ -34,24 +34,26 @@
 .b2b-hero-bg {
   position: absolute;
   inset: 0;
-  background: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1600&q=80') center/cover no-repeat;
+  /* African business professionals — Unsplash free-to-use */
+  background: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&q=80') center/cover no-repeat;
 }
 .b2b-hero-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
     to right,
-    rgba(10, 8, 30, 0.92) 0%,
-    rgba(10, 8, 30, 0.80) 30%,
-    rgba(10, 8, 30, 0.45) 55%,
-    rgba(10, 8, 30, 0.10) 75%
+    rgba(5, 4, 20, 0.96) 0%,
+    rgba(5, 4, 20, 0.90) 25%,
+    rgba(5, 4, 20, 0.70) 50%,
+    rgba(5, 4, 20, 0.30) 70%,
+    rgba(5, 4, 20, 0.05) 100%
   );
 }
 .b2b-hero-content {
   position: relative;
   z-index: 2;
   max-width: 580px;
-  padding: 3rem 2rem 3rem 5%;
+  padding: 4rem 2rem 3rem 5%;
 }
 .b2b-hero-badge {
   display: inline-block;
@@ -64,7 +66,7 @@
   padding: 0.45rem 1.4rem;
   border-radius: 50px;
   margin-bottom: 1.3rem;
-  box-shadow: 0 4px 20px rgba(39,174,96,0.45);
+  box-shadow: 0 4px 20px rgba(39,174,96,0.55), 0 0 0 2px rgba(255,255,255,0.15);
 }
 .b2b-hero-content h1 {
   font-family: 'Playfair Display', serif;

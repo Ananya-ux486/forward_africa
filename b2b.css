@@ -255,6 +255,12 @@
   font-family: 'Poppins', sans-serif;
   margin-bottom: 0.25rem;
 }
+.b2b-special-offer {
+  display: inline-block;
+  margin-top: 0.35rem;
+  color: #FFD166;
+  font-weight: 800;
+}
 .b2b-first-year {
   display: inline-block;
   background: linear-gradient(135deg, #E8922A, #C0392B);

@@ -5,8 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>North Africa – Forward Africa</title>
   <link rel="stylesheet" href="../styles.css"/>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV/XN/WLs=" crossorigin=""></script>
 </head>
 <body>
 
@@ -20,7 +18,7 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
       </button>
       <div class="dropdown-menu" id="regionMenu">
-        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">7 countries</small></a>
+        <a href="north-africa.html"><span class="dot" style="background:linear-gradient(135deg,#E8922A,#C0392B);"></span>🏜️ North Africa <small style="color:#999;margin-left:auto;">6 countries</small></a>
         <a href="west-africa.html"><span class="dot" style="background:linear-gradient(135deg,#27AE60,#00B4D8);"></span>🌿 West Africa <small style="color:#999;margin-left:auto;">16 countries</small></a>
         <a href="east-africa.html"><span class="dot" style="background:linear-gradient(135deg,#2980B9,#8E44AD);"></span>🦁 East Africa <small style="color:#999;margin-left:auto;">18 countries</small></a>
         <a href="central-africa.html"><span class="dot" style="background:linear-gradient(135deg,#F4622A,#C0392B);"></span>🌴 Central Africa <small style="color:#999;margin-left:auto;">9 countries</small></a>
@@ -57,7 +55,7 @@
   <div class="mobile-nav-links">
     <a href="../index.html">🏠 Home</a>
     <div class="region-label">Africa By Region</div>
-    <a href="north-africa.html">🏜️ North Africa <small style="color:#999;margin-left:4px;">7 countries</small></a>
+    <a href="north-africa.html">🏜️ North Africa <small style="color:#999;margin-left:4px;">6 countries</small></a>
     <a href="west-africa.html">🌿 West Africa <small style="color:#999;margin-left:4px;">16 countries</small></a>
     <a href="east-africa.html">🦁 East Africa <small style="color:#999;margin-left:4px;">18 countries</small></a>
     <a href="central-africa.html">🌴 Central Africa <small style="color:#999;margin-left:4px;">9 countries</small></a>
@@ -74,7 +72,7 @@
   <div class="region-hero-content">
     <div class="region-breadcrumb"><a href="../index.html">Home</a> › <span>North Africa</span></div>
     <h1>🏜️ North Africa</h1>
-    <p>Seven nations stretching from the Atlantic coast to the Red Sea — where the Sahara meets the Mediterranean and ancient civilisations left their mark on the world.</p>
+    <p>Six nations stretching from the Atlantic coast to the Red Sea — where the Sahara meets the Mediterranean and ancient civilisations left their mark on the world.</p>
   </div>
 </section>
 
@@ -87,44 +85,72 @@
     <p>The region is culturally Arab-Berber, with Islam as the dominant religion. It holds some of the world's most iconic landmarks: the Pyramids of Giza, Roman ruins of Carthage, the ancient city of Marrakech, and Tassili n'Ajjer's cave paintings.</p>
     <p>Economically anchored by Egypt's diversified economy, Algeria and Libya's oil wealth, and Morocco's growing services sector, North Africa has been a crossroads of trade between sub-Saharan Africa, Europe, and the Middle East for millennia.</p>
     <div class="region-stat-pills">
-      <div class="stat-pill"><div class="num" style="color:#E8922A;">7</div><div class="lbl">Countries</div></div>
+      <div class="stat-pill"><div class="num" style="color:#E8922A;">6</div><div class="lbl">Countries</div></div>
       <div class="stat-pill"><div class="num" style="color:#C0392B;">280M+</div><div class="lbl">Population</div></div>
       <div class="stat-pill"><div class="num" style="color:#27AE60;">8.5M km²</div><div class="lbl">Area</div></div>
     </div>
   </div>
   <div class="region-map-card">
-    <div id="map-north" style="width:100%;height:380px;border-radius:16px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);"></div>
-    <div class="region-map-caption">📍 North Africa — Click any country pin to open location</div>
-    <script>
-    (function(){
-      var el=document.getElementById('map-north');
-      if(!el||el._leaflet_id)return;
-      var map=L.map('map-north',{scrollWheelZoom:false}).setView([26.0,16.0],4);
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',maxZoom:18}).addTo(map);
-      var icon=L.divIcon({className:'',html:'<div style="background:#E8922A;width:14px;height:14px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.5);cursor:pointer;"></div>',iconSize:[14,14],iconAnchor:[7,7]});
-      var countries=[
-  {"name":"Algeria","flag":"🇩🇿","cap":"Algiers","lat":28.0,"lng":2.6},
-  {"name":"Egypt","flag":"🇪🇬","cap":"Cairo","lat":26.8,"lng":30.8},
-  {"name":"Libya","flag":"🇱🇾","cap":"Tripoli","lat":27.0,"lng":17.2},
-  {"name":"Morocco","flag":"🇲🇦","cap":"Rabat","lat":31.8,"lng":-7.1},
-  {"name":"Sudan","flag":"🇸🇩","cap":"Khartoum","lat":15.6,"lng":32.5},
-  {"name":"Tunisia","flag":"🇹🇳","cap":"Tunis","lat":33.9,"lng":9.6},
-  {"name":"Western Sahara","flag":"🇪🇭","cap":"El Aaiun","lat":24.2,"lng":-12.9}
-];
-      countries.forEach(function(c){
-        L.marker([c.lat,c.lng],{icon:icon}).addTo(map)
-         .bindPopup('<div style="font-family:Poppins,sans-serif;min-width:160px;"><b style="font-size:1rem;">'+c.flag+' '+c.name+'</b><br><span style="font-size:0.78rem;color:#666;">Capital: '+c.cap+'</span><br><a href="https://www.google.com/maps/search/'+encodeURIComponent(c.name+' Africa')+'" target="_blank" rel="noopener" style="display:inline-block;margin-top:7px;background:#E8922A;color:#fff;padding:4px 12px;border-radius:20px;font-size:0.72rem;text-decoration:none;">📍 Open in Maps</a></div>');
-      });
-    })();
-    </script>
-    <div class="region-map-caption">📍 North Africa — Algeria · Egypt · Libya · Morocco · Sudan · Tunisia · Western Sahara</div>
+    <div id="map-north" style="width:100%;height:380px;border-radius:16px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,0.18);">
+      <svg class="north-africa-map" viewBox="0 0 600 380" role="img" aria-label="Map of North Africa showing Algeria, Egypt, Libya, Morocco, Sudan and Tunisia">
+        <defs>
+          <linearGradient id="northSea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#bfe0eb"/>
+            <stop offset="1" stop-color="#e7f3f7"/>
+          </linearGradient>
+          <linearGradient id="northLand" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f2bd66"/>
+            <stop offset="1" stop-color="#d98b38"/>
+          </linearGradient>
+          <filter id="northShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#6a4525" flood-opacity=".28"/>
+          </filter>
+        </defs>
+        <rect width="600" height="380" fill="url(#northSea)"/>
+        <path d="M0 58 C95 48 145 70 220 58 C300 45 390 68 455 56 C510 46 552 52 600 42 L600 112 C520 120 450 98 375 112 C285 128 205 102 118 118 C70 128 32 118 0 126 Z" fill="#f7d9a2" opacity=".8"/>
+        <g filter="url(#northShadow)" stroke="#fff" stroke-width="2.2" stroke-linejoin="round">
+          <a href="../countries/morocco.html" aria-label="Morocco">
+            <path class="north-country" d="M84 118 L89 92 L138 68 L164 79 L180 126 L169 164 L195 187 L166 219 L125 208 L91 178 Z"/>
+            <text x="137" y="142" text-anchor="middle">🇲🇦 Morocco</text>
+          </a>
+          <a href="../countries/algeria.html" aria-label="Algeria">
+            <path class="north-country" d="M164 79 L271 71 L299 111 L304 163 L278 205 L195 187 L180 126 Z"/>
+            <text x="238" y="137" text-anchor="middle">🇩🇿 Algeria</text>
+          </a>
+          <a href="../countries/tunisia.html" aria-label="Tunisia">
+            <path class="north-country" d="M271 71 L290 78 L301 111 L294 145 L278 205 L260 193 L266 145 Z"/>
+            <text x="279" y="103" text-anchor="middle" class="north-small-label">🇹🇳 Tunisia</text>
+          </a>
+          <a href="../countries/libya.html" aria-label="Libya">
+            <path class="north-country" d="M299 111 L337 83 L426 78 L458 112 L444 174 L413 231 L278 205 L304 163 Z"/>
+            <text x="371" y="145" text-anchor="middle">🇱🇾 Libya</text>
+          </a>
+          <a href="../countries/egypt.html" aria-label="Egypt">
+            <path class="north-country" d="M426 78 L520 82 L541 128 L526 188 L507 226 L413 231 L444 174 L458 112 Z"/>
+            <text x="474" y="155" text-anchor="middle">🇪🇬 Egypt</text>
+          </a>
+          <a href="../countries/sudan.html" aria-label="Sudan">
+            <path class="north-country" d="M278 205 L413 231 L507 226 L530 278 L495 322 L393 326 L337 299 L254 258 Z"/>
+            <text x="397" y="282" text-anchor="middle">🇸🇩 Sudan</text>
+          </a>
+        </g>
+        <g fill="#c0392b" stroke="#fff" stroke-width="2">
+          <circle cx="137" cy="142" r="5"/><circle cx="238" cy="137" r="5"/>
+          <circle cx="279" cy="103" r="5"/><circle cx="371" cy="145" r="5"/>
+          <circle cx="474" cy="155" r="5"/><circle cx="397" cy="282" r="5"/>
+        </g>
+        <text x="300" y="354" text-anchor="middle" class="north-map-footer">NORTH AFRICA · 6 COUNTRIES</text>
+      </svg>
+    </div>
+    <div class="region-map-caption">📍 North Africa — Click a country to explore it</div>
+    <div class="region-map-caption">📍 North Africa — Algeria · Egypt · Libya · Morocco · Sudan · Tunisia</div>
   </div>
 </div>
 
 <!-- COUNTRIES -->
 <section class="countries-section">
   <div class="countries-section-inner">
-    <div class="section-tag" style="background:linear-gradient(135deg,#E8922A,#C0392B);">7 Countries</div>
+    <div class="section-tag" style="background:linear-gradient(135deg,#E8922A,#C0392B);">6 Countries</div>
     <h2 class="section-title" style="color:var(--dark);">Explore North African Countries</h2>
     <p class="section-subtitle">Click any country to explore its history, economy, culture, tourism, and traditions.</p>
     <div class="countries-grid">
@@ -183,14 +209,6 @@
         <div class="country-card-arrow">Explore →</div>
       </a>
 
-      <a href="../countries/western-sahara.html" class="country-card">
-        <div class="country-card-img">
-          <img src="https://images.unsplash.com/photo-1474440692490-2e83ae13ba29?w=500&q=80" alt="Western Sahara"/>
-          <div class="country-flag"><img src="https://flagcdn.com/w80/eh.png" alt="Western Sahara"/></div>
-        </div>
-        <div class="country-card-body"><h3>Western Sahara</h3><p>A disputed territory with a rich nomadic Sahrawi heritage and vast mineral resources.</p></div>
-        <div class="country-card-arrow">Explore →</div>
-      </a>
 
     </div>
   </div>
@@ -213,7 +231,7 @@
     <div class="footer-col"><h4>North Africa</h4>
       <a href="../countries/algeria.html">Algeria</a><a href="../countries/egypt.html">Egypt</a>
       <a href="../countries/morocco.html">Morocco</a><a href="../countries/tunisia.html">Tunisia</a>
-      <a href="../countries/sudan.html">Sudan</a>
+      <a href="../countries/libya.html">Libya</a><a href="../countries/sudan.html">Sudan</a>
     </div>
   
     <div class="footer-col"><h4>Get Listed</h4>

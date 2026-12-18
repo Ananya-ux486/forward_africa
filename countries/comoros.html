@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comoros – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo-real"><img src="../images/logo.png" alt="Forward Africa"/></a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="../regions/north-africa.html">🏜️ North Africa</a>
+        <a href="../regions/west-africa.html">🌿 West Africa</a>
+        <a href="../regions/east-africa.html">🦁 East Africa</a>
+        <a href="../regions/central-africa.html">🌴 Central Africa</a>
+        <a href="../regions/southern-africa.html">🌍 Southern Africa</a>
+      </div>
+    </div>
+  </div>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <div class="mobile-nav-links"><a href="../index.html">🏠 Home</a><a href="../regions/east-africa.html">🌍 East Africa</a></div>
+</nav>
+<section class="country-hero">
+  <div class="country-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1489493887464-892be6d1daae?w=1600&q=80');"></div>
+  <div class="country-hero-overlay"></div>
+  <div class="country-hero-content">
+    <div class="country-hero-text">
+      <div class="region-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../regions/east-africa.html">East Africa</a><span>›</span><span style="color:white;">Comoros</span></div>
+      <h1><img src="https://flagcdn.com/w80/km.png" alt="Comoros national flag" style="width:64px;height:auto;vertical-align:middle;margin-right:12px;border-radius:4px;box-shadow:0 3px 12px rgba(0,0,0,.25);"/>Comoros</h1>
+      <div class="country-hero-meta"><span class="meta-chip">Capital: <strong>Moroni</strong></span><span class="meta-chip">Region: <strong>East Africa</strong></span></div>
+    </div>
+  </div>
+</section>
+<nav class="subnav"><div class="subnav-inner">
+  <a href="#" class="subnav-tab active" onclick="return showSection('history',this)">📜 History</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('current',this)">📊 Current Status</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('economy',this)">💰 Economy</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('tourism',this)">🏛️ Tourism</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('religion',this)">🛕 Ancient Religions</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('tribalism',this)">🤝 Cultural Groups</a>
+</div></nav>
+
+<section id="history" class="subpage-section active" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>History of Comoros</h2>
+  <p>Comoros is a country in East Africa, with Moroni as its capital. Its history includes early communities and kingdoms or chiefdoms, periods of regional exchange, and the modern state that developed through colonial rule and independence.</p>
+  <p>Contemporary Comoros reflects the political, cultural, and social traditions of many communities. Oral histories, archaeological sites, cultural institutions, and national archives provide important ways to understand how the country developed.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🗝️ Country Profile</div><div class="sidebar-card-body">
+  <div class="info-row"><span class="info-label">Country</span><span class="info-value">Comoros</span></div>
+  <div class="info-row"><span class="info-label">Capital</span><span class="info-value">Moroni</span></div>
+  <div class="info-row"><span class="info-label">Region</span><span class="info-value">East Africa</span></div>
+</div></div></div></div></section>
+
+<section id="current" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Current Status</h2>
+  <p>Comoros is a sovereign country in Africa. Its government, public institutions, economy, and international relationships continue to develop within East Africa and through wider African and global partnerships.</p>
+  <p>For current political offices, election details, and official public records, consult the country's recognised government and electoral institutions.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">📋 Overview</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Capital</span><span class="info-value">Moroni</span></div><div class="info-row"><span class="info-label">Regional location</span><span class="info-value">East Africa</span></div></div></div></div></div></section>
+
+<section id="economy" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Economy</h2>
+  <p>Comoros participates in the economies of East Africa and the wider African continent. Economic activity commonly includes agriculture, public services, trade, manufacturing or resource based industries, and growing digital and entrepreneurial sectors.</p>
+  <p>For reliable economic statistics and forecasts, readers should use the latest releases from the country's national statistics office and institutions such as the World Bank and the International Monetary Fund.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">📈 Economy</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Regional context</span><span class="info-value">East Africa</span></div><div class="info-row"><span class="info-label">Key sectors</span><span class="info-value">Agriculture, services, trade and industry</span></div></div></div></div></div></section>
+
+<section id="tourism" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Tourism</h2>
+  <p>Comoros offers a distinctive African setting shaped by its geography, communities, history, and cultural traditions. Visitors can learn about local heritage through museums, markets, historic districts, national parks, and community cultural programmes where available.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">✈️ Travel Info</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Capital</span><span class="info-value">Moroni</span></div><div class="info-row"><span class="info-label">Entry information</span><span class="info-value">Check official government travel guidance</span></div></div></div></div></div></section>
+
+<section id="religion" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Ancient Religions and Traditions</h2>
+  <p>Comoros has indigenous spiritual traditions that developed alongside Islam, Christianity, and other faiths. These traditions may include respect for ancestors, sacred landscapes, community rituals, music, art, and seasonal festivals.</p>
+  <p>Beliefs and practices differ by community and region. Living traditions should be understood in their local historical and cultural context rather than as a single uniform system.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🙏 Cultural Context</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Heritage</span><span class="info-value">Indigenous, religious and historical traditions</span></div></div></div></div></div></section>
+
+<section id="tribalism" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Cultural and Community Groups in Comoros</h2>
+  <p>Comoros is shaped by diverse local communities, languages, and traditions. Cultural identity is an important part of family life, regional history, arts, governance, and national development.</p>
+  <p>Community identities should be described respectfully and without assumptions. Regional and local institutions remain important sources for accurate cultural information.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🤝 Community Profile</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">National context</span><span class="info-value">Comoros</span></div></div></div></div></div></section>
+
+<footer class="footer"><div class="footer-grid"><div class="footer-brand"><a href="../index.html" class="footer-logo"><img src="../images/logo.png" alt="Forward Africa"/></a><p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p></div><div class="footer-col"><h4>Regions</h4><a href="../regions/north-africa.html">North Africa</a><a href="../regions/west-africa.html">West Africa</a><a href="../regions/east-africa.html">East Africa</a><a href="../regions/central-africa.html">Central Africa</a><a href="../regions/southern-africa.html">Southern Africa</a></div></div><div class="footer-bottom"><span>© 2026 Forward Africa Designed &amp; Developed By <a class="footer-credit-link" href="https://ftsservices.co/" target="_blank" rel="noopener">FTS Services</a></span></div></footer>
+<script src="../nav.js"></script>
+<script>
+function showSection(id, clickedTab) {
+  document.querySelectorAll('.subpage-section').forEach(function(s){s.classList.remove('active');});
+  var target=document.getElementById(id); if(target){target.classList.add('active');}
+  document.querySelectorAll('.subnav-tab').forEach(function(t){t.classList.remove('active');});
+  if(clickedTab){clickedTab.classList.add('active');}
+  var subnav=document.querySelector('.subnav'); if(subnav){var offset=subnav.getBoundingClientRect().bottom+window.scrollY;window.scrollTo({top:offset-10,behavior:'smooth'});}
+  return false;
+}
+</script>
+</body>
+</html>

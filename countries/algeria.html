@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Algeria – Forward Africa</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+<nav class="navbar">
+  <a href="../index.html" class="nav-logo-real"><img src="../images/logo.png" alt="Forward Africa"/></a>
+  <div class="nav-links">
+    <a href="../index.html">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-btn" id="regionBtn" onclick="toggleDropdown()">Africa Country By Region
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="dropdown-menu" id="regionMenu">
+        <a href="../regions/north-africa.html">🏜️ North Africa</a>
+        <a href="../regions/west-africa.html">🌿 West Africa</a>
+        <a href="../regions/east-africa.html">🦁 East Africa</a>
+        <a href="../regions/central-africa.html">🌴 Central Africa</a>
+        <a href="../regions/southern-africa.html">🌍 Southern Africa</a>
+      </div>
+    </div>
+  </div>
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <div class="mobile-nav-links"><a href="../index.html">🏠 Home</a><a href="../regions/north-africa.html">🌍 North Africa</a></div>
+</nav>
+<section class="country-hero">
+  <div class="country-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1489493887464-892be6d1daae?w=1600&q=80');"></div>
+  <div class="country-hero-overlay"></div>
+  <div class="country-hero-content">
+    <div class="country-hero-text">
+      <div class="region-breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../regions/north-africa.html">North Africa</a><span>›</span><span style="color:white;">Algeria</span></div>
+      <h1><img src="https://flagcdn.com/w80/dz.png" alt="Algeria national flag" style="width:64px;height:auto;vertical-align:middle;margin-right:12px;border-radius:4px;box-shadow:0 3px 12px rgba(0,0,0,.25);"/>Algeria</h1>
+      <div class="country-hero-meta"><span class="meta-chip">Capital: <strong>Algiers</strong></span><span class="meta-chip">Region: <strong>North Africa</strong></span></div>
+    </div>
+  </div>
+</section>
+<nav class="subnav"><div class="subnav-inner">
+  <a href="#" class="subnav-tab active" onclick="return showSection('history',this)">📜 History</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('current',this)">📊 Current Status</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('economy',this)">💰 Economy</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('tourism',this)">🏛️ Tourism</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('religion',this)">🛕 Ancient Religions</a>
+  <a href="#" class="subnav-tab" onclick="return showSection('tribalism',this)">🤝 Cultural Groups</a>
+</div></nav>
+
+<section id="history" class="subpage-section active" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>History of Algeria</h2>
+  <p>Algeria is a country in North Africa, with Algiers as its capital. Its history includes early communities and kingdoms or chiefdoms, periods of regional exchange, and the modern state that developed through colonial rule and independence.</p>
+  <p>Contemporary Algeria reflects the political, cultural, and social traditions of many communities. Oral histories, archaeological sites, cultural institutions, and national archives provide important ways to understand how the country developed.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🗝️ Country Profile</div><div class="sidebar-card-body">
+  <div class="info-row"><span class="info-label">Country</span><span class="info-value">Algeria</span></div>
+  <div class="info-row"><span class="info-label">Capital</span><span class="info-value">Algiers</span></div>
+  <div class="info-row"><span class="info-label">Region</span><span class="info-value">North Africa</span></div>
+</div></div></div></div></section>
+
+<section id="current" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Current Status</h2>
+  <p>Algeria is a sovereign country in Africa. Its government, public institutions, economy, and international relationships continue to develop within North Africa and through wider African and global partnerships.</p>
+  <p>For current political offices, election details, and official public records, consult the country's recognised government and electoral institutions.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">📋 Overview</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Capital</span><span class="info-value">Algiers</span></div><div class="info-row"><span class="info-label">Regional location</span><span class="info-value">North Africa</span></div></div></div></div></div></section>
+
+<section id="economy" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Algeria Economy</h2>
+  <p class="economy-deck">Growth, hydrocarbons, public finances and reform priorities</p>
+  <p class="economy-date">12 December 2026</p>
+
+  <div class="economy-alert">
+    <strong>Economic outlook</strong>
+    <span>Algeria is growing at roughly 3.7–3.9% a year, supported by the non-hydrocarbon sector. The economy remains heavily dependent on oil and gas for exports and state revenue.</span>
+  </div>
+
+  <div class="economy-stat-grid">
+    <div class="economy-stat"><div class="economy-stat-num" style="color:#E8922A;">3.9%</div><div class="economy-stat-label">IMF real GDP growth<br/>2025 estimate</div></div>
+    <div class="economy-stat"><div class="economy-stat-num" style="color:#C0392B;">10.5%</div><div class="economy-stat-label">Budget deficit<br/>2025 IMF estimate</div></div>
+    <div class="economy-stat"><div class="economy-stat-num" style="color:#27AE60;">92–93%</div><div class="economy-stat-label">Exports linked to<br/>oil and gas</div></div>
+    <div class="economy-stat"><div class="economy-stat-num" style="color:#2980B9;">US$51B</div><div class="economy-stat-label">Gross official reserves<br/>2025</div></div>
+  </div>
+
+  <h3 class="economy-heading">Key Indicators</h3>
+  <div class="economy-table-wrap">
+    <table class="economy-table">
+      <thead><tr><th>Indicator</th><th>IMF</th><th>World Bank</th></tr></thead>
+      <tbody>
+        <tr><td>Real GDP growth, 2025</td><td>3.9% estimate</td><td>3.8% estimate</td></tr>
+        <tr><td>Real GDP growth, 2026</td><td>3.8% projected</td><td>3.7% forecast</td></tr>
+        <tr><td>Real GDP growth, 2027</td><td>3.1% projected</td><td>3.4% forecast</td></tr>
+        <tr><td>Non-hydrocarbon growth, 2025</td><td>Not stated</td><td>4.2%</td></tr>
+        <tr><td>Inflation</td><td>5.5% average in 2025; 3.5% projected for 2026</td><td>1.4% in 2025; 5.3% in first half of 2026</td></tr>
+        <tr><td>Budget deficit, 2025</td><td>About 10.5% of GDP</td><td>10.4% of GDP</td></tr>
+        <tr><td>Budget deficit, 2026</td><td>9.6% projected</td><td>Not stated</td></tr>
+        <tr><td>Current account, 2025</td><td>About −2.5% of GDP</td><td>−8.8% of GDP</td></tr>
+        <tr><td>Current account, 2026</td><td>−3.1% projected</td><td>−2.9% forecast</td></tr>
+        <tr><td>Gross official reserves</td><td>US$51.0 billion in 2025; 8.6 months of imports</td><td>Not stated</td></tr>
+        <tr><td>Gross government debt</td><td>52.1% of GDP in 2025; 79.0% projected by 2031</td><td>Not stated</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="economy-note"><strong>Data note:</strong> IMF and World Bank estimates differ on 2025 inflation and the current-account deficit. This page presents both figures rather than resolving the difference; readers should consult the original releases before citing a single number.</div>
+
+  <h3 class="economy-heading">A Hydrocarbon Economy</h3>
+  <div class="economy-topic-grid">
+    <article class="economy-topic"><div class="economy-topic-icon">🛢️</div><div><h4>Dependence</h4><p>Oil and gas account for 92–93% of exports and roughly 40% of GDP, based on the IMF's 2025 consultation as reported by the Rio Times.</p></div></article>
+    <article class="economy-topic"><div class="economy-topic-icon">📊</div><div><h4>Economic Size</h4><p>GDP is projected at about US$285 billion in 2026, or approximately US$6,095 per person.</p></div></article>
+    <article class="economy-topic"><div class="economy-topic-icon">🏦</div><div><h4>Public Revenue</h4><p>Hydrocarbon revenue equalled 9.8% of GDP in 2025, underscoring the government's exposure to energy prices and export volumes.</p></div></article>
+    <article class="economy-topic"><div class="economy-topic-icon">🌍</div><div><h4>Export Markets</h4><p>Spain receives Algerian gas through Medgaz, and Italy is also a major customer. An agreement with Germany's VNG raises pipeline deliveries to Germany from January 2027.</p></div></article>
+  </div>
+
+  <div class="economy-highlight">
+    <span class="economy-highlight-label">SONATRACH INVESTMENT PROGRAMME</span>
+    <strong>US$40 billion</strong>
+    <p>Planned state-oil-company investment for 2023–2027</p>
+  </div>
+
+  <h3 class="economy-heading">Public Finances and External Position</h3>
+  <ul class="economy-list">
+    <li>The budget deficit narrowed from <strong>14.0% of GDP in 2024</strong> to about <strong>10.5% in 2025</strong>, with 9.6% projected for 2026.</li>
+    <li>Gross government debt is projected to rise from <strong>52.1% of GDP in 2025</strong> to <strong>79.0% by 2031</strong>.</li>
+    <li>Official reserves fell by about <strong>US$18 billion in 2025</strong>, but the IMF estimates they still cover about 8.6 months of imports.</li>
+    <li>The 2026 state budget is reported at about <strong>US$135 billion</strong>. An outside economist estimates a 2025 budget gap of nearly US$61 billion, or about 21% of GDP; this is not an official figure.</li>
+  </ul>
+
+  <h3 class="economy-heading">Diversification</h3>
+  <p>Non-hydrocarbon exports remain marginal. The World Bank identifies non-hydrocarbon activity as the main driver of 2025 growth, while potential diversification sectors include:</p>
+  <div class="economy-sector-grid">
+    <div class="economy-sector"><span>⛏️</span><strong>Mining</strong><small>Including Gara Djebilet iron ore</small></div>
+    <div class="economy-sector"><span>🧪</span><strong>Phosphates</strong><small>Processing and export potential</small></div>
+    <div class="economy-sector"><span>🌾</span><strong>Agriculture</strong><small>Food security and value chains</small></div>
+    <div class="economy-sector"><span>☀️</span><strong>Renewables</strong><small>Solar and energy diversification</small></div>
+  </div>
+
+  <h3 class="economy-heading">Risks and Reform Priorities</h3>
+  <div class="economy-reforms">
+    <div class="economy-reform-card">
+      <h4>IMF priorities</h4>
+      <ul>
+        <li>Gradual and credible fiscal consolidation using hydrocarbon revenue to rebuild buffers.</li>
+        <li>Broader non-hydrocarbon revenue and more efficient public spending.</li>
+        <li>Progressive energy-subsidy reform with targeted support for vulnerable households.</li>
+        <li>Tighter monetary policy where inflation pressures emerge and limits on central-bank financing of government.</li>
+        <li>Greater exchange-rate flexibility to reduce the parallel-market premium.</li>
+        <li>Better management of non-performing loans and state–bank–state-firm financial risks.</li>
+        <li>Stronger business climate and governance reforms.</li>
+      </ul>
+    </div>
+    <div class="economy-reform-card">
+      <h4>World Bank priorities</h4>
+      <ul>
+        <li>Create more room for private investment.</li>
+        <li>Use public resources more effectively.</li>
+        <li>Reduce exposure to international energy-price shocks.</li>
+        <li>Strengthen the entrepreneurship ecosystem.</li>
+        <li>Build a fully operational fiscal stabilisation mechanism for long-term savings.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="economy-sources">
+    <h3>Sources</h3>
+    <ol>
+      <li>World Bank — <em>Algeria: Using Hydrocarbon Revenues and Fiscal Resilience</em>, 19 November 2026.</li>
+      <li>International Monetary Fund — <em>IMF Executive Board Concludes 2026 Article IV Consultation with Algeria</em>, 21 September 2026.</li>
+      <li>Rio Times — <em>Algeria economy 2026: gas, deficits, diversification</em>. Secondary source for export share, GDP size, gas agreements and diversification.</li>
+    </ol>
+  </div>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">📈 Economy Snapshot</div><div class="sidebar-card-body">
+  <div class="info-row"><span class="info-label">Region</span><span class="info-value">North Africa</span></div>
+  <div class="info-row"><span class="info-label">2025 GDP growth</span><span class="info-value">3.8–3.9%</span></div>
+  <div class="info-row"><span class="info-label">2026 growth</span><span class="info-value">3.7–3.8%</span></div>
+  <div class="info-row"><span class="info-label">Main exports</span><span class="info-value">Oil and gas</span></div>
+  <div class="info-row"><span class="info-label">Reserves, 2025</span><span class="info-value">US$51 billion</span></div>
+  <div class="info-row"><span class="info-label">Debt, 2025</span><span class="info-value">52.1% of GDP</span></div>
+</div></div></div></div></section>
+
+<section id="tourism" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Tourism</h2>
+  <p>Algeria offers a distinctive African setting shaped by its geography, communities, history, and cultural traditions. Visitors can learn about local heritage through museums, markets, historic districts, national parks, and community cultural programmes where available.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">✈️ Travel Info</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Capital</span><span class="info-value">Algiers</span></div><div class="info-row"><span class="info-label">Entry information</span><span class="info-value">Check official government travel guidance</span></div></div></div></div></div></section>
+
+<section id="religion" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Ancient Religions and Traditions</h2>
+  <p>Algeria has indigenous spiritual traditions that developed alongside Islam, Christianity, and other faiths. These traditions may include respect for ancestors, sacred landscapes, community rituals, music, art, and seasonal festivals.</p>
+  <p>Beliefs and practices differ by community and region. Living traditions should be understood in their local historical and cultural context rather than as a single uniform system.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🙏 Cultural Context</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">Heritage</span><span class="info-value">Indigenous, religious and historical traditions</span></div></div></div></div></div></section>
+
+<section id="tribalism" class="subpage-section" style="background:var(--light);"><div class="content-section"><div class="content-main">
+  <h2>Cultural and Community Groups in Algeria</h2>
+  <p>Algeria is shaped by diverse local communities, languages, and traditions. Cultural identity is an important part of family life, regional history, arts, governance, and national development.</p>
+  <p>Community identities should be described respectfully and without assumptions. Regional and local institutions remain important sources for accurate cultural information.</p>
+</div><div><div class="sidebar-card"><div class="sidebar-card-header">🤝 Community Profile</div><div class="sidebar-card-body"><div class="info-row"><span class="info-label">National context</span><span class="info-value">Algeria</span></div></div></div></div></div></section>
+
+<footer class="footer"><div class="footer-grid"><div class="footer-brand"><a href="../index.html" class="footer-logo"><img src="../images/logo.png" alt="Forward Africa"/></a><p>Exploring all 54 African nations — history, economy, culture, tourism, and traditions.</p></div><div class="footer-col"><h4>Regions</h4><a href="../regions/north-africa.html">North Africa</a><a href="../regions/west-africa.html">West Africa</a><a href="../regions/east-africa.html">East Africa</a><a href="../regions/central-africa.html">Central Africa</a><a href="../regions/southern-africa.html">Southern Africa</a></div></div><div class="footer-bottom"><span>© 2026 Forward Africa Designed &amp; Developed By <a class="footer-credit-link" href="https://ftsservices.co/" target="_blank" rel="noopener">FTS Services</a></span></div></footer>
+<script src="../nav.js"></script>
+<script>
+function showSection(id, clickedTab) {
+  document.querySelectorAll('.subpage-section').forEach(function(s){s.classList.remove('active');});
+  var target=document.getElementById(id); if(target){target.classList.add('active');}
+  document.querySelectorAll('.subnav-tab').forEach(function(t){t.classList.remove('active');});
+  if(clickedTab){clickedTab.classList.add('active');}
+  var subnav=document.querySelector('.subnav'); if(subnav){var offset=subnav.getBoundingClientRect().bottom+window.scrollY;window.scrollTo({top:offset-10,behavior:'smooth'});}
+  return false;
+}
+</script>
+</body>
+</html>

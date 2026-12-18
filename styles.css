@@ -461,6 +461,181 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
   margin:12px 14px !important;
 }
 .leaflet-popup-tip-container{ display:block; }
+.central-africa-map,.south-africa-map{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#dcebe8;
+}
+.central-africa-map .central-country,
+.south-africa-map .south-country{
+  cursor:pointer;
+  transition:fill .18s ease,filter .18s ease;
+}
+.central-africa-map .central-country{fill:url(#centralLand);}
+.south-africa-map .south-country{fill:url(#southLand);}
+.central-africa-map a:hover .central-country,
+.central-africa-map a:focus .central-country{fill:#e63946;filter:brightness(1.08);}
+.south-africa-map a:hover .south-country,
+.south-africa-map a:focus .south-country{fill:#1d6fa4;filter:brightness(1.1);}
+.central-africa-map text,.south-africa-map text{
+  fill:#fff;
+  stroke:none;
+  font-family:'Poppins',sans-serif;
+  font-size:10px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke-linejoin:round;
+  pointer-events:none;
+}
+.central-africa-map text{stroke:#7f342f;stroke-width:2px;}
+.south-africa-map text{stroke:#3b3566;stroke-width:2px;}
+.central-africa-map .central-small-label,.south-africa-map .south-tiny-label{font-size:8px;}
+.central-africa-map .central-tiny-label{font-size:7px;}
+.central-africa-map .central-islands circle{fill:#e63946;stroke:#fff;stroke-width:2;}
+.central-africa-map .central-island-label{fill:#74302f;stroke:none;font-size:8px;}
+.central-africa-map .central-map-footer,.south-africa-map .south-map-footer{
+  fill:#74302f;
+  stroke:none;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:800;
+}
+.south-africa-map .south-map-footer{fill:#3b3566;}
+.east-africa-map{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#d8edf3;
+}
+.east-africa-map .east-country{
+  fill:url(#eastLand);
+  cursor:pointer;
+  transition:fill .18s ease,filter .18s ease;
+}
+.east-africa-map a:hover .east-country,
+.east-africa-map a:focus .east-country{
+  fill:#7b2d8b;
+  filter:brightness(1.12);
+}
+.east-africa-map text{
+  fill:#fff;
+  stroke:none;
+  font-family:'Poppins',sans-serif;
+  font-size:11px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke:#274c78;
+  stroke-width:2px;
+  stroke-linejoin:round;
+  pointer-events:none;
+}
+.east-africa-map .east-small-label{font-size:9px;}
+.east-africa-map .east-tiny-label{font-size:8px;}
+.east-africa-map .east-islands circle{
+  fill:#3153a3;
+  stroke:#fff;
+  stroke-width:2;
+}
+.east-africa-map .east-island-label{
+  fill:#274c78;
+  stroke:none;
+  font-size:8px;
+}
+.east-africa-map .east-map-footer{
+  fill:#274c78;
+  stroke:none;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:800;
+}
+.west-africa-map{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#d7edf2;
+}
+.west-africa-map .west-country{
+  fill:url(#westLand);
+  cursor:pointer;
+  transition:fill .18s ease,filter .18s ease;
+}
+.west-africa-map a:hover .west-country,
+.west-africa-map a:focus .west-country{
+  fill:#00b4d8;
+  filter:brightness(1.08);
+}
+.west-africa-map text{
+  fill:#fff;
+  stroke:none;
+  font-family:'Poppins',sans-serif;
+  font-size:12px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke:#176653;
+  stroke-width:2px;
+  stroke-linejoin:round;
+  pointer-events:none;
+}
+.west-africa-map .west-small-label{font-size:9px;}
+.west-africa-map .west-tiny-label{font-size:8px;}
+.west-africa-map .west-island-label{fill:#176653;stroke:none;font-size:9px;}
+.west-africa-map .west-map-footer{
+  fill:#176653;
+  stroke:none;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:800;
+}
+.north-country-label{
+  border:0!important;
+  background:rgba(255,255,255,.92)!important;
+  color:#171717!important;
+  font-family:'Poppins',sans-serif!important;
+  font-size:.68rem!important;
+  font-weight:700!important;
+  padding:3px 6px!important;
+  border-radius:6px!important;
+  box-shadow:0 2px 8px rgba(0,0,0,.18)!important;
+}
+.north-africa-map{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#dcebf4;
+}
+.north-africa-map .north-country{
+  fill:url(#northLand);
+  cursor:pointer;
+  transition:fill .18s ease,filter .18s ease;
+}
+.north-africa-map a:hover .north-country,
+.north-africa-map a:focus .north-country{
+  fill:#c0392b;
+  filter:brightness(1.08);
+}
+.north-africa-map text{
+  fill:#fff;
+  stroke:none;
+  font-family:'Poppins',sans-serif;
+  font-size:13px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke:#7d4a24;
+  stroke-width:2px;
+  stroke-linejoin:round;
+  pointer-events:none;
+}
+.north-africa-map .north-small-label{
+  font-size:10px;
+}
+.north-africa-map .north-map-footer{
+  fill:#6a4a2f;
+  stroke:none;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:800;
+}
 
 /* ── Responsive ── */
 @media(max-width:900px){
@@ -591,6 +766,93 @@ body > *:not(.navbar):not(.mobile-nav-overlay):not(.mobile-nav-drawer):first-of-
 .info-row{
   display:flex;justify-content:space-between;align-items:flex-start;
   padding:0.55rem 0;border-bottom:1px solid rgba(0,0,0,0.05);font-size:0.85rem;
+}
+.economy-deck{color:#E8922A!important;font-weight:700;text-transform:uppercase;letter-spacing:.8px;font-size:.78rem!important;margin:-.35rem 0 1.2rem!important;}
+.economy-date{float:right;margin:-2.15rem 0 1.2rem;color:var(--text-light)!important;font-size:.72rem!important;}
+#economy .content-section{
+  max-width:1600px;
+  grid-template-columns:minmax(0,1fr);
+  gap:0;
+  padding:3.5rem 3rem 4.5rem;
+}
+#economy .content-section > div:last-child{display:none;}
+#economy .content-main{width:100%;max-width:none;}
+#economy .content-main h2{
+  font-family:'Playfair Display',serif;
+  font-size:2.55rem;
+  margin-bottom:1.25rem;
+}
+#economy .economy-deck,
+#economy .economy-date{font-family:'Poppins',sans-serif;}
+#economy .economy-table-wrap{width:100%;}
+#economy .economy-table{font-size:.88rem;}
+#economy .economy-table th{padding:.9rem 1rem;font-size:.82rem;letter-spacing:.2px;}
+#economy .economy-table td{padding:.82rem 1rem;line-height:1.55;}
+#economy .economy-stat-grid{gap:1rem;}
+#economy .economy-stat{padding:1.25rem 1rem;}
+#economy .economy-stat-num{font-size:1.75rem;}
+#economy .economy-stat-label{font-size:.78rem;}
+#economy .economy-topic-grid{gap:1rem;}
+#economy .economy-topic{padding:1.1rem;}
+#economy .economy-topic h4{font-size:.95rem;}
+#economy .economy-topic p{font-size:.84rem!important;}
+#economy .economy-list li{font-size:.92rem;}
+#economy .economy-reform-card li{font-size:.82rem;}
+.economy-alert{display:flex;gap:.8rem;align-items:flex-start;background:linear-gradient(135deg,#fff8ec,#fff);border-left:4px solid #E8922A;border-radius:12px;padding:1rem 1.1rem;margin:1rem 0 1.4rem;box-shadow:0 4px 16px rgba(0,0,0,.06);font-size:.86rem;color:var(--text-light);}
+.economy-alert strong{color:#171717;white-space:nowrap;}
+.economy-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1.2rem 0 1.8rem;}
+.economy-stat{background:#fff;border-radius:12px;padding:1rem .75rem;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.07);}
+.economy-stat-num{font-family:'Playfair Display',serif;font-size:1.55rem;font-weight:900;}
+.economy-stat-label{color:var(--text-light);font-size:.72rem;line-height:1.45;margin-top:.35rem;}
+.economy-heading{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--dark);margin:1.8rem 0 .8rem;padding-left:.8rem;border-left:4px solid #E8922A;}
+.economy-table-wrap{overflow-x:auto;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.07);background:#fff;}
+.economy-table{width:100%;border-collapse:collapse;font-size:.78rem;}
+.economy-table th{background:var(--dark);color:#fff;text-align:left;padding:.75rem .8rem;}
+.economy-table td{padding:.65rem .8rem;border-bottom:1px solid #edf0f2;vertical-align:top;line-height:1.45;}
+.economy-table tbody tr:nth-child(even){background:#fafafa;}
+.economy-table td:first-child{font-weight:700;color:#343434;width:28%;}
+.economy-note{background:#eef6ff;border:1px solid #d4e6fa;border-radius:10px;padding:.85rem 1rem;margin:.8rem 0;font-size:.78rem;color:#526478;line-height:1.6;}
+.economy-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;}
+.economy-topic{display:flex;gap:.75rem;background:#fff;border-radius:12px;padding:.9rem;box-shadow:0 3px 14px rgba(0,0,0,.06);}
+.economy-topic-icon{flex:0 0 38px;height:38px;border-radius:10px;background:#fff3df;display:grid;place-items:center;font-size:1.1rem;}
+.economy-topic h4{margin:0 0 .25rem;font-size:.86rem;color:var(--dark);}
+.economy-topic p{margin:0;font-size:.78rem!important;line-height:1.55!important;}
+.economy-highlight{margin:1.2rem 0;text-align:center;border-radius:14px;background:linear-gradient(135deg,#171d36,#28366c);color:#fff;padding:1.15rem;box-shadow:0 8px 24px rgba(23,29,54,.16);}
+.economy-highlight-label{display:block;color:#FFD166;font-size:.68rem;letter-spacing:1.2px;font-weight:800;margin-bottom:.25rem;}
+.economy-highlight strong{font-family:'Playfair Display',serif;font-size:2rem;color:#fff;}
+.economy-highlight p{color:rgba(255,255,255,.72)!important;margin:.15rem 0 0!important;font-size:.75rem!important;}
+.economy-list{margin:.2rem 0 1.2rem;padding-left:1.25rem;}
+.economy-list li{margin:.45rem 0;line-height:1.7;color:var(--text-light);font-size:.86rem;}
+.economy-sector-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;margin:.8rem 0;}
+.economy-sector{display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border-radius:12px;padding:.85rem .55rem;box-shadow:0 3px 14px rgba(0,0,0,.06);}
+.economy-sector span{font-size:1.35rem;margin-bottom:.25rem;}
+.economy-sector strong{font-size:.8rem;color:var(--dark);}
+.economy-sector small{font-size:.66rem;color:var(--text-light);line-height:1.35;margin-top:.2rem;}
+.economy-reforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;}
+.economy-reform-card{background:#fff;border-radius:12px;padding:1rem;box-shadow:0 3px 14px rgba(0,0,0,.06);}
+.economy-reform-card h4{margin:0 0 .55rem;color:#C0392B;font-size:.88rem;}
+.economy-reform-card ul{margin:0;padding-left:1.1rem;}
+.economy-reform-card li{color:var(--text-light);font-size:.76rem;line-height:1.55;margin:.35rem 0;}
+.economy-sources{border-top:1px solid #e6e8ea;margin-top:1.8rem;padding-top:1rem;}
+.economy-sources h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin:0 0 .5rem;}
+.economy-sources ol{margin:0;padding-left:1.2rem;}
+.economy-sources li{font-size:.76rem;color:var(--text-light);line-height:1.6;margin:.35rem 0;}
+@media(max-width:900px){
+  #economy .content-section{padding:2.5rem 1.5rem 3.5rem;}
+  .economy-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .economy-topic-grid,.economy-reforms{grid-template-columns:1fr;}
+  .economy-sector-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:600px){
+  #economy .content-section{padding:2rem 1.2rem 3rem;}
+  #economy .content-main h2{font-size:1.85rem;}
+  .economy-alert{flex-direction:column;}
+  .economy-date{float:none;margin:-.8rem 0 1.2rem;}
+  .economy-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .economy-stat-num{font-size:1.35rem;}
+  .economy-table{min-width:620px;}
+  .economy-topic-grid,.economy-reforms{grid-template-columns:1fr;}
+  .economy-sector-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
 }
 .info-row:last-child{border-bottom:none;}
 .info-label{color:var(--text-light);font-weight:500;}

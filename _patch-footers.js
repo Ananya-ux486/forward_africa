@@ -103,9 +103,9 @@ for (const file of walk(root)) {
   );
 
   // B2B leftover prices
-  html = html.replace(/£200 per year/g, '$200 per year (first year $100)');
-  html = html.replace(/Get Started —£200ar/g, 'Get Started — $100 first year');
-  html = html.replace(/Business Plan -£200\/yr/g, 'Business listing — $200/yr');
+  html = html.replace(/£200 per year/g, '$300 per year introductory offer');
+  html = html.replace(/Get Started —£200ar/g, 'Get Started — $300 per year');
+  html = html.replace(/Business Plan -£200\/yr/g, 'Business listing — $300/yr');
   html = html.replace(/Tourism Plan-£200\/yr/g, 'Tourism listing — $200/yr');
   html = html.replace(/just <strong>£200 peryear>\./g, 'just <strong>$200 per year</strong> (first year $100).');
 
